@@ -39,9 +39,9 @@ img, svg { max-width: 100%; }
 .label { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--color-gold); }
 .meta { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .08em; color: var(--color-mute); text-transform: uppercase; }
 .h-display { font-size: clamp(2.6rem, 9vw, 6.5rem); }
-.h-1 { font-size: clamp(2.1rem, 6vw, 4rem); }
-.h-2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
-.h-3 { font-size: 1.5rem; }
+.ty-1 { font-size: clamp(2.1rem, 6vw, 4rem); }
+.ty-2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+.ty-3 { font-size: 1.5rem; }
 .rule { height: 1px; background: linear-gradient(90deg, var(--color-gold-dim), transparent); border: 0; }
 .lede { color: var(--color-mute); font-size: 1.05rem; max-width: 40rem; }
 

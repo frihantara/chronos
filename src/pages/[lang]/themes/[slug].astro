@@ -34,8 +34,8 @@ const kindOf = (x: Entry) => x.type === 'civilizations' ? t('cat.civilizations')
   </div></section>
   {groups.map((g) => (
     <section class="section !py-12 border-b border-line last:border-0"><div class="wrap">
-      <h2 class="serif h-2 mb-6">{t(g.k)}</h2>
-      <div class="grid-cards c3">{g.list.map((x) => <Card lang={lang} id={`th-${id}-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div>
+      <h2 class="serif ty-2 mb-6">{t(g.k)}</h2>
+      <div class="grid-cards c3">{g.list.map((x) => <Card lang={lang} id={`th-${id}-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateShort} />)}</div>
     </div></section>
   ))}
 </MainLayout>

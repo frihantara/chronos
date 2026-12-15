@@ -45,7 +45,7 @@ const strip = gallery.slice(0, 8);
 
   <section class="section"><div class="wrap grid lg:grid-cols-12 gap-10">
     <div class="lg:col-span-7">
-      <h2 class="serif h-1">{t('intro.title')}</h2>
+      <h2 class="serif ty-1">{t('intro.title')}</h2>
       <p class="lede mt-6">{t('intro.p1')}</p>
       <p class="text-mute mt-4 max-w-2xl">{t('intro.p2')}</p>
     </div>
@@ -59,8 +59,8 @@ const strip = gallery.slice(0, 8);
     <ol class="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-line border border-line">
       {periods.map((p, i) => (
         <li class="bg-ink"><a href={p.url} class="block p-6 h-full hover:bg-surface transition-colors group">
-          <span class="meta">0{i + 1} · {p.range}</span>
-          <h3 class="serif h-3 mt-3 group-hover:text-gold transition-colors">{p.title}</h3>
+          <span class="meta block line-clamp-1" title={p.range}>0{i + 1} · {p.range}</span>
+          <h3 class="serif ty-3 mt-3 group-hover:text-gold transition-colors">{p.title}</h3>
           <p class="text-mute text-[.93rem] mt-2 line-clamp-3">{p.description}</p>
         </a></li>
       ))}
@@ -69,17 +69,17 @@ const strip = gallery.slice(0, 8);
 
   <section class="section"><div class="wrap">
     <SectionHead title={t('sec.civs')} sub={t('sec.civs.sub')} href={`/${lang}/civilizations/`} cta={t('btn.viewall')} />
-    <div class="grid-cards c4">{civs.map((x) => <Card lang={lang} id={`h-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div>
+    <div class="grid-cards c4">{civs.map((x) => <Card lang={lang} id={`h-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateShort} />)}</div>
   </div></section>
 
   <section class="section border-t border-line bg-ink-2"><div class="wrap">
     <SectionHead title={t('sec.events')} sub={t('sec.events.sub')} href={`/${lang}/events/`} cta={t('btn.viewall')} />
-    <div class="grid-cards c4">{events.map((x) => <Card lang={lang} id={`h-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div>
+    <div class="grid-cards c4">{events.map((x) => <Card lang={lang} id={`h-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateShort} />)}</div>
   </div></section>
 
   <section class="section"><div class="wrap">
     <SectionHead title={t('sec.figures')} sub={t('sec.figures.sub')} href={`/${lang}/figures/`} cta={t('btn.viewall')} />
-    <div class="grid-cards c4">{figs.map((x) => <Card lang={lang} id={`h-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div>
+    <div class="grid-cards c4">{figs.map((x) => <Card lang={lang} id={`h-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateShort} />)}</div>
   </div></section>
 
   <section class="section border-t border-line bg-ink-2"><div class="wrap">
@@ -97,14 +97,14 @@ const strip = gallery.slice(0, 8);
   <section class="section border-t border-line bg-ink-2"><div class="wrap grid lg:grid-cols-2 gap-12">
     <div><SectionHead title={t('sec.otd')} sub={t('sec.otd.sub')} /><OnThisDay lang={lang} /></div>
     <div class="border border-line p-8 self-start bg-ink">
-      <h2 class="serif h-2">{t('sec.discover')}</h2>
+      <h2 class="serif ty-2">{t('sec.discover')}</h2>
       <p class="text-mute mt-3">{t('sec.discover.sub')}</p>
       <button type="button" class="btn btn-solid mt-6" data-random><Icon name="shuffle" />{t('btn.random')}</button>
     </div>
   </div></section>
 
   <section class="section border-t border-line"><div class="wrap text-center max-w-3xl">
-    <h2 class="serif h-1">{t('cta.title')}</h2>
+    <h2 class="serif ty-1">{t('cta.title')}</h2>
     <p class="lede mx-auto mt-4">{t('cta.desc')}</p>
     <div class="flex flex-wrap gap-3 justify-center mt-8">
       <a class="btn btn-solid" href={`/${lang}/world-atlas/`}><Icon name="globe" />{t('cta.atlas')}</a>

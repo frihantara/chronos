@@ -7,8 +7,8 @@ const t = useT(lang);
 <a href={url} class="card group fade-up">
   <Plate motif={motif} id={id} />
   <div class="p-5 sm:p-6">
-    <div class="flex items-center justify-between gap-3 mb-3"><span class="label">{kind}</span>{meta && <span class="meta">{meta}</span>}</div>
-    <h3 class="serif h-3 group-hover:text-gold transition-colors">{title}</h3>
+    <div class="flex items-baseline justify-between gap-3 mb-3"><span class="label truncate">{kind}</span>{meta && <span class="meta whitespace-nowrap shrink-0">{meta}</span>}</div>
+    <h3 class="serif ty-3 group-hover:text-gold transition-colors">{title}</h3>
     {alt && alt !== title && <p class="font-serif italic text-mute text-lg leading-tight mt-1">{alt}</p>}
     <p class="text-mute text-[.93rem] mt-3 line-clamp-3">{description}</p>
   </div>

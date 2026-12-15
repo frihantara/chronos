@@ -65,6 +65,7 @@ export interface Entry extends Meta {
   description: string;
   location: string;
   dateLabel: string;
+  dateShort: string;
   role?: string;
   born?: string;
   died?: string;
@@ -90,7 +91,7 @@ export async function getEntries(lang: Lang, type?: EntryType): Promise<Entry[]>
       const other = c[lang === 'en' ? 'id' : 'en'].get(m.id)!;
       out.push({
         ...m, lang, slugL: m.slug[lang], url: entryUrl(lang, m), title: it.title, altTitle: other.title, description: it.description,
-        location: it.location ?? '', dateLabel: it.dateLabel ?? fmtRange(m.date.start, m.date.end, lang, m.date.approx),
+        location: it.location ?? '', dateLabel: it.dateLabel ?? fmtRange(m.date.start, m.date.end, lang, m.date.approx), dateShort: fmtRange(m.date.start, m.date.end, lang, m.date.approx),
         role: it.role, born: it.born, died: it.died, sections: it.sections,
         readMin: Math.max(2, Math.round(wordCount(it.sections) / 200)),
       });

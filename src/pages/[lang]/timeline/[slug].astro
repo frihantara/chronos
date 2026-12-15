@@ -72,13 +72,13 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: p.
     </aside>
   </div>
 
-  {events.length > 0 && <section class="border-t border-line"><div class="wrap py-14"><h2 class="serif h-2 mb-6">{t('sec.events')}</h2><div class="grid-cards c3">{events.map((x) => <Card lang={lang} id={`pe-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div></div></section>}
-  <section id="people" class="border-t border-line bg-ink-2"><div class="wrap py-14"><h2 class="serif h-2 mb-6">{t('per.figures')}</h2>
-    {figs.length ? <div class="grid-cards c3">{figs.map((x) => <Card lang={lang} id={`pf-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div>
+  {events.length > 0 && <section class="border-t border-line"><div class="wrap py-14"><h2 class="serif ty-2 mb-6">{t('sec.events')}</h2><div class="grid-cards c3">{events.map((x) => <Card lang={lang} id={`pe-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateShort} />)}</div></div></section>}
+  <section id="people" class="border-t border-line bg-ink-2"><div class="wrap py-14"><h2 class="serif ty-2 mb-6">{t('per.figures')}</h2>
+    {figs.length ? <div class="grid-cards c3">{figs.map((x) => <Card lang={lang} id={`pf-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateShort} />)}</div>
     : <p class="text-mute">{lang === 'en' ? 'No individual profiles from this period are in the archive yet. Prehistoric people are known from archaeology, not from named biographies.' : 'Belum ada profil individu dari periode ini di arsip. Manusia prasejarah dikenal dari arkeologi, bukan dari biografi bernama.'}</p>}
   </div></section>
-  <section id="civs" class="border-t border-line"><div class="wrap py-14"><h2 class="serif h-2 mb-6">{t('per.civs')}</h2>
-    {civs.length ? <div class="grid-cards c3">{civs.map((x) => <Card lang={lang} id={`pc-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div> : <p class="text-mute">—</p>}
+  <section id="civs" class="border-t border-line"><div class="wrap py-14"><h2 class="serif ty-2 mb-6">{t('per.civs')}</h2>
+    {civs.length ? <div class="grid-cards c3">{civs.map((x) => <Card lang={lang} id={`pc-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateShort} />)}</div> : <p class="text-mute">—</p>}
   </div></section>
 
   <nav class="border-t border-line" aria-label="Period navigation"><div class="wrap py-8 flex justify-between gap-4 flex-wrap">

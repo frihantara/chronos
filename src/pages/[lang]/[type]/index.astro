@@ -35,7 +35,7 @@ const kind = (type === 'civilizations' ? t('cat.civilizations') : type === 'even
       <div class="grid-cards c3">
         {entries.map((e) => (
           <div data-filter-item={`${e.period} ${e.figureCategory ?? ''}`}>
-            <Card lang={lang} id={`l-${e.id}`} url={e.url} title={e.title} alt={e.altTitle} description={e.description} motif={e.motif} kind={e.figureCategory ? t(`fig.cat.${e.figureCategory}`) : kind} meta={e.dateLabel.split(' (')[0].split(';')[0]} />
+            <Card lang={lang} id={`l-${e.id}`} url={e.url} title={e.title} alt={e.altTitle} description={e.description} motif={e.motif} kind={e.figureCategory ? t(`fig.cat.${e.figureCategory}`) : kind} meta={e.dateShort} />
           </div>
         ))}
       </div>

@@ -33,7 +33,7 @@ const labels = { civs: t('atlas.civs'), cities: t('atlas.cities'), battles: t('a
     <p class="mt-4 text-mute text-[.88rem] max-w-4xl">{t('atlas.note')}</p>
   </div></section>
   <section class="section !pt-4"><div class="wrap">
-    <h2 class="serif h-2">{t('atlas.places')}</h2>
+    <h2 class="serif ty-2">{t('atlas.places')}</h2>
     <p class="text-mute mt-2 mb-6 hidden" id="atlas-fallback">{t('atlas.fallback')}</p>
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-8 mt-6">
       {[['atlas.civs', civs.map((x) => ({ n: x.n, u: x.u }))], ['atlas.cities', data.cities], ['atlas.battles', data.battles]].map(([k, list]) => (

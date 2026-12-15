@@ -117,9 +117,9 @@ const kindOf = (x: Entry) => x.type === 'civilizations' ? t('cat.civilizations')
       <div class="wrap py-14 grid gap-12">
         {relGroups.map((g) => (
           <div>
-            <h2 class="serif h-2 mb-6">{t(g.k)}</h2>
+            <h2 class="serif ty-2 mb-6">{t(g.k)}</h2>
             <div class="grid-cards c3">
-              {g.list.map((x) => <Card lang={lang} id={`r-${e.id}-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}
+              {g.list.map((x) => <Card lang={lang} id={`r-${e.id}-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateShort} />)}
             </div>
           </div>
         ))}
@@ -129,9 +129,9 @@ const kindOf = (x: Entry) => x.type === 'civilizations' ? t('cat.civilizations')
 
   <section class="border-t border-line">
     <div class="wrap py-14">
-      <h2 class="serif h-2 mb-6">{t('sec.relmore')}</h2>
+      <h2 class="serif ty-2 mb-6">{t('sec.relmore')}</h2>
       <div class="grid-cards c3">
-        {more.map((x) => <Card lang={lang} id={`m-${e.id}-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}
+        {more.map((x) => <Card lang={lang} id={`m-${e.id}-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateShort} />)}
       </div>
     </div>
   </section>
