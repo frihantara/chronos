@@ -1,0 +1,139 @@
+---
+import MainLayout from './MainLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Plate from '../components/Plate.astro';
+import Card from '../components/Card.astro';
+import Icon from '../components/Icon.astro';
+import Lightbox from '../components/Lightbox.astro';
+import { SITE, useT, fmtYear, type Lang } from '../lib/i18n';
+import { SECTION_ORDER, sectionLabelKey, periodOf, periodUrl, getPeriods, getRelated, moreLike, readingFor, onlineRefs, entryUrl, metaOf, type Entry } from '../lib/data';
+
+interface Props { entry: Entry; alt: { en: string; id: string } }
+const { entry: e, alt } = Astro.props;
+const lang = e.lang as Lang;
+const t = useT(lang);
+const periods = await getPeriods(lang);
+const period = periods.find((p) => p.id === e.period)!;
+const rel = await getRelated(lang, e);
+const more = await moreLike(lang, e, 3);
+const reading = readingFor(e.id);
+const online = onlineRefs(e.type, e.title, lang);
+
+const keys = SECTION_ORDER[e.type].filter((k) => k === 'birthdeath' ? !!(e.born || e.died) : !!e.sections[k]);
+const heads = keys.map((k) => ({ k, label: t(sectionLabelKey(e.type, k)) }));
+const kind = e.type === 'civilizations' ? t('cat.civilizations') : e.type === 'events' ? t('cat.events') : t('cat.figures');
+const figCat = e.figureCategory ? t(`fig.cat.${e.figureCategory}`) : '';
+const typeTitle = t(`nav.${e.type === 'figures' ? 'figures' : e.type}`);
+const crumbs = [{ name: t('nav.home'), href: `/${lang}/` }, { name: typeTitle, href: `/${lang}/${e.type}/` }, { name: e.title }];
+const today = new Date().toISOString().slice(0, 10);
+const ld: object[] = [{
+  '@context': 'https://schema.org', '@type': 'Article', headline: e.title, alternativeHeadline: e.altTitle, description: e.description, inLanguage: lang,
+  image: SITE + '/icons/og.png', dateModified: today, mainEntityOfPage: SITE + e.url,
+  author: { '@type': 'Organization', name: 'CHRONOS' }, publisher: { '@type': 'Organization', name: 'CHRONOS', logo: { '@type': 'ImageObject', url: SITE + '/icons/logo-symbol.svg' } },
+  about: e.type === 'figures' ? { '@type': 'Person', name: e.title } : undefined,
+}];
+if (e.type === 'figures') ld.push({ '@context': 'https://schema.org', '@type': 'Person', name: e.title, description: e.description, url: SITE + e.url, ...(e.role ? { jobTitle: e.role } : {}) });
+const relGroups = [
+  { k: 'sec.relevents', list: rel.events }, { k: 'sec.relfigures', list: rel.figures }, { k: 'sec.relcivs', list: rel.civilizations },
+].filter((g) => g.list.length);
+const kindOf = (x: Entry) => x.type === 'civilizations' ? t('cat.civilizations') : x.type === 'events' ? t('cat.events') : t('cat.figures');
+---
+<MainLayout lang={lang} title={e.title} description={e.description} path={`${e.type}/${e.slugL}/`} alt={{ en: alt.en, id: alt.id }} section={e.type} ogType="article" jsonLd={ld}>
+  <div id="read-progress" class="fixed top-0 left-0 right-0 h-[3px] bg-gold origin-left z-50" style="transform:scaleX(0)" aria-hidden="true"></div>
+
+  <header class="border-b border-line bg-gradient-to-b from-ink-2 to-ink">
+    <div class="wrap pt-8 pb-10 lg:pt-12 lg:pb-14">
+      <Breadcrumbs lang={lang} crumbs={crumbs} />
+      <p class="label mt-8">{kind}{figCat && ` · ${figCat}`}</p>
+      <h1 class="serif h-display !text-[clamp(2.4rem,8vw,5.5rem)] mt-3 max-w-4xl">{e.title}</h1>
+      {e.altTitle !== e.title && <p class="font-serif italic text-mute text-2xl sm:text-3xl mt-3"><span class="sr-only">{t('meta.translation')}: </span><span lang={lang === 'en' ? 'id' : 'en'}>{e.altTitle}</span></p>}
+      <p class="lede mt-6 !max-w-2xl">{e.description}</p>
+      <dl class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-5 border-t border-line pt-6">
+        <div><dt class="meta">{t('meta.period')}</dt><dd class="mt-1"><a class="text-paper hover:text-gold border-b border-gold-dim" href={periodUrl(lang, period)}>{period.title}</a></dd></div>
+        <div><dt class="meta">{t('meta.date')}</dt><dd class="mt-1 text-paper">{e.dateLabel}</dd></div>
+        <div><dt class="meta">{t('meta.location')}</dt><dd class="mt-1 text-paper">{e.location}</dd></div>
+        <div><dt class="meta">{lang === 'en' ? 'Reading time' : 'Waktu baca'}</dt><dd class="mt-1 text-paper">{e.readMin} {t('meta.read')}</dd></div>
+      </dl>
+      <div class="flex flex-wrap gap-3 mt-8">
+        <button type="button" class="btn" data-bookmark data-id={e.id} data-type={e.type} data-url={e.url} data-title={e.title} data-on={t('btn.bookmarked')} data-off={t('btn.bookmark')} aria-pressed="false">
+          <Icon name="bookmark" class="bm-off" /><Icon name="bookmark-check" class="bm-on hidden" /><span class="bm-label">{t('btn.bookmark')}</span>
+        </button>
+        <button type="button" class="btn" data-share data-text={e.description} data-copied={t('btn.copied')}><Icon name="share" />{t('btn.share')}</button>
+        <button type="button" class="btn hidden" data-resume><Icon name="clock" />{t('btn.resume')}</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap pt-8 lg:pt-12">
+    <figure>
+      <button type="button" class="block w-full text-left cursor-zoom-in border border-line hover:border-gold-dim transition-colors" data-lb data-title={e.title} data-caption={t('hero.note') + ' — ' + e.description} data-meta={`${period.title} · ${e.dateLabel} · ${e.location}`} aria-label={`${e.title} — ${t('btn.open')}`}>
+        <Plate motif={e.motif} id={`hero-${e.id}`} class="aspect-[16/8] sm:aspect-[21/9] [&_svg]:w-full [&_svg]:h-full" />
+      </button>
+      <figcaption class="meta mt-3 normal-case tracking-normal flex items-center gap-2"><Icon name="expand" />{t('hero.note')}: {e.title}. {lang === 'en' ? 'An artistic interpretation, not a photograph.' : 'Tafsir artistik, bukan foto.'}</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap py-10 lg:py-16 grid lg:grid-cols-[16rem_minmax(0,1fr)] gap-10 lg:gap-16" data-article={`${e.id}:${lang}`}>
+    <aside class="lg:order-1">
+      <details class="lg:hidden border border-line bg-ink-2" >
+        <summary class="flex items-center justify-between px-4 min-h-[3rem] cursor-pointer list-none label"><span class="flex items-center gap-2"><Icon name="list" />{t('meta.toc')}</span><Icon name="chevron-down" /></summary>
+        <nav class="toc px-4 pb-4" data-toc aria-label={t('meta.toc')}>{heads.map((h) => <a href={`#${h.k}`}>{h.label}</a>)}<a href="#references">{t('sec.refs')}</a></nav>
+      </details>
+      <nav class="toc hidden lg:block sticky top-28" data-toc aria-label={t('meta.toc')}>
+        <p class="label mb-4">{t('meta.on')}</p>
+        {heads.map((h) => <a href={`#${h.k}`}>{h.label}</a>)}
+        <a href="#references">{t('sec.refs')}</a>
+      </nav>
+    </aside>
+
+    <article class="prose-chronos lg:order-2 min-w-0">
+      {heads.map((h, i) => (
+        <section>
+          <h2 id={h.k}>{h.label}</h2>
+          {h.k === 'birthdeath' ? (
+            <dl class="grid sm:grid-cols-2 gap-4 not-prose">
+              {e.born && <div class="border border-line p-4 bg-ink-2"><dt class="meta">{t('meta.born')}</dt><dd class="mt-1 text-paper">{e.born}</dd></div>}
+              {e.died && <div class="border border-line p-4 bg-ink-2"><dt class="meta">{t('meta.died')}</dt><dd class="mt-1 text-paper">{e.died}</dd></div>}
+            </dl>
+          ) : (
+            e.sections[h.k].map((p, j) => <p class={i === 0 && j === 0 ? 'dropcap' : ''}>{p}</p>)
+          )}
+        </section>
+      ))}
+
+      <section id="references">
+        <h2>{t('sec.refs')}</h2>
+        <p class="text-mute text-[.95rem]">{t('sec.refs.note')}</p>
+        <ul class="grid gap-3 !pl-0 list-none">
+          {reading.map((r) => <li class="border-l-2 border-gold-dim pl-4 text-[.95rem]">{r.a}, <em>{r.t}</em>{r.y && ` (${r.y})`}{r.p && `, ${r.p}`}.</li>)}
+          {online.map((o) => <li class="border-l-2 border-line pl-4 text-[.95rem]"><a href={o.u} rel="noopener noreferrer" target="_blank">{o.n}</a></li>)}
+        </ul>
+      </section>
+    </article>
+  </div>
+
+  {relGroups.length > 0 && (
+    <section class="border-t border-line bg-ink-2">
+      <div class="wrap py-14 grid gap-12">
+        {relGroups.map((g) => (
+          <div>
+            <h2 class="serif h-2 mb-6">{t(g.k)}</h2>
+            <div class="grid-cards c3">
+              {g.list.map((x) => <Card lang={lang} id={`r-${e.id}-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="border-t border-line">
+    <div class="wrap py-14">
+      <h2 class="serif h-2 mb-6">{t('sec.relmore')}</h2>
+      <div class="grid-cards c3">
+        {more.map((x) => <Card lang={lang} id={`m-${e.id}-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}
+      </div>
+    </div>
+  </section>
+  <Lightbox lang={lang} />
+</MainLayout>

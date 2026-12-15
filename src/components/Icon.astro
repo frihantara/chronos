@@ -1,0 +1,24 @@
+---
+import search from 'lucide-static/icons/search.svg?raw';
+import menu from 'lucide-static/icons/menu.svg?raw';
+import x from 'lucide-static/icons/x.svg?raw';
+import bookmark from 'lucide-static/icons/bookmark.svg?raw';
+import bookmarkCheck from 'lucide-static/icons/bookmark-check.svg?raw';
+import shuffle from 'lucide-static/icons/shuffle.svg?raw';
+import share from 'lucide-static/icons/share-2.svg?raw';
+import arrowRight from 'lucide-static/icons/arrow-right.svg?raw';
+import arrowUp from 'lucide-static/icons/arrow-up.svg?raw';
+import chevronDown from 'lucide-static/icons/chevron-down.svg?raw';
+import chevronLeft from 'lucide-static/icons/chevron-left.svg?raw';
+import chevronRight from 'lucide-static/icons/chevron-right.svg?raw';
+import mapPin from 'lucide-static/icons/map-pin.svg?raw';
+import calendar from 'lucide-static/icons/calendar.svg?raw';
+import clock from 'lucide-static/icons/clock.svg?raw';
+import globe from 'lucide-static/icons/globe.svg?raw';
+import expand from 'lucide-static/icons/expand.svg?raw';
+import list from 'lucide-static/icons/list.svg?raw';
+const icons: Record<string, string> = { search, menu, x, bookmark, 'bookmark-check': bookmarkCheck, shuffle, share, 'arrow-right': arrowRight, 'arrow-up': arrowUp, 'chevron-down': chevronDown, 'chevron-left': chevronLeft, 'chevron-right': chevronRight, 'map-pin': mapPin, calendar, clock, globe, expand, list };
+const { name, class: cls = '' } = Astro.props;
+const svg = (icons[name] ?? '').replace(/<!--[\s\S]*?-->/g, '').replace(/\s(width|height)="[^"]*"/g, '').replace(/ class="[^"]*"/, '');
+---
+<span class={`ico ${cls}`} aria-hidden="true" set:html={svg} />

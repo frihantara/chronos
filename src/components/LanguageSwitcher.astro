@@ -1,0 +1,14 @@
+---
+import { LANGS, useT, type Lang } from '../lib/i18n';
+const { lang, alt } = Astro.props as { lang: Lang; alt: Record<Lang, string> };
+const t = useT(lang);
+---
+<div class="flex items-center border border-line" role="group" aria-label={t('lang.switch')}>
+  {LANGS.map((l) => (
+    <a href={alt[l]} hreflang={l} lang={l} data-lang-pref={l} aria-current={l === lang ? 'true' : undefined}
+      title={t(`lang.${l}`)}
+      class={`px-3 min-h-[2.5rem] inline-flex items-center font-mono text-[.72rem] tracking-[.14em] uppercase transition-colors ${l === lang ? 'bg-gold text-ink' : 'text-mute hover:text-gold'}`}>
+      {l.toUpperCase()}
+    </a>
+  ))}
+</div>

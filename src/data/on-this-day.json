@@ -1,0 +1,178 @@
+[
+ {
+  "m": 1,
+  "d": 10,
+  "y": -49,
+  "en": "Julius Caesar is traditionally said to have crossed the Rubicon with his army, opening a civil war.",
+  "id": "Julius Caesar secara tradisional disebut menyeberangi Sungai Rubicon bersama pasukannya, membuka perang saudara.",
+  "ref": "julius-caesar"
+ },
+ {
+  "m": 3,
+  "d": 15,
+  "y": -44,
+  "en": "Julius Caesar is assassinated in Rome on the Ides of March.",
+  "id": "Julius Caesar dibunuh di Roma pada Idus Maret.",
+  "ref": "julius-caesar"
+ },
+ {
+  "m": 4,
+  "d": 12,
+  "y": 1961,
+  "en": "Yuri Gagarin becomes the first human to travel into space.",
+  "id": "Yuri Gagarin menjadi manusia pertama yang terbang ke luar angkasa.",
+  "ref": "moon-landing"
+ },
+ {
+  "m": 4,
+  "d": 15,
+  "y": 1452,
+  "en": "Leonardo da Vinci is born near Vinci, in the Republic of Florence.",
+  "id": "Leonardo da Vinci lahir di dekat Vinci, wilayah Republik Florensia.",
+  "ref": "leonardo-da-vinci"
+ },
+ {
+  "m": 5,
+  "d": 29,
+  "y": 1453,
+  "en": "Constantinople falls to the Ottoman army of Mehmed II.",
+  "id": "Konstantinopel jatuh ke tangan pasukan Ottoman pimpinan Mehmed II.",
+  "ref": "fall-of-constantinople"
+ },
+ {
+  "m": 6,
+  "d": 15,
+  "y": 1215,
+  "en": "King John seals Magna Carta at Runnymede.",
+  "id": "Raja John membubuhkan segel pada Magna Carta di Runnymede.",
+  "ref": null
+ },
+ {
+  "m": 6,
+  "d": 28,
+  "y": 1914,
+  "en": "Archduke Franz Ferdinand is assassinated in Sarajevo, triggering the July Crisis.",
+  "id": "Adipati Agung Franz Ferdinand dibunuh di Sarajevo, memicu Krisis Juli.",
+  "ref": "world-war-i"
+ },
+ {
+  "m": 7,
+  "d": 4,
+  "y": 1776,
+  "en": "The Second Continental Congress adopts the Declaration of Independence.",
+  "id": "Kongres Kontinental Kedua mengadopsi Deklarasi Kemerdekaan.",
+  "ref": "american-revolution"
+ },
+ {
+  "m": 7,
+  "d": 5,
+  "y": 1687,
+  "en": "Isaac Newton’s Principia Mathematica is published.",
+  "id": "Karya Isaac Newton, Principia Mathematica, diterbitkan.",
+  "ref": "isaac-newton"
+ },
+ {
+  "m": 7,
+  "d": 14,
+  "y": 1789,
+  "en": "The Bastille is stormed in Paris.",
+  "id": "Penjara Bastille diserbu di Paris.",
+  "ref": "french-revolution"
+ },
+ {
+  "m": 7,
+  "d": 20,
+  "y": 1969,
+  "en": "Apollo 11’s lunar module lands; Neil Armstrong and Buzz Aldrin later walk on the Moon.",
+  "id": "Modul bulan Apollo 11 mendarat; Neil Armstrong dan Buzz Aldrin kemudian berjalan di Bulan.",
+  "ref": "moon-landing"
+ },
+ {
+  "m": 8,
+  "d": 17,
+  "y": 1945,
+  "en": "Sukarno and Mohammad Hatta proclaim Indonesian independence in Jakarta.",
+  "id": "Sukarno dan Mohammad Hatta memproklamasikan kemerdekaan Indonesia di Jakarta.",
+  "ref": "indonesian-proclamation"
+ },
+ {
+  "m": 9,
+  "d": 1,
+  "y": 1939,
+  "en": "Germany invades Poland; Britain and France declare war two days later.",
+  "id": "Jerman menyerbu Polandia; Inggris dan Prancis menyatakan perang dua hari kemudian.",
+  "ref": "world-war-ii"
+ },
+ {
+  "m": 9,
+  "d": 2,
+  "y": 1945,
+  "en": "Japan signs the instrument of surrender aboard USS Missouri, formally ending World War II.",
+  "id": "Jepang menandatangani dokumen penyerahan di atas USS Missouri, secara resmi mengakhiri Perang Dunia II.",
+  "ref": "world-war-ii"
+ },
+ {
+  "m": 9,
+  "d": 4,
+  "y": 476,
+  "en": "By the traditional date, Romulus Augustulus is deposed by Odoacer, the usual marker for the end of the Western Roman Empire.",
+  "id": "Menurut tanggal tradisional, Romulus Augustulus digulingkan Odoacer, penanda lazim berakhirnya Kekaisaran Romawi Barat.",
+  "ref": "fall-of-western-roman-empire"
+ },
+ {
+  "m": 10,
+  "d": 12,
+  "y": 1492,
+  "en": "Christopher Columbus’s expedition makes landfall in the Caribbean.",
+  "id": "Ekspedisi Christopher Columbus mendarat di Karibia.",
+  "ref": null
+ },
+ {
+  "m": 10,
+  "d": 14,
+  "y": 1066,
+  "en": "William of Normandy defeats Harold Godwinson at the Battle of Hastings.",
+  "id": "William dari Normandia mengalahkan Harold Godwinson dalam Pertempuran Hastings.",
+  "ref": "norman-conquest"
+ },
+ {
+  "m": 10,
+  "d": 28,
+  "y": 312,
+  "en": "Constantine defeats Maxentius at the Milvian Bridge.",
+  "id": "Konstantinus mengalahkan Maxentius di Jembatan Milvius.",
+  "ref": "roman-empire"
+ },
+ {
+  "m": 11,
+  "d": 7,
+  "y": 1867,
+  "en": "Marie Curie is born in Warsaw as Maria Skłodowska.",
+  "id": "Marie Curie lahir di Warsawa dengan nama Maria Skłodowska.",
+  "ref": "marie-curie"
+ },
+ {
+  "m": 11,
+  "d": 9,
+  "y": 1989,
+  "en": "East Germany announces open borders and crowds cross the Berlin Wall.",
+  "id": "Jerman Timur mengumumkan perbatasan terbuka dan kerumunan warga melintasi Tembok Berlin.",
+  "ref": "fall-of-berlin-wall"
+ },
+ {
+  "m": 11,
+  "d": 11,
+  "y": 1918,
+  "en": "The Armistice of Compiègne ends fighting on the Western Front.",
+  "id": "Gencatan senjata Compiègne mengakhiri pertempuran di Front Barat.",
+  "ref": "world-war-i"
+ },
+ {
+  "m": 12,
+  "d": 2,
+  "y": 1804,
+  "en": "Napoleon crowns himself Emperor of the French at Notre-Dame.",
+  "id": "Napoleon memahkotai dirinya sebagai Kaisar Prancis di Notre-Dame.",
+  "ref": "napoleon-bonaparte"
+ }
+]

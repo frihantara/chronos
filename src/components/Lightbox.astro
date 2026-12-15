@@ -1,0 +1,24 @@
+---
+import Icon from './Icon.astro';
+import { useT, type Lang } from '../lib/i18n';
+const { lang } = Astro.props as { lang: Lang };
+const t = useT(lang);
+---
+<dialog id="lightbox" class="m-0 p-0 w-full max-w-none max-h-none h-full bg-transparent text-paper" aria-label="Image viewer">
+  <div class="h-full grid grid-rows-[auto_1fr_auto] bg-ink/95" data-lb-backdrop>
+    <div class="flex items-center justify-between px-4 sm:px-8 h-16" data-lb-backdrop>
+      <span class="meta" data-lb-count></span>
+      <button type="button" class="icon-btn" data-lb-close aria-label={t('gal.close')}><Icon name="x" /></button>
+    </div>
+    <div class="relative grid place-items-center px-2 sm:px-16 min-h-0" data-lb-backdrop>
+      <button type="button" class="icon-btn absolute left-1 sm:left-4 top-1/2 -translate-y-1/2 !bg-ink-2/80 border !border-line" data-lb-prev aria-label={t('btn.prev')}><Icon name="chevron-left" /></button>
+      <div data-lb-stage class="plate w-full max-w-5xl aspect-[16/10] max-h-full border border-gold-dim bg-ink-2 [&_svg]:w-full [&_svg]:h-full"></div>
+      <button type="button" class="icon-btn absolute right-1 sm:right-4 top-1/2 -translate-y-1/2 !bg-ink-2/80 border !border-line" data-lb-next aria-label={t('btn.next')}><Icon name="chevron-right" /></button>
+    </div>
+    <div class="px-4 sm:px-8 py-5 max-w-5xl mx-auto w-full">
+      <h2 class="serif h-3" data-lb-title></h2>
+      <p class="text-mute text-[.95rem] mt-1" data-lb-caption></p>
+      <p class="meta mt-3 normal-case tracking-normal" data-lb-meta></p>
+    </div>
+  </div>
+</dialog>

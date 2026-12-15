@@ -1,0 +1,75 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getEntryById } from '../../lib/data';
+import { LANGS, useT } from '../../lib/i18n';
+import atlas from '../../data/atlas.json';
+import { metas } from '../../lib/data';
+import { getEntries } from '../../lib/data';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const { lang } = Astro.params as { lang: 'en' | 'id' };
+const t = useT(lang);
+const entries = await getEntries(lang);
+const urlOf = (id: string | null) => (id ? entries.find((e) => e.id === id)?.url ?? null : null);
+const civs = entries.filter((e) => e.type === 'civilizations').map((e) => ({ n: e.title, c: e.coords, u: e.url }));
+const data = {
+  civs,
+  cities: atlas.cities.map((x) => ({ n: x[lang], c: x.c, u: urlOf(x.ref) })),
+  battles: atlas.battles.map((x) => ({ n: x[lang], y: x.year, c: x.c, u: urlOf(x.ref) })),
+  routes: atlas.routes.map((x) => ({ n: x[lang], pts: x.pts })),
+  empires: atlas.empires.map((x) => ({ n: x[lang], pts: x.pts, u: urlOf(x.ref) })),
+};
+const labels = { civs: t('atlas.civs'), cities: t('atlas.cities'), battles: t('atlas.battles'), routes: t('atlas.routes'), empires: t('atlas.empires'), read: t('atlas.read'), layers: t('atlas.layers') };
+---
+<MainLayout lang={lang} title={t('page.atlas.title')} description={t('page.atlas.desc')} path="world-atlas/" section="world-atlas">
+  <section class="border-b border-line bg-gradient-to-b from-ink-2 to-ink"><div class="wrap pt-8 pb-10">
+    <Breadcrumbs lang={lang} crumbs={[{ name: t('nav.home'), href: `/${lang}/` }, { name: t('page.atlas.title') }]} />
+    <h1 class="serif h-display mt-8">{t('page.atlas.title')}</h1>
+    <p class="lede mt-5">{t('page.atlas.desc')}</p>
+  </div></section>
+  <section class="py-8"><div class="wrap">
+    <div id="atlas" class="w-full h-[70svh] min-h-[420px] border border-line bg-ink-2" data-labels={JSON.stringify(labels)} role="region" aria-label={t('page.atlas.title')}></div>
+    <script type="application/json" id="atlas-data" set:html={JSON.stringify(data)} />
+    <p class="mt-4 text-mute text-[.88rem] max-w-4xl">{t('atlas.note')}</p>
+  </div></section>
+  <section class="section !pt-4"><div class="wrap">
+    <h2 class="serif h-2">{t('atlas.places')}</h2>
+    <p class="text-mute mt-2 mb-6 hidden" id="atlas-fallback">{t('atlas.fallback')}</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-8 mt-6">
+      {[['atlas.civs', civs.map((x) => ({ n: x.n, u: x.u }))], ['atlas.cities', data.cities], ['atlas.battles', data.battles]].map(([k, list]) => (
+        <div><h3 class="label mb-3">{t(k as string)}</h3>
+          <ul class="grid gap-1.5 text-[.95rem]">{(list as any[]).map((x) => <li>{x.u ? <a class="text-paper hover:text-gold" href={x.u}>{x.n}</a> : <span class="text-mute">{x.n}</span>}{x.y !== undefined && <span class="meta ml-2">{x.y < 0 ? `${-x.y} ${t('unit.bce')}` : x.y}</span>}</li>)}</ul>
+        </div>
+      ))}
+    </div>
+  </div></section>
+  <script>
+    import L from 'leaflet';
+    import 'leaflet/dist/leaflet.css';
+    const el = document.getElementById('atlas')!;
+    const labels = JSON.parse(el.dataset.labels!);
+    const data = JSON.parse(document.getElementById('atlas-data')!.textContent!);
+    const map = L.map(el, { center: [30, 30], zoom: 2, minZoom: 2, maxZoom: 7, worldCopyJump: true, zoomControl: true, attributionControl: true });
+    map.attributionControl.setPrefix(false);
+    map.attributionControl.addAttribution('Land outlines: Natural Earth (public domain), simplified');
+    el.style.background = '#10100F';
+    fetch('/data/world.json').then((r) => r.json()).then((g) => {
+      L.geoJSON(g, { style: { color: '#353128', weight: 1, fillColor: '#211F1A', fillOpacity: 1 }, interactive: false }).addTo(map);
+    });
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+    const pop = (n: string, extra?: string, u?: string | null) => `<strong>${esc(n)}</strong>${extra ? `<br><span>${esc(extra)}</span>` : ''}${u ? `<br><a href="${u}">${esc(labels.read)} →</a>` : ''}`;
+    const dot = (c: [number, number], color: string, r: number, html: string) => L.circleMarker(c, { radius: r, color, weight: 1.5, fillColor: color, fillOpacity: .55 }).bindPopup(html);
+    const layers: Record<string, L.LayerGroup> = {
+      civs: L.layerGroup(data.civs.map((x: any) => dot(x.c, '#C6A66B', 7, pop(x.n, '', x.u)))),
+      cities: L.layerGroup(data.cities.map((x: any) => dot(x.c, '#F0EDE5', 4, pop(x.n, '', x.u)))),
+      battles: L.layerGroup(data.battles.map((x: any) => dot(x.c, '#B5533C', 5, pop(x.n, String(x.y < 0 ? -x.y + ' BCE' : x.y), x.u)))),
+      routes: L.layerGroup(data.routes.map((x: any) => L.polyline(x.pts, { color: '#89734D', weight: 2, dashArray: '6 6' }).bindPopup(pop(x.n)))),
+      empires: L.layerGroup(data.empires.map((x: any) => L.polygon(x.pts, { color: '#C6A66B', weight: 1.5, fillColor: '#C6A66B', fillOpacity: .12, dashArray: '2 4' }).bindPopup(pop(x.n, '', x.u)))),
+    };
+    ['civs', 'cities', 'routes', 'empires'].forEach((k) => layers[k].addTo(map));
+    const ctl = L.control.layers(undefined, Object.fromEntries(Object.keys(layers).map((k) => [labels[k], layers[k]])), { collapsed: window.innerWidth < 640 });
+    ctl.addTo(map);
+    document.getElementById('atlas-fallback')?.classList.add('hidden');
+  </script>
+  <noscript><style>#atlas{display:none}#atlas-fallback{display:block !important}</style></noscript>
+</MainLayout>

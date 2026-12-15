@@ -1,0 +1,33 @@
+---
+import '../styles/global.css';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CHRONOS — Explore the Past. Understand the Present.</title>
+    <meta name="description" content="CHRONOS is a bilingual digital historical encyclopedia." />
+    <link rel="canonical" href="https://chronos.vercel.app/en/" />
+    <link rel="alternate" hreflang="en" href="https://chronos.vercel.app/en/" />
+    <link rel="alternate" hreflang="id" href="https://chronos.vercel.app/id/" />
+    <link rel="alternate" hreflang="x-default" href="https://chronos.vercel.app/en/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta http-equiv="refresh" content="0; url=/en/" />
+    <script is:inline>
+      (function () {
+        var l = null;
+        try { l = localStorage.getItem('chronos:lang'); l = l && JSON.parse(l); } catch (e) {}
+        if (l !== 'en' && l !== 'id') l = /^id\b/i.test(navigator.language || '') ? 'id' : 'en';
+        location.replace('/' + l + '/');
+      })();
+    </script>
+  </head>
+  <body>
+    <main class="wrap section text-center">
+      <h1 class="serif h-1">CHRONOS</h1>
+      <p class="lede mx-auto mt-4">Explore the Past. Understand the Present.</p>
+      <p class="mt-8 flex gap-4 justify-center"><a class="btn" href="/en/">English</a><a class="btn" href="/id/">Bahasa Indonesia</a></p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,215 @@
+{
+  "lang": "en",
+  "items": [
+    {
+      "id": "fall-of-western-roman-empire",
+      "title": "Fall of the Western Roman Empire",
+      "description": "The gradual collapse of imperial authority in the West, traditionally marked by the deposition of Romulus Augustulus in 476 CE.",
+      "location": "Italy and the western provinces of the Roman Empire",
+      "dateLabel": "c. 376–476 CE (traditional end date: 476)",
+      "sections": {
+        "overview": ["The ‘fall’ of Rome was less a single event than a long transformation. By 476 CE Odoacer, a Germanic commander in Italy, deposed the boy emperor Romulus Augustulus and sent the imperial regalia to Constantinople. Historians use that year as a convenient marker, while debating whether the period should be called a fall, a transformation or a transition."],
+        "background": ["By the late fourth century the empire was administratively divided and heavily dependent on non-Roman soldiers. Its frontiers on the Rhine and Danube faced pressure from peoples such as Goths, Vandals, Franks and Huns, while fiscal strain and civil wars weakened central control."],
+        "causes": ["Scholars stress a combination of factors: military defeats such as Adrianople (378), political instability and usurpations, economic strain, large-scale migrations and invasions, and the loss of tax-rich provinces like North Africa to the Vandals in the 430s. The relative weight of internal decay versus external pressure remains debated."],
+        "developments": ["Goths under Alaric sacked Rome in 410, Vandals took Carthage in 439 and sacked Rome in 455, and Attila’s Huns raided Gaul and Italy in the 440s and 450s. Imperial authority was increasingly exercised by generals such as Stilicho and Ricimer. In 476 Odoacer deposed Romulus Augustulus, and the Eastern emperor Zeno eventually recognized his rule in Italy."],
+        "consequences": ["Successor kingdoms, such as the Visigoths in Spain and Gaul, Franks in northern Gaul, Ostrogoths in Italy and Vandals in Africa, ruled former Roman provinces, often preserving Roman law and administration. The Eastern Roman Empire survived, later called Byzantine. The Mediterranean world fragmented politically and trade networks contracted, with varying effects by region."],
+        "significance": ["The period reshaped Europe’s political map and set the stage for medieval Christendom. It also shaped how later generations understood decline and renewal. Historians today often emphasize continuity alongside rupture, noting that Roman institutions, language and the Church endured in many places."]
+      }
+    },
+    {
+      "id": "norman-conquest",
+      "title": "Norman Conquest",
+      "description": "The 1066 invasion of England by William of Normandy that transformed English rule, language and landholding.",
+      "location": "England, especially Sussex (Hastings) and London",
+      "dateLabel": "1066–1087 CE (conquest from 1066)",
+      "sections": {
+        "overview": ["In 1066 William, Duke of Normandy, invaded England and defeated King Harold II at the Battle of Hastings on 14 October. Crowned king on Christmas Day, he and his followers gradually replaced the English ruling class and reshaped the kingdom’s institutions."],
+        "background": ["Edward the Confessor died childless in January 1066. Harold Godwinson, England’s leading earl, was chosen king, but William claimed Edward had promised him the throne, and the Norwegian king Harald Hardrada also asserted a claim."],
+        "causes": ["The immediate cause was the disputed succession. Norman sources claim Harold had sworn an oath to support William, though accounts differ. William gained papal backing and assembled a large invasion fleet, while Harold had to face a separate invasion from the north."],
+        "developments": ["Harold defeated Hardrada at Stamford Bridge on 25 September, then marched south to meet William, who landed at Pevensey on 28 September. At Hastings the English shield wall held for much of the day until Harold was killed. William was crowned at Westminster Abbey and faced revolts, which he crushed, notably in the Harrying of the North (1069–70)."],
+        "consequences": ["Land passed to Norman and French lords, castles spread across the country, and the Domesday survey of 1086 recorded landholdings. Norman French influenced English vocabulary and law. England’s connection to Normandy and later France shaped its politics for centuries."],
+        "significance": ["The Conquest is often seen as a major turning point in English history, though scholars debate how sharply it separated Anglo-Saxon and medieval England. It also illustrates how a single battle can change a ruling elite. The Bayeux Tapestry remains a vivid, though partisan, source for the events."]
+      }
+    },
+    {
+      "id": "black-death",
+      "title": "The Black Death",
+      "description": "The mid-fourteenth-century plague pandemic that killed a large share of the population of Eurasia and North Africa.",
+      "location": "Eurasia and North Africa, spreading from Central Asia and the Black Sea to Europe",
+      "dateLabel": "c. 1346–1353 CE",
+      "sections": {
+        "overview": ["The Black Death was a devastating pandemic of plague that swept through Europe, the Middle East and North Africa between about 1346 and 1353. Estimates vary, but it is commonly thought to have killed between a third and a half of Europe’s population, with serious losses elsewhere."],
+        "background": ["Fourteenth-century Eurasia was linked by trade routes and large cities, and Europe had experienced famine in the early 1300s. Plague was probably endemic in rodent populations in Central Asia, and merchant networks, including those crossing Mongol-controlled lands, offered pathways for its spread."],
+        "causes": ["Genetic studies of ancient DNA from burial sites confirm the bacterium Yersinia pestis as the cause. It spread through fleas on rodents and, in some cases, from person to person in pneumonic form. Ships and caravans carried it to ports and cities across the Mediterranean."],
+        "developments": ["Reports link the outbreak’s arrival in Europe to Genoese ships fleeing Caffa on the Black Sea, reaching Sicily in 1347. It spread through Italy, France, Iberia, England and Central Europe in 1348–49 and onward to Scandinavia and Russia. Communities responded with quarantines, religious processions, and unfortunately also violent persecution of Jews and other minorities."],
+        "consequences": ["Labor shortages strengthened the bargaining position of survivors, contributed to rising wages and changes in feudal relationships, and fed unrest such as the English Peasants’ Revolt of 1381. Plague recurred for centuries, and institutions such as public health boards developed in response."],
+        "significance": ["The pandemic reshaped European society, religion, art and economy, and shows how connected the medieval world already was. It remains a major case study in the history of disease, public health and the social effects of mortality."]
+      }
+    },
+    {
+      "id": "renaissance",
+      "title": "The Renaissance",
+      "description": "The cultural ‘rebirth’ that began in Italy and transformed European art, learning and ideas.",
+      "location": "Italian city-states (especially Florence, Venice and Rome), spreading across Europe",
+      "dateLabel": "c. 14th–17th century CE",
+      "sections": {
+        "overview": ["The Renaissance, meaning ‘rebirth’, was a period of cultural, artistic and intellectual change that began in Italy in the fourteenth century and spread across Europe. It is associated with renewed interest in classical antiquity, humanist education, and innovations in art, science and politics."],
+        "background": ["Italian city-states were wealthy from trade and banking and politically competitive. Contact with Byzantine and Islamic scholarship preserved and transmitted ancient texts, and a rising urban class provided patronage."],
+        "causes": ["Historians point to economic prosperity, civic rivalry, the patronage of families such as the Medici, the recovery of classical texts, and the influence of humanist scholars like Petrarch. The movement also drew on medieval learning, and scholars today caution against presenting the Middle Ages as simply dark."],
+        "developments": ["Artists such as Giotto, Brunelleschi, Leonardo da Vinci, Michelangelo and Raphael developed linear perspective and realistic representation. Johannes Gutenberg’s printing press, introduced in the 1450s, accelerated the spread of ideas. Humanists like Erasmus advanced critical study of texts, and explorers expanded geographic horizons."],
+        "consequences": ["Renaissance humanism influenced the Reformation, the Scientific Revolution and early modern political thought. New approaches to art, architecture, anatomy and astronomy reshaped European culture, while courts and cities became centers of learning."],
+        "significance": ["The Renaissance has long been treated as the bridge between medieval and modern Europe. Contemporary scholars emphasize its limits and contradictions, including its focus on elites and its entanglement with exploration, slavery and religious conflict, and note parallel flowerings of learning in other parts of the world."]
+      }
+    },
+    {
+      "id": "american-revolution",
+      "title": "The American Revolution",
+      "description": "The conflict and political upheaval through which thirteen British colonies became the United States of America.",
+      "location": "Thirteen British colonies on the Atlantic coast of North America",
+      "dateLabel": "1765–1783 CE",
+      "sections": {
+        "overview": ["The American Revolution was a political and military struggle in which thirteen North American colonies rejected British authority and established an independent republic. It combined resistance to taxation and imperial control with new arguments about rights and self-government."],
+        "background": ["After the Seven Years’ War (1756–1763), Britain sought revenue from its colonies to pay war debts and defend its enlarged territory. Colonists, who were used to substantial local self-government, objected to being taxed by a Parliament in which they had no representatives."],
+        "causes": ["Disputes over the Stamp Act (1765), the Townshend duties, the Tea Act, and the Intolerable (Coercive) Acts of 1774 hardened opposition. Enlightenment ideas about natural rights and consent of the governed gave the movement an intellectual basis, and colonial assemblies and committees of correspondence organized resistance."],
+        "developments": ["Fighting began at Lexington and Concord in April 1775. The Continental Congress adopted the Declaration of Independence on 4 July 1776. The American victory at Saratoga (1777) helped bring France into the war, and the combined Franco-American victory at Yorktown in 1781 led to the Treaty of Paris in 1783, in which Britain recognized American independence."],
+        "consequences": ["The new states experimented with republican government, first under the Articles of Confederation and then the Constitution of 1787. The Revolution did not resolve slavery, and it displaced many Loyalists and Native peoples. Its ideals nonetheless inspired later movements."],
+        "significance": ["The Revolution helped spread ideas of popular sovereignty and written constitutions. It is part of a broader ‘Atlantic Revolutions’ era that includes the French and Haitian revolutions. Historians continue to debate its social radicalism and its contradictions, especially around slavery and the rights of women and Native peoples."]
+      }
+    },
+    {
+      "id": "french-revolution",
+      "title": "The French Revolution",
+      "description": "The upheaval that ended the Bourbon monarchy and recast French politics around citizenship and rights.",
+      "location": "France, especially Paris and Versailles",
+      "dateLabel": "1789–1799 CE",
+      "sections": {
+        "overview": ["The French Revolution transformed France from an absolute monarchy into a republic and, eventually, a Napoleonic empire. Its slogans of liberty, equality and fraternity, and its dismantling of aristocratic privilege, resonated across Europe and the world."],
+        "background": ["France in the 1780s faced a fiscal crisis made worse by war debts, including its support for the American Revolution. Society was divided into three estates, with the clergy and nobility enjoying privileges while the Third Estate carried much of the tax burden, and poor harvests raised bread prices."],
+        "causes": ["Financial collapse, social resentment, Enlightenment critiques of absolutism, and political deadlock led Louis XVI to summon the Estates-General in 1789. Disputes over voting procedures led the Third Estate to declare itself the National Assembly."],
+        "developments": ["The storming of the Bastille on 14 July 1789, the Declaration of the Rights of Man and of the Citizen, and the abolition of feudal privileges marked the early phase. The monarchy was abolished in 1792 and Louis XVI was executed in 1793. The Terror under the Committee of Public Safety (1793–94) executed thousands. After the fall of Robespierre, the Directory ruled until Napoleon Bonaparte’s coup in 1799."],
+        "consequences": ["The Revolution abolished feudalism, created a modern concept of citizenship, and triggered wars across Europe. It also led to authoritarian rule under Napoleon and to long political conflict in France between revolution and reaction."],
+        "significance": ["The French Revolution became a reference point for modern politics, inspiring liberal and radical movements as well as counter-revolution. Historians debate its causes, its violence and its relationship to later totalitarianism, and its legacy remains contested in both politics and scholarship."]
+      }
+    },
+    {
+      "id": "industrial-revolution",
+      "title": "The Industrial Revolution",
+      "description": "The shift from hand production and agrarian economies to mechanized, fossil-fueled industry, beginning in Britain.",
+      "location": "Britain first (Lancashire, the Midlands), then Western Europe, North America and beyond",
+      "dateLabel": "c. 1760–1840 CE in Britain, with later phases elsewhere",
+      "sections": {
+        "overview": ["The Industrial Revolution was a long transition in which production moved from workshops and homes to factories driven by machines and inanimate power. It began in Britain in the later eighteenth century and spread unevenly across the world, changing how people worked, lived and traveled."],
+        "background": ["Britain had agricultural improvements, growing overseas trade, accessible coal, a financial system and a culture of practical invention. Earlier textile and metal industries and a growing market, both domestic and colonial, created demand for greater output."],
+        "causes": ["Historians suggest a combination of high wages and cheap energy that encouraged labor-saving machinery, abundant coal, commercial institutions, scientific culture and access to colonial markets and raw materials such as cotton, partly produced through slavery. Explanations remain debated."],
+        "developments": ["Key innovations included the spinning jenny, water frame and power loom in textiles, James Watt’s improvements to the steam engine, coke-based iron smelting, canals, and from the 1820s railways. Factory towns like Manchester grew rapidly, and mechanization later spread to Belgium, France, Germany, the United States and Japan."],
+        "consequences": ["Output and population rose, and living standards eventually improved, but early industrial cities suffered crowding, pollution and harsh factory conditions, including child labor. New social classes, labor movements and reform legislation emerged. Industrialization also intensified global trade and imperial competition."],
+        "significance": ["The Industrial Revolution is among the most consequential transformations in human history, beginning sustained economic growth and a fossil-fuel economy whose environmental effects, including climate change, continue to shape the present. Its dates and character vary by region and industry, which is why historians often prefer to speak of industrial revolutions in the plural."]
+      }
+    },
+    {
+      "id": "world-war-i",
+      "title": "World War I",
+      "description": "The global conflict of 1914–1918 that destroyed four empires and reshaped the modern world.",
+      "location": "Europe (Western and Eastern Fronts), the Middle East, Africa, East Asia and the oceans",
+      "dateLabel": "1914–1918 CE",
+      "sections": {
+        "overview": ["The First World War, fought mainly between the Allied Powers (France, Britain, Russia, later Italy, Japan and the United States) and the Central Powers (Germany, Austria-Hungary, the Ottoman Empire and Bulgaria), caused millions of deaths and devastated societies. It ended with armistices in 1918 and peace treaties in 1919–1920."],
+        "background": ["Europe before 1914 was divided into alliance blocs, with arms races, imperial rivalries and nationalist movements, especially in the Balkans. Industrial economies and railway mobilization plans made rapid escalation possible."],
+        "causes": ["The immediate trigger was the assassination of Archduke Franz Ferdinand of Austria-Hungary in Sarajevo on 28 June 1914 by Gavrilo Princip. Austria-Hungary’s ultimatum to Serbia, backed by Germany, set alliance obligations in motion. Historians still debate the weight of long-term structural causes versus decisions made in the July Crisis."],
+        "developments": ["After the German advance was halted at the Marne, the Western Front settled into trench warfare, with costly battles at Verdun and the Somme in 1916. New weapons included machine guns, poison gas, tanks and aircraft. Russia withdrew after the 1917 revolutions, while the United States entered the war in 1917. Germany’s spring offensives of 1918 failed, and the armistice took effect on 11 November 1918."],
+        "consequences": ["The Treaty of Versailles and associated treaties redrew borders and dissolved the German, Austro-Hungarian, Russian and Ottoman empires. Many millions had died, and the influenza pandemic of 1918–19 compounded the toll. Economic dislocation and resentment over the peace settlement contributed to instability in the interwar years."],
+        "significance": ["The war ended the nineteenth-century European order, accelerated revolutions, women’s suffrage and decolonial movements, and introduced industrialized mass warfare. Many historians treat it as the opening of the ‘short twentieth century’."]
+      }
+    },
+    {
+      "id": "world-war-ii",
+      "title": "World War II",
+      "description": "The most widespread and deadly war in history, fought across Europe, Asia, Africa and the oceans from 1939 to 1945.",
+      "location": "Europe, the Atlantic, North Africa, the Soviet Union, East and Southeast Asia, and the Pacific",
+      "dateLabel": "1939–1945 CE",
+      "sections": {
+        "overview": ["World War II was a global conflict between the Allied Powers, including the United Kingdom, the Soviet Union, the United States and China, and the Axis Powers led by Germany, Italy and Japan. It caused an estimated 70–85 million deaths, including the Holocaust, and transformed the global order."],
+        "background": ["The aftermath of World War I, the Great Depression, the rise of fascist and militarist regimes, and the failure of the League of Nations created conditions for aggression. Japan invaded Manchuria in 1931 and China in 1937, Italy attacked Ethiopia in 1935, and Germany annexed Austria and Czechoslovak territories in 1938–39."],
+        "causes": ["The war in Europe began on 1 September 1939 when Germany invaded Poland, prompting Britain and France to declare war. Hitler’s expansionist ideology, the policy of appeasement, and the Nazi–Soviet Pact of 1939 are central to explanations, while the Asian war grew from Japanese imperial ambitions."],
+        "developments": ["Germany conquered much of Europe by 1941, then invaded the Soviet Union in June 1941. Japan attacked Pearl Harbor and Southeast Asia in December 1941. Turning points included Stalingrad, Midway and El Alamein in 1942–43, the Allied landings in Normandy in June 1944, and the Soviet advance into Germany. Germany surrendered in May 1945. After the atomic bombings of Hiroshima and Nagasaki and the Soviet declaration of war, Japan surrendered in August and signed on 2 September 1945."],
+        "consequences": ["Europe and Asia lay devastated, and millions were displaced. The United Nations was founded in 1945, war-crimes trials were held at Nuremberg and Tokyo, and the United States and the Soviet Union emerged as superpowers. Decolonization accelerated across Asia and Africa."],
+        "significance": ["The war reshaped borders, institutions and international law, and the Holocaust became a defining moral reference point. It also saw the first use of nuclear weapons, which transformed strategy and diplomacy. Its memory continues to shape politics and culture worldwide."]
+      }
+    },
+    {
+      "id": "cold-war",
+      "title": "The Cold War",
+      "description": "The decades-long rivalry between the United States and the Soviet Union and their allies, fought without direct full-scale war between them.",
+      "location": "Global, with flashpoints in Europe (Berlin), Korea, Cuba, Vietnam, Afghanistan and Africa",
+      "dateLabel": "c. 1947–1991 CE",
+      "sections": {
+        "overview": ["The Cold War was a geopolitical, ideological and economic rivalry between the United States and its allies (the ‘West’) and the Soviet Union and its allies (the ‘East’). Because both sides possessed nuclear weapons, they avoided direct large-scale war, fighting instead through proxy conflicts, espionage, arms races and propaganda."],
+        "background": ["The wartime alliance against the Axis frayed over the postwar settlement in Europe, especially Poland and Germany. Differing political and economic systems, capitalist democracy and one-party communism, deepened mutual suspicion."],
+        "causes": ["The division of Germany, Soviet influence in Eastern Europe, and American fears of communist expansion produced the Truman Doctrine (1947) and the Marshall Plan. Historians debate responsibility, with traditional, revisionist and post-revisionist interpretations emphasizing different actors and motives."],
+        "developments": ["Key episodes include the Berlin Blockade and airlift (1948–49), formation of NATO (1949) and the Warsaw Pact (1955), the Korean War (1950–53), the Cuban Missile Crisis (1962), the Vietnam War, and a period of détente in the 1970s. Tensions rose again in the early 1980s before Mikhail Gorbachev’s reforms of glasnost and perestroika."],
+        "consequences": ["The Berlin Wall fell in 1989, communist governments in Eastern Europe fell, and the Soviet Union dissolved in December 1991. The conflict left a legacy of nuclear stockpiles, regional wars, and political divisions in Korea and elsewhere."],
+        "significance": ["The Cold War shaped global politics, science and culture for nearly half a century, including the Space Race and the spread of decolonization. Historians still debate its causes, its end, and the role of internal Soviet economic problems versus external pressure in its conclusion."]
+      }
+    },
+    {
+      "id": "moon-landing",
+      "title": "The Moon Landing",
+      "description": "Apollo 11’s July 1969 mission, in which humans first set foot on another world.",
+      "location": "Kennedy Space Center, Florida (launch); the Sea of Tranquility on the Moon",
+      "dateLabel": "16–24 July 1969 (landing on 20 July)",
+      "sections": {
+        "overview": ["On 20 July 1969, the lunar module Eagle of NASA’s Apollo 11 mission landed in the Sea of Tranquility. Neil Armstrong, followed by Buzz Aldrin, walked on the lunar surface while Michael Collins orbited above in the command module. They returned to Earth on 24 July."],
+        "background": ["The Soviet launch of Sputnik in 1957 and Yuri Gagarin’s 1961 flight intensified the Space Race. In May 1961 President John F. Kennedy committed the United States to landing a man on the Moon before the decade ended. Programs Mercury and Gemini developed the necessary techniques."],
+        "causes": ["Cold War competition for prestige and technological leadership drove the program’s funding, while scientific curiosity and engineering ambition also played roles. The Apollo program employed hundreds of thousands of people and cost an estimated hundred-plus billion dollars in today’s terms."],
+        "developments": ["Apollo 11 launched on a Saturn V rocket on 16 July. After entering lunar orbit, Eagle descended, with Armstrong taking manual control to avoid a boulder field and landing with little fuel to spare. The astronauts spent about two and a half hours on the surface, collecting samples and deploying instruments, and an estimated 600 million people watched the broadcast."],
+        "consequences": ["Five more crewed landings followed through Apollo 17 in 1972. The missions returned 382 kilograms of lunar samples that transformed understanding of the Moon’s origin and history. Public interest and funding then declined, and no human has traveled beyond low Earth orbit since 1972."],
+        "significance": ["The landing is regarded as one of humanity’s defining technological achievements and a milestone of exploration. It showed what coordinated engineering could do and produced spin-off technologies, while also illustrating how science and geopolitics intertwine. The mission is among the best-documented events in history."]
+      }
+    },
+    {
+      "id": "fall-of-berlin-wall",
+      "title": "Fall of the Berlin Wall",
+      "description": "The opening of the border between East and West Berlin on 9 November 1989, a symbol of the end of the Cold War in Europe.",
+      "location": "Berlin, Germany",
+      "dateLabel": "9 November 1989",
+      "sections": {
+        "overview": ["On the night of 9 November 1989, East German authorities announced that citizens could cross the border to the West. Crowds gathered at crossing points and guards eventually opened the gates, while people from both sides celebrated on and around the Wall."],
+        "background": ["The Wall was built in August 1961 to stop emigration from East to West Berlin. For almost three decades it divided the city, with fortified border zones and many deaths among those who tried to escape. By 1989 reform in the Soviet Union and the opening of the Hungarian border had put the East German regime under strain."],
+        "causes": ["Economic stagnation, mass protests such as the Monday demonstrations in Leipzig, the exodus of East Germans through Hungary and Czechoslovakia, and Gorbachev’s refusal to use Soviet force to prop up allied regimes combined to undermine the government."],
+        "developments": ["At a press conference on 9 November, official Günter Schabowski announced new travel rules, apparently effective immediately. Thousands converged on border crossings, and at Bornholmer Straße the guards opened the gate late that evening. People began dismantling parts of the Wall in the following days and weeks."],
+        "consequences": ["The Socialist Unity Party lost power, free elections were held in March 1990, and Germany reunified on 3 October 1990. Communist governments across Eastern Europe fell, and the Soviet Union dissolved in 1991."],
+        "significance": ["The fall of the Wall became a symbol of freedom of movement and the end of the Cold War division of Europe. Historians note that the opening resulted from a combination of popular pressure and bureaucratic confusion, rather than a single planned decision."]
+      }
+    },
+    {
+      "id": "indonesian-proclamation",
+      "title": "Proclamation of Indonesian Independence",
+      "description": "The declaration made by Sukarno and Mohammad Hatta in Jakarta on 17 August 1945, opening the Indonesian National Revolution.",
+      "location": "Jakarta (then Batavia), Java, Indonesia",
+      "dateLabel": "17 August 1945",
+      "sections": {
+        "overview": ["On 17 August 1945, Sukarno, with Mohammad Hatta at his side, read a brief proclamation of independence at his residence on Jalan Pegangsaan Timur 56 in Jakarta. The text declared that the Indonesian nation proclaimed its independence and that the transfer of power would be carried out carefully and as soon as possible."],
+        "background": ["The Dutch colonial government ruled the East Indies for centuries, but Japan occupied the archipelago in 1942. Indonesian nationalists, active since the early twentieth century through organizations such as Budi Utomo and the Indonesian National Party, used the occupation years to build organizations and mass support."],
+        "causes": ["As Japan’s defeat neared, it promised independence and set up bodies such as the BPUPKI and the PPKI to prepare it. Following Japan’s surrender in mid-August 1945, young activists (pemuda) pressed Sukarno and Hatta to declare independence immediately, famously in the Rengasdengklok episode, rather than wait for Japanese approval."],
+        "developments": ["The text was drafted overnight and signed by Sukarno and Hatta on behalf of the Indonesian people. The Pancasila-based constitution was adopted by the PPKI on 18 August. News spread through radio and word of mouth, and the Dutch, backed at first by British-led Allied forces, attempted to restore colonial rule."],
+        "consequences": ["A war of independence and diplomacy lasted until the Netherlands formally recognized Indonesian sovereignty on 27 December 1949, following the Round Table Conference. The conflict included major episodes such as the Battle of Surabaya in November 1945 and two Dutch military offensives."],
+        "significance": ["The proclamation is celebrated each year on 17 August as Indonesia’s Independence Day. It marks the assertion of Indonesian sovereignty and is part of the broader wave of decolonization after World War II. Historians discuss the roles of leaders, youth groups, and mass mobilization in the Revolution."]
+      }
+    },
+    {
+      "id": "fall-of-constantinople",
+      "title": "Fall of Constantinople",
+      "description": "The Ottoman conquest of the Byzantine capital on 29 May 1453, ending the Eastern Roman Empire.",
+      "location": "Constantinople (modern Istanbul), Turkey",
+      "dateLabel": "6 April–29 May 1453",
+      "sections": {
+        "overview": ["On 29 May 1453, after a siege of about fifty-three days, Ottoman forces under Sultan Mehmed II captured Constantinople. The last Byzantine emperor, Constantine XI Palaiologos, died defending the city, and the conquest ended an empire that traced its origins to ancient Rome."],
+        "background": ["By the fifteenth century the Byzantine Empire had shrunk to Constantinople, its surrounding region and a few territories in Greece, after the Fourth Crusade’s sack of 1204 and Ottoman expansion in Anatolia and the Balkans. The city’s population had declined, though its Theodosian Walls remained formidable."],
+        "causes": ["Mehmed II, who came to the throne in 1451 as a young ruler, saw the capture of Constantinople as essential to consolidating Ottoman power. The city’s location divided Ottoman territories in Europe and Asia. Appeals by Byzantine emperors for Western help produced little practical support."],
+        "developments": ["The Ottomans assembled a large army and fleet and used massive cannon, including those cast by the engineer Orban. Defenders, perhaps 7,000 men with Genoese and Venetian contingents under Giovanni Giustiniani, repelled assaults for weeks. Ottoman ships were moved overland into the Golden Horn, and the final assault came before dawn on 29 May."],
+        "consequences": ["The city, renamed Istanbul in common use, became the Ottoman capital. Mehmed rebuilt it, resettled populations and confirmed the Orthodox patriarch. Greek scholars migrated to Italy, though the Renaissance recovery of Greek learning had begun earlier."],
+        "significance": ["The conquest is often used to mark the end of the Middle Ages, though historians treat such dates as conventions. It established the Ottomans as a major European and Mediterranean power and changed trade routes and diplomatic relations."]
+      }
+    }
+  ]
+}

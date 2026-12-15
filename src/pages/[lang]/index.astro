@@ -1,0 +1,114 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Card from '../../components/Card.astro';
+import Plate from '../../components/Plate.astro';
+import Icon from '../../components/Icon.astro';
+import OnThisDay from '../../components/OnThisDay.astro';
+import SectionHead from '../../components/SectionHead.astro';
+import { getEntries, getPeriods, getThemes, getEntryById, type Entry } from '../../lib/data';
+import { LANGS, useT } from '../../lib/i18n';
+import gallery from '../../data/gallery.json';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const { lang } = Astro.params as { lang: 'en' | 'id' };
+const t = useT(lang);
+const all = await getEntries(lang);
+const pick = async (ids: string[]) => (await Promise.all(ids.map((i) => getEntryById(lang, i)))).filter(Boolean) as Entry[];
+const civs = await pick(['ancient-egypt', 'roman-empire', 'ancient-greece', 'majapahit']);
+const events = await pick(['french-revolution', 'world-war-ii', 'industrial-revolution', 'indonesian-proclamation']);
+const figs = await pick(['leonardo-da-vinci', 'alexander-the-great', 'isaac-newton', 'cleopatra']);
+const periods = await getPeriods(lang);
+const themes = await getThemes(lang);
+const stats = [
+  [all.filter((e) => e.type === 'civilizations').length, t('intro.stat.civ')],
+  [all.filter((e) => e.type === 'events').length, t('intro.stat.evt')],
+  [all.filter((e) => e.type === 'figures').length, t('intro.stat.fig')],
+  [periods.length, t('intro.stat.per')],
+];
+const kindOf = (x: Entry) => x.type === 'civilizations' ? t('cat.civilizations') : x.type === 'events' ? t('cat.events') : t('cat.figures');
+const strip = gallery.slice(0, 8);
+---
+<MainLayout lang={lang} title={`CHRONOS — ${t('brand.tagline')}`} description={t('brand.desc')} path="" home>
+  <section class="relative isolate overflow-hidden border-b border-line">
+    <img src="/images/hero/hero.svg" alt="" width="1600" height="900" fetchpriority="high" class="absolute inset-0 -z-10 size-full object-cover opacity-80" />
+    <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/60 to-ink/30"></div>
+    <div class="wrap min-h-[78svh] lg:min-h-[86svh] flex flex-col justify-end pb-14 pt-32">
+      <p class="label">{t('brand.tagline1')} {t('brand.tagline2')}</p>
+      <h1 class="serif h-display !text-[clamp(3.2rem,15vw,9rem)] tracking-[.06em] mt-4">CHRONOS</h1>
+      <p class="font-serif italic text-gold text-2xl sm:text-3xl mt-3">{t('brand.tagline')}</p>
+      <p class="lede mt-6 max-w-2xl">{t('hero.desc')}</p>
+      <div class="flex flex-wrap gap-3 mt-9">
+        <a class="btn btn-solid" href={`/${lang}/civilizations/`}>{t('hero.cta1')}<Icon name="arrow-right" /></a>
+        <a class="btn" href={`/${lang}/timeline/`}>{t('hero.cta2')}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section"><div class="wrap grid lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-7">
+      <h2 class="serif h-1">{t('intro.title')}</h2>
+      <p class="lede mt-6">{t('intro.p1')}</p>
+      <p class="text-mute mt-4 max-w-2xl">{t('intro.p2')}</p>
+    </div>
+    <dl class="lg:col-span-5 grid grid-cols-2 gap-px bg-line border border-line self-start">
+      {stats.map(([n, l]) => <div class="bg-ink-2 p-6"><dd class="serif text-5xl text-gold">{n}</dd><dt class="meta mt-2">{l}</dt></div>)}
+    </dl>
+  </div></section>
+
+  <section class="section border-t border-line bg-ink-2"><div class="wrap">
+    <SectionHead title={t('sec.timeline')} sub={t('sec.timeline.sub')} href={`/${lang}/timeline/`} cta={t('btn.viewall')} />
+    <ol class="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-line border border-line">
+      {periods.map((p, i) => (
+        <li class="bg-ink"><a href={p.url} class="block p-6 h-full hover:bg-surface transition-colors group">
+          <span class="meta">0{i + 1} · {p.range}</span>
+          <h3 class="serif h-3 mt-3 group-hover:text-gold transition-colors">{p.title}</h3>
+          <p class="text-mute text-[.93rem] mt-2 line-clamp-3">{p.description}</p>
+        </a></li>
+      ))}
+    </ol>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <SectionHead title={t('sec.civs')} sub={t('sec.civs.sub')} href={`/${lang}/civilizations/`} cta={t('btn.viewall')} />
+    <div class="grid-cards c4">{civs.map((x) => <Card lang={lang} id={`h-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div>
+  </div></section>
+
+  <section class="section border-t border-line bg-ink-2"><div class="wrap">
+    <SectionHead title={t('sec.events')} sub={t('sec.events.sub')} href={`/${lang}/events/`} cta={t('btn.viewall')} />
+    <div class="grid-cards c4">{events.map((x) => <Card lang={lang} id={`h-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <SectionHead title={t('sec.figures')} sub={t('sec.figures.sub')} href={`/${lang}/figures/`} cta={t('btn.viewall')} />
+    <div class="grid-cards c4">{figs.map((x) => <Card lang={lang} id={`h-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div>
+  </div></section>
+
+  <section class="section border-t border-line bg-ink-2"><div class="wrap">
+    <SectionHead title={t('sec.themes')} sub={t('sec.themes.sub')} href={`/${lang}/themes/`} cta={t('btn.viewall')} />
+    <div class="flex flex-wrap gap-3">{themes.map((th) => <a class="chip !px-5 !py-3 text-base hover:border-gold hover:text-gold" href={th.url}>{th.title}</a>)}</div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <SectionHead title={t('sec.gallery')} sub={t('sec.gallery.sub')} href={`/${lang}/gallery/`} cta={t('btn.viewall')} />
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+      {strip.map((g) => <a href={`/${lang}/gallery/#${g.id}`} class="card block" aria-label={g.title[lang]}><Plate motif={g.motif} id={`hg-${g.id}`} /></a>)}
+    </div>
+  </div></section>
+
+  <section class="section border-t border-line bg-ink-2"><div class="wrap grid lg:grid-cols-2 gap-12">
+    <div><SectionHead title={t('sec.otd')} sub={t('sec.otd.sub')} /><OnThisDay lang={lang} /></div>
+    <div class="border border-line p-8 self-start bg-ink">
+      <h2 class="serif h-2">{t('sec.discover')}</h2>
+      <p class="text-mute mt-3">{t('sec.discover.sub')}</p>
+      <button type="button" class="btn btn-solid mt-6" data-random><Icon name="shuffle" />{t('btn.random')}</button>
+    </div>
+  </div></section>
+
+  <section class="section border-t border-line"><div class="wrap text-center max-w-3xl">
+    <h2 class="serif h-1">{t('cta.title')}</h2>
+    <p class="lede mx-auto mt-4">{t('cta.desc')}</p>
+    <div class="flex flex-wrap gap-3 justify-center mt-8">
+      <a class="btn btn-solid" href={`/${lang}/world-atlas/`}><Icon name="globe" />{t('cta.atlas')}</a>
+      <button type="button" class="btn" data-search-open><Icon name="search" />{t('cta.search')}</button>
+    </div>
+  </div></section>
+</MainLayout>

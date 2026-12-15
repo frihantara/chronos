@@ -1,0 +1,305 @@
+{
+  "lang": "en",
+  "items": [
+    {
+      "id": "mesopotamia",
+      "title": "Mesopotamia",
+      "description": "The land between the Tigris and Euphrates, where cities, writing and the first states emerged.",
+      "location": "Tigris–Euphrates basin: modern Iraq, with parts of Syria, Turkey and Iran",
+      "dateLabel": "c. 3500–539 BCE (to the fall of Babylon)",
+      "sections": {
+        "overview": ["Mesopotamia, Greek for ‘between the rivers’, was home to some of the earliest cities and states in the world. Sumerian, Akkadian, Babylonian and Assyrian polities succeeded and borrowed from one another across nearly three thousand years, sharing a script, a literate scribal culture and a tradition of city-based kingship."],
+        "location": ["The region occupies the alluvial plain of the Tigris and Euphrates. Rainfall in the south was too scarce for farming, so communities depended on irrigation canals, which shaped settlement, labor and law. Southern Mesopotamia (Sumer and Akkad) and the northern uplands (Assyria) developed in different ways."],
+        "origins": ["Farming villages in the region grew into large temple-centered towns during the fourth millennium BCE. Uruk is often cited as the first true city, with monumental buildings, administrative record-keeping and a population that likely numbered tens of thousands by the late fourth millennium."],
+        "development": ["City-states such as Ur, Lagash and Kish competed in the third millennium BCE until Sargon of Akkad united much of the plain, creating one of the first territorial empires. Later centuries brought the Third Dynasty of Ur, the Old Babylonian period of Hammurabi, the Kassites, and the powerful Neo-Assyrian Empire. Babylon under Nebuchadnezzar II flourished before Cyrus the Great took it in 539 BCE."],
+        "political": ["Early city-states were ruled by priest-kings or governors acting for a city’s god, while later rulers claimed kingship by divine mandate. Written law codes, among them the code attributed to Hammurabi, set penalties and procedures, though scholars debate how far they were applied as statutes in courts."],
+        "society": ["Society was stratified into rulers, priests, scribes, free farmers, artisans, dependent laborers and enslaved people. Scribal schools taught cuneiform on clay tablets, preserving literature such as the Epic of Gilgamesh alongside contracts, letters and omen lists."],
+        "religion": ["Religion was polytheistic: each city had a patron deity housed in a temple, often atop a stepped ziggurat. Gods such as Enlil, Inanna and Marduk were believed to govern natural and social order, and priests carried out offerings and divination to keep their favor."],
+        "economy": ["Barley agriculture, date palms and livestock were backed by temple and palace redistribution. With few metals, timber or stone locally, Mesopotamians traded for them, linking the plain to Anatolia, the Gulf, Dilmun and the Indus region. Silver weights served as a standard of value."],
+        "military": ["Armies grew from city levies to standing forces. Assyria especially developed a professional army with iron weapons, siege engines and a cavalry arm, and used deportation and tribute as instruments of imperial control."],
+        "achievements": ["Mesopotamians developed cuneiform writing, the wheel’s early uses in transport, a base-60 number system that still shapes how we divide hours and angles, astronomical records, and large-scale irrigation. Their libraries, such as that of Ashurbanipal at Nineveh, preserved an immense literature."],
+        "legacy": ["Babylon fell to Persia in 539 BCE, and Mesopotamian cities passed under successive Persian, Greek, Parthian and Roman rule. Cuneiform declined but astronomical and scholarly traditions endured into the Hellenistic age. Its legacy is evident in law, mathematics, literature and urban life."]
+      }
+    },
+    {
+      "id": "ancient-egypt",
+      "title": "Ancient Egypt",
+      "description": "A Nile Valley civilization famed for pharaohs, pyramids, hieroglyphs and three millennia of continuity.",
+      "location": "The Nile Valley and Delta in northeastern Africa, with influence in Nubia and the Levant",
+      "dateLabel": "c. 3100–30 BCE",
+      "sections": {
+        "overview": ["Ancient Egypt grew along the lower Nile and endured, with interruptions, for roughly three thousand years. Its unifying ideas of kingship, religion and writing gave it unusual cultural continuity, ending only when Egypt became a Roman province after the death of Cleopatra VII."],
+        "location": ["Nearly all settlement lay on the narrow Nile floodplain and the Delta, bordered by deserts. The river’s predictable annual flood deposited fertile silt, while the deserts offered protection and mineral wealth. Egypt’s sphere reached south to Nubia and east to Sinai and the Levant."],
+        "origins": ["Neolithic farming communities along the Nile coalesced into regional kingdoms in the fourth millennium BCE. Traditionally, Egypt’s unification under a single king, linked in later tradition with Narmer or Menes, dates to about 3100 BCE and opened the Early Dynastic period."],
+        "development": ["Egyptologists group history into the Old Kingdom (the pyramid age), Middle Kingdom, and New Kingdom, separated by Intermediate Periods of fragmentation. The New Kingdom saw imperial expansion under rulers such as Thutmose III and Ramesses II. Later came Libyan, Nubian, Persian and finally Ptolemaic rule, the last dynasty being Macedonian Greek."],
+        "political": ["The pharaoh was both ruler and a divine intermediary who upheld maat, the cosmic order. A vizier headed a bureaucracy of scribes, provincial governors and temple administrators. Succession was typically dynastic, though women such as Hatshepsut held royal power."],
+        "society": ["Most Egyptians were farmers who owed labor and taxes to the state. Scribes, priests, craftspeople and officials formed an educated minority. Women could own property, conduct business and appear in legal records, a notable feature compared with many ancient societies."],
+        "religion": ["Egyptian religion was polytheistic, with gods such as Ra, Osiris, Isis and Horus, and strong concern with the afterlife. Mummification, tomb decoration and funerary texts aimed to ensure a safe passage for the dead. Temples were both cult centers and major economic institutions."],
+        "economy": ["Grain agriculture supported the state, which stored and redistributed surpluses. Egypt traded gold from Nubia, timber from Lebanon, and incense and exotic goods from the Red Sea region, while exporting grain, papyrus and linen."],
+        "military": ["Early armies were levies; the New Kingdom developed professional forces using the horse-drawn chariot and composite bow, learned in part from the Hyksos. Fortresses secured the Nubian frontier, and campaigns reached Syria-Palestine."],
+        "achievements": ["Egyptians built monumental stone architecture including the pyramids of Giza, developed hieroglyphic and hieratic scripts, practical mathematics and medicine, a 365-day civil calendar, and sophisticated art in relief, painting and goldwork."],
+        "legacy": ["Egypt was absorbed into the Roman Empire in 30 BCE, and its religion and language slowly transformed under Christianity and, later, Islam. Hieroglyphs were deciphered in the 1820s using the Rosetta Stone, reopening the civilization to modern study."]
+      }
+    },
+    {
+      "id": "indus-valley",
+      "title": "Indus Valley Civilization",
+      "description": "A Bronze Age urban civilization of planned cities, standardized weights and a script still undeciphered.",
+      "location": "Indus and Ghaggar-Hakra river systems across modern Pakistan and northwest India",
+      "dateLabel": "c. 3300–1300 BCE (mature phase c. 2600–1900 BCE)",
+      "sections": {
+        "overview": ["The Indus or Harappan civilization was one of the three great urban cultures of the ancient Old World, alongside Mesopotamia and Egypt. At its height it covered an area larger than either, with cities, towns and villages that shared remarkably standardized material culture."],
+        "location": ["Sites stretch across the Indus plain and into Gujarat, Rajasthan, Punjab and Baluchistan, with outposts as far as northern Afghanistan. Major urban centers include Harappa, Mohenjo-daro, Dholavira, Rakhigarhi and Lothal."],
+        "origins": ["The mature urban phase grew out of earlier farming cultures such as Mehrgarh in Baluchistan, where agriculture appears by around 7000 BCE. Population growth and regional exchange in the fourth and early third millennia BCE led to larger settlements and crafts specialization."],
+        "development": ["Between about 2600 and 1900 BCE the civilization was at its mature height. From roughly 1900 BCE cities declined, with settlement shifting toward the east and south. Causes are debated, and scholars point to changing monsoon patterns, river shifts and the weakening of trade networks rather than any single cause."],
+        "political": ["The political organization is poorly understood because the script is undeciphered. The absence of obvious palaces or royal burials suggests organization different from contemporaneous Mesopotamia and Egypt, perhaps involving councils, elites or city-based authorities."],
+        "society": ["Cities show planned grids, standardized brick sizes, drainage systems and private wells. Houses were often similar in scale, and evidence for extreme wealth display is limited compared with other early states. Seals, figurines, jewelry and pottery point to rich craft traditions."],
+        "religion": ["Evidence is indirect: seals with animals and figures in yoga-like postures, figurines, and the Great Bath at Mohenjo-daro suggest ritual practices connected with water and purity. Interpretations linking these to later Hindu traditions remain debated."],
+        "economy": ["Agriculture of wheat, barley and cotton was combined with pastoralism, specialized crafts such as bead-making and metalworking, and long-distance trade. Indus seals and weights appear in Mesopotamia and the Gulf, and the Indus appears in cuneiform texts as ‘Meluhha’."],
+        "military": ["Fortification walls exist at several cities, but there is little evidence of warfare, large armies or conquest imagery. The standard view is of a society that invested heavily in infrastructure and trade rather than military display."],
+        "achievements": ["Indus builders created sophisticated urban sanitation, uniform weights and measures, dockyard facilities at Lothal, and fine bead and seal carving. They also produced a still-undeciphered script found on seals, which remains one of archaeology’s great unsolved puzzles."],
+        "legacy": ["After about 1900 BCE the urban system dissolved into regional cultures. The civilization was largely forgotten until Harappa was excavated in the 1920s. Its direct influence on later South Asian cultures is a subject of ongoing research."]
+      }
+    },
+    {
+      "id": "ancient-china",
+      "title": "Ancient China",
+      "description": "From the Shang and Zhou to the Qin and Han: the formative age of Chinese statecraft, thought and technology.",
+      "location": "The Yellow and Yangtze river basins, expanding across East Asia",
+      "dateLabel": "c. 2070 BCE–220 CE (traditional Xia to the end of the Han)",
+      "sections": {
+        "overview": ["‘Ancient China’ covers the formative phase of Chinese civilization, from the earliest dynasties through the Zhou, the Warring States, and the unification under Qin in 221 BCE, to the Han dynasty. It laid foundations of imperial government, Confucian and other philosophical traditions, and a shared written script."],
+        "location": ["Early states arose along the Yellow River in the North China Plain, then extended to the Wei valley and the Yangtze basin. The Han eventually controlled a territory stretching from Korea to Central Asia and northern Vietnam."],
+        "origins": ["Neolithic cultures such as Yangshao and Longshan preceded the first dynasties. The Xia is known mainly from later tradition and its archaeological identification is debated. The Shang (c. 1600–1046 BCE) is firmly attested by oracle bone inscriptions and bronze work at Anyang."],
+        "development": ["The Zhou overthrew the Shang and ruled in a feudal-style order that fragmented in the Spring and Autumn and Warring States periods. In 221 BCE the Qin king unified China as First Emperor. The short-lived Qin gave way to the Han (206 BCE–220 CE), which consolidated the imperial model and Confucian-influenced administration."],
+        "political": ["Zhou kings justified rule through the Mandate of Heaven, a concept that later dynasties reused. Qin introduced centralized provincial administration and standardized laws, weights, measures and script. The Han combined this with a civil service selected increasingly on merit and learning."],
+        "society": ["Society was agrarian, with a hereditary aristocracy gradually giving way to landowning gentry and officials. Family and ancestor reverence were central, and the Hundred Schools of Thought, including Confucianism, Daoism and Legalism, shaped ethics and statecraft."],
+        "religion": ["Early Chinese religion centered on ancestor veneration, divination and sacrifices to Heaven and spirits. Confucian and Daoist ideas developed alongside it, and Buddhism arrived from India during the Han period."],
+        "economy": ["Millet and, further south, rice agriculture dominated. Iron tools and state-run salt and iron monopolies strengthened the Han economy. Silk, lacquer and ceramics connected China to Central Asian and Roman markets through the Silk Roads opened under Han envoy Zhang Qian’s missions."],
+        "military": ["Bronze weapons and chariots characterized Shang and early Zhou warfare. Warring States armies were large infantry forces with iron weapons and crossbows. The Qin and Han built defensive walls, the predecessors of later Great Wall systems, and campaigned against the Xiongnu."],
+        "achievements": ["Chinese innovations of the period include bronze casting at remarkable scale, the compass-like lodestone, paper in the Han period, seismoscopes, sophisticated astronomy and historiography exemplified by Sima Qian’s Records of the Grand Historian."],
+        "legacy": ["The Han dynasty fell in 220 CE and China divided into the Three Kingdoms. Yet the ideal of unified imperial rule, the Chinese script and the Confucian bureaucratic tradition endured, shaping East Asian history for two millennia."]
+      }
+    },
+    {
+      "id": "ancient-greece",
+      "title": "Ancient Greece",
+      "description": "The world of the polis, Athenian democracy, philosophy, and the Hellenistic age that followed Alexander.",
+      "location": "The Greek mainland, the Aegean islands, western Anatolia, and colonies from the Black Sea to Sicily",
+      "dateLabel": "c. 800–146 BCE (Archaic to Roman conquest)",
+      "sections": {
+        "overview": ["Ancient Greece was not a single state but a network of hundreds of independent city-states, or poleis, united by language, religion and shared festivals such as the Olympic Games. Its art, drama, philosophy, science and political experiments deeply influenced later Mediterranean and European civilization."],
+        "location": ["Mountains and sea divided the mainland into small valleys and coastal plains, encouraging local city-states and seafaring. Greeks settled around the Mediterranean and Black Sea, founding colonies from Marseille to Cyrene and Byzantium."],
+        "origins": ["Greek history builds on Bronze Age Minoan and Mycenaean cultures, whose palace societies collapsed around 1200 BCE. After a poorly documented ‘Dark Age’, population recovery, the alphabet adapted from Phoenician script, and the rise of the polis marked the Archaic period from roughly the eighth century BCE."],
+        "development": ["The Archaic period saw colonization and tyrants; the Classical period (about 480–323 BCE) followed the Greek victory over Persian invasions. Athens built an empire and a democracy, then fought Sparta in the Peloponnesian War (431–404 BCE). Macedon under Philip II and Alexander then dominated the Greeks, beginning the Hellenistic age, which ended with Roman conquest, symbolized by Corinth’s destruction in 146 BCE."],
+        "political": ["Poleis experimented with monarchy, oligarchy, tyranny and democracy. Athenian democracy allowed adult male citizens to vote in the assembly and serve on councils and juries, but excluded women, enslaved people and resident foreigners. Sparta developed a militarized oligarchy with two kings."],
+        "society": ["Citizens, resident foreigners and enslaved people occupied distinct legal positions. Public life centered on the agora, gymnasium and theater. Education, athletics, symposia and civic festivals shaped elite culture."],
+        "religion": ["Greeks worshipped a pantheon led by Zeus, with local cults, oracles such as Delphi, and mystery religions like those at Eleusis. Myths provided shared stories and were treated critically by philosophers from Xenophanes onward."],
+        "economy": ["Agriculture of olives, grain and grapes was supplemented by trade in pottery, wine and oil across the Mediterranean. Coinage spread from the seventh century BCE, and slavery was widespread, including at the Laurion silver mines that financed Athens’s fleet."],
+        "military": ["Warfare was dominated by hoplite infantry in a phalanx, with naval power crucial for Athens. Greek forces repelled Persia at Marathon, Salamis and Plataea. Macedonian combined-arms tactics later transformed warfare."],
+        "achievements": ["Greeks produced Homeric epic, tragedy and comedy, historiography in Herodotus and Thucydides, philosophy from Socrates, Plato and Aristotle, Euclid’s geometry, and architectural orders still used today, as at the Parthenon."],
+        "legacy": ["After the Roman conquest, Greek language and learning remained the cultural core of the eastern Mediterranean and later of Byzantium. Renaissance and Enlightenment thinkers revived Greek ideas, and concepts such as democracy and philosophy retain Greek names."]
+      }
+    },
+    {
+      "id": "roman-empire",
+      "title": "The Roman Empire",
+      "description": "From Augustus to the fall of the West: a Mediterranean-wide state of law, roads, cities and diverse peoples.",
+      "location": "Centered on Rome and the Mediterranean, extending from Britain to Mesopotamia and North Africa",
+      "dateLabel": "27 BCE–476 CE (Western Empire); the Eastern empire continued to 1453",
+      "sections": {
+        "overview": ["The Roman Empire was the Mediterranean-wide state that emerged from the Roman Republic after Octavian, as Augustus, became first emperor in 27 BCE. At its greatest extent, in the early second century CE, it ruled an estimated fifth or more of the world’s population under a single government."],
+        "location": ["The empire surrounded the Mediterranean, which Romans called mare nostrum, and stretched north to Britain and the Rhine and Danube frontiers, east to Syria and Mesopotamia, and south to Egypt and North Africa."],
+        "origins": ["Rome began as a city-state in central Italy, tradition dating its founding to 753 BCE. Over the Republic it conquered Italy and then the Mediterranean world, defeating Carthage in the Punic Wars. Civil wars in the first century BCE ended with Augustus’s consolidation of power."],
+        "development": ["The Principate of the first two centuries saw relative stability, the ‘Pax Romana’, though with frontier wars and crises. The third century brought civil war and fiscal crisis, which Diocletian and Constantine met with administrative reform. Constantine’s legalization of Christianity and the founding of Constantinople shifted the empire’s center east."],
+        "political": ["Emperors held a mix of republican offices and military command, with the army and Senate both shaping succession. A provincial administration of governors, equestrian officials and local city councils governed under Roman law. Citizenship was extended gradually, and in 212 CE nearly all free inhabitants received it."],
+        "society": ["Society was hierarchical: senators, equestrians, citizens, freed people and enslaved people. Urban life featured forums, baths, amphitheaters and aqueducts. Latin served in the west and Greek in the east, and local cultures persisted under Roman rule."],
+        "religion": ["Romans practiced a polytheistic state religion and tolerated many provincial cults, including emperor worship. Christianity spread despite episodic persecution and became the favored faith under Constantine, and the state religion by the end of the fourth century."],
+        "economy": ["A vast trade network moved grain, olive oil, wine and luxuries along sea lanes and roads. Egypt and North Africa fed Rome; the state minted a common coinage. Slavery was a core labor institution, and agricultural estates and mines produced for the market."],
+        "military": ["The professional legions, supported by auxiliaries, defended long frontiers and built roads, forts and walls such as Hadrian’s Wall. Military pay and veteran settlement were major state expenditures, and the army’s loyalty influenced politics."],
+        "achievements": ["Romans advanced engineering with concrete, aqueducts and roads, codified law that influenced later legal systems, and spread urban planning. Literature from Virgil to Tacitus and architecture such as the Pantheon and Colosseum remain famous."],
+        "legacy": ["The Western Empire ended in 476 CE with the deposition of Romulus Augustulus, though the Eastern Empire endured as Byzantium. Roman law, Latin and its Romance descendants, Christianity’s institutions, and the idea of empire shaped Europe and beyond."]
+      }
+    },
+    {
+      "id": "persian-empire",
+      "title": "The Persian Empire",
+      "description": "The Achaemenid state that united Southwest Asia and Egypt under a tolerant imperial administration.",
+      "location": "Iranian plateau at its core, extending from the Aegean and Egypt to the Indus",
+      "dateLabel": "c. 550–330 BCE (Achaemenid); later Persian dynasties followed",
+      "sections": {
+        "overview": ["The Achaemenid Persian Empire, founded by Cyrus the Great around 550 BCE, was the largest empire the world had yet seen. It linked peoples from Egypt to Central Asia in a single administrative system. ‘Persian Empire’ can also refer to later Iranian states such as the Parthian and Sasanian empires; this article focuses on the Achaemenid era."],
+        "location": ["Its heartland was Fars in southwestern Iran, with capitals at Pasargadae, Persepolis, Susa and Ecbatana. The empire stretched from Thrace and Egypt in the west to the Indus Valley and Central Asia in the east."],
+        "origins": ["Persians were an Iranian-speaking people who rose under Cyrus II, who overthrew the Medes, conquered Lydia and took Babylon in 539 BCE. His successors Cambyses II and Darius I added Egypt and parts of the Indus region."],
+        "development": ["Darius I (r. 522–486 BCE) reorganized the empire, built Persepolis and campaigned in Greece, leading to the defeats at Marathon (490 BCE). Xerxes’s invasion in 480 BCE failed at Salamis and Plataea. The empire remained powerful until Alexander of Macedon defeated Darius III, ending Achaemenid rule by 330 BCE."],
+        "political": ["The king of kings ruled through satraps, provincial governors who collected tribute and kept order, monitored by royal officials. A standardized administrative language, Imperial Aramaic, linked the provinces, and the Royal Road allowed rapid communication."],
+        "society": ["The empire was multicultural, and Persian kings often respected local religions and customs. The Cyrus Cylinder is often cited as an expression of this approach, though historians caution against reading it as a modern human rights charter. Court ceremony and monumental art emphasized royal order."],
+        "religion": ["Royal inscriptions invoke Ahura Mazda, and the Achaemenid court is often linked to Zoroastrian traditions, though the exact character of early royal religion is debated. Subject peoples kept their own cults, and Persian kings supported temples in Babylon, Egypt and Jerusalem."],
+        "economy": ["Tribute in silver, goods and labor fed the court, while gold darics and silver coins facilitated trade. Roads, canals and irrigation systems such as qanats supported agriculture and commerce across diverse regions."],
+        "military": ["The army combined Persian and Median cavalry and archers with levies from across the empire, and the elite ‘Immortals’ formed a core unit. The navy drew on Phoenician and Greek subject fleets."],
+        "achievements": ["Persian achievements include the Royal Road, imperial bureaucracy, grand architecture at Persepolis and Susa, and gardens (paradeisos) that influenced later traditions. The empire also fostered exchange of artistic styles and technologies across Eurasia."],
+        "legacy": ["Alexander’s conquest brought Greek rulers, but Persian administrative practices persisted under the Seleucids, and later Iranian states revived imperial traditions. Persian language and art continued to influence Islamic-era civilization."]
+      }
+    },
+    {
+      "id": "byzantine-empire",
+      "title": "The Byzantine Empire",
+      "description": "The Greek-speaking Roman Empire of the East, centered on Constantinople for over a thousand years.",
+      "location": "Constantinople and the eastern Mediterranean: Anatolia, the Balkans, and at times Italy and North Africa",
+      "dateLabel": "330–1453 CE",
+      "sections": {
+        "overview": ["The Byzantine Empire is the modern name for the eastern half of the Roman Empire as it continued after the fall of the West. Its people called themselves Romans. Centered on Constantinople, it preserved Roman law, Greek learning and Orthodox Christianity through the Middle Ages."],
+        "location": ["Constantinople, on the Bosporus, controlled routes between Europe and Asia and the Black Sea and Mediterranean. The empire’s territory shifted repeatedly: at its height under Justinian it included Italy, North Africa and southern Spain; later it shrank to Anatolia and the Balkans, and finally to little beyond its capital."],
+        "origins": ["Constantine I dedicated Constantinople in 330 CE as a new capital. The division of the empire became permanent after Theodosius I (d. 395). The Eastern Empire survived the fifth-century crises that overwhelmed the West."],
+        "development": ["Justinian I (r. 527–565) reconquered much of the western Mediterranean and codified Roman law. Arab conquests in the seventh century took Egypt, Syria and North Africa. A cultural revival under the Macedonian dynasty followed, but the defeat at Manzikert (1071), the Fourth Crusade’s sack of Constantinople (1204) and Ottoman expansion weakened the state until 1453."],
+        "political": ["The emperor was seen as God’s representative, ruling through a bureaucracy of officials and, from the seventh century, a system of military-administrative provinces called themes. Succession was often contested, and court politics were famously intricate."],
+        "society": ["Byzantine society was urban and literate by medieval standards, with a powerful aristocracy, a peasantry and a vibrant clergy. Constantinople’s hippodrome, churches and markets structured public life, and the Greek language became dominant."],
+        "religion": ["Orthodox Christianity shaped state and culture. Debates about doctrine, such as Iconoclasm in the eighth and ninth centuries, were also political. The split between the Latin and Greek churches culminated in the schism of 1054."],
+        "economy": ["Constantinople was a trade hub for silk, spices, grain and luxury goods. The gold solidus served as a stable international currency for centuries. The state regulated guilds and trade closely and developed a silk industry."],
+        "military": ["The army used heavy cavalry (cataphracts), the navy deployed ‘Greek fire’, and the massive Theodosian Walls protected Constantinople for a thousand years. Diplomacy, bribery and marriage alliances supplemented force."],
+        "achievements": ["Byzantium produced Hagia Sophia, the Corpus Juris Civilis, rich mosaic and icon traditions, and preserved ancient Greek texts. Its scholars and refugees helped transmit classical learning to Renaissance Italy."],
+        "legacy": ["Constantinople fell to the Ottomans under Mehmed II on 29 May 1453. Byzantine influence endured in Orthodox churches, in Slavic cultures through missionaries such as Cyril and Methodius, in law, and in art."]
+      }
+    },
+    {
+      "id": "mongol-empire",
+      "title": "The Mongol Empire",
+      "description": "The largest contiguous land empire in history, forged by Genghis Khan and his successors.",
+      "location": "From the Mongolian steppe across Eurasia, from Korea and China to Russia, Persia and Anatolia",
+      "dateLabel": "1206–1368 (as a unified empire, after which successor khanates continued)",
+      "sections": {
+        "overview": ["The Mongol Empire grew from a confederation of steppe tribes unified by Temüjin, proclaimed Genghis Khan in 1206. Within decades it conquered much of Eurasia and became the largest contiguous land empire in history, connecting East and West on an unprecedented scale."],
+        "location": ["The Mongol homeland lay on the steppes of present-day Mongolia. Conquests extended east into China and Korea, west into Russia, Eastern Europe, Persia, Iraq and Anatolia, with Karakorum and later Khanbaliq (Beijing) serving as capitals."],
+        "origins": ["Steppe tribes had long competed and formed shifting alliances. Temüjin rose through warfare and diplomacy, uniting the Mongol and Turkic tribes and organizing them into a disciplined military and administrative system based on merit and loyalty."],
+        "development": ["Genghis Khan conquered the Jin in northern China and the Khwarazmian Empire in Central Asia. His successors, including Ögedei, Möngke and Kublai, extended rule to Russia, the Middle East and all of China. After 1260 the empire fractured into four khanates: the Yuan in China, the Ilkhanate in Persia, the Chagatai Khanate and the Golden Horde."],
+        "political": ["Power rested in the khan and the family of Genghis, with decisions confirmed at the kurultai assembly. The Yassa law code, as reported by later sources, regulated conduct. Administrators from conquered peoples, including Persians, Chinese and Uyghurs, helped govern."],
+        "society": ["Mongol society was nomadic and clan-based, with women holding notable authority in the household and sometimes in politics. The empire promoted religious tolerance, and Buddhists, Muslims, Christians and Daoists enjoyed patronage at court."],
+        "religion": ["Traditional Mongol religion venerated the sky god Tengri and spirits. As the empire expanded, rulers adopted or patronized various faiths, and the western khanates (Ilkhanate, Golden Horde, Chagatai) gradually converted to Islam, while the Yuan favored Tibetan Buddhism."],
+        "economy": ["The empire safeguarded caravan routes, a stability often called the Pax Mongolica, facilitating exchange along the Silk Roads. The yam courier relay system, paper money in China, and passports for envoys supported communication and commerce."],
+        "military": ["Mongol armies relied on fast horse archers, discipline, intelligence gathering and flexible tactics such as feigned retreat. They adopted siege technology, including from Chinese and Persian engineers, and used terror and negotiation as strategic tools."],
+        "achievements": ["Beyond conquest, the Mongols connected distant civilizations, fostering exchange of ideas, technologies and goods. Travelers such as Marco Polo and Ibn Battuta moved within this connected world, and artistic and scientific exchange flourished, notably at the Ilkhanid observatory at Maragha."],
+        "legacy": ["Conquests brought devastation and large population loss in some regions; historians debate figures. The Yuan fell in 1368, and later Turco-Mongol rulers such as Timur and the Mughals claimed Mongol heritage. Some historians also link Mongol-era connectivity to the spread of the Black Death."]
+      }
+    },
+    {
+      "id": "maya-civilization",
+      "title": "Maya Civilization",
+      "description": "A Mesoamerican civilization of city-states, astronomy, mathematics and the most developed script of the pre-Columbian Americas.",
+      "location": "Southern Mexico, Guatemala, Belize, and parts of Honduras and El Salvador",
+      "dateLabel": "c. 2000 BCE–1697 CE (Classic period c. 250–900 CE)",
+      "sections": {
+        "overview": ["The Maya were a collection of related peoples who built an extensive network of city-states in Mesoamerica and, unlike the ‘lost civilization’ of popular myth, they never disappeared. Millions of Maya speakers live in the region today. The Classic period saw the height of monumental building and inscription."],
+        "location": ["The Maya area spans the Yucatán Peninsula, the Petén lowlands, the Guatemalan highlands and surrounding regions. Tropical lowland cities such as Tikal, Calakmul and Palenque contrasted with highland centers like Kaminaljuyú."],
+        "origins": ["Farming villages appeared by about 2000 BCE, and large ceremonial centers such as Nakbe and El Mirador arose in the Preclassic period. Early writing and calendrical systems developed with exchange among Mesoamerican cultures, including the Olmec and Zapotec."],
+        "development": ["During the Classic period (c. 250–900 CE), dozens of kingdoms rivaled one another, with long-running competition between Tikal and Calakmul. Many southern lowland cities declined in the ninth and tenth centuries, probably from drought, warfare, political fragmentation and environmental stress. Northern centers such as Chichén Itzá and later Mayapán rose, and Maya communities persisted until Spanish conquest, with the last independent kingdom, Nojpetén, falling in 1697."],
+        "political": ["Each city-state was led by a divine king (k’uhul ajaw) who claimed descent from gods and ancestors. Rulers performed rituals, waged war and formed alliances through marriage. Political power was decentralized, with no single Maya empire."],
+        "society": ["Society included nobles, scribes, artisans, farmers and laborers. Elite culture produced polychrome ceramics, carved stelae and murals. The Maya played a ritual ballgame with political and religious meaning."],
+        "religion": ["Maya religion centered on cycles of time, ancestors and gods such as the Maize God. Rituals included bloodletting, offerings and ceremonial architecture aligned with astronomical events. The Popol Vuh, recorded in the colonial period, preserves K’iche’ Maya mythology."],
+        "economy": ["Maize, beans and squash were staples, supported by terracing, raised fields and water management. Cacao, jade, obsidian, salt, feathers and textiles circulated in extensive trade networks. Cacao also served as a form of currency."],
+        "military": ["Warfare among city-states involved elite combatants, captive-taking and ritual humiliation, though also conquest and political subjugation. Inscriptions record battles and alliances."],
+        "achievements": ["The Maya developed a full writing system that combined logograms and syllabic signs, a sophisticated calendar including the Long Count, the concept of zero in mathematics, accurate astronomical observations such as Venus cycles, and monumental architecture."],
+        "legacy": ["Spanish colonial rule brought violence, disease and the burning of books, and only four Maya codices are generally accepted as surviving. Since the decipherment of the script in the late twentieth century, scholars can read much of the Classic-period record. Maya communities continue to preserve languages and traditions."]
+      }
+    },
+    {
+      "id": "aztec-civilization",
+      "title": "Aztec Civilization",
+      "description": "The Mexica and their allies, who built Tenochtitlan and dominated central Mexico before the Spanish conquest.",
+      "location": "The Valley of Mexico and surrounding regions of central Mexico, centered on Tenochtitlan",
+      "dateLabel": "c. 1325–1521 CE (Triple Alliance empire from 1428)",
+      "sections": {
+        "overview": ["‘Aztec’ commonly refers to the Nahuatl-speaking peoples of central Mexico, especially the Mexica of Tenochtitlan and their Triple Alliance partners, Texcoco and Tlacopan. Their empire rose in the fifteenth century and was overthrown by Spanish and Indigenous allied forces in 1521."],
+        "location": ["Tenochtitlan was built on an island in Lake Texcoco, where Mexico City stands today. The empire’s core was the Valley of Mexico, with tributary provinces stretching to the Gulf Coast and the Pacific."],
+        "origins": ["According to their own traditions, the Mexica migrated from a legendary homeland, Aztlan, and settled on the lake islands around 1325. Initially subordinate to the city of Azcapotzalco, they joined with Texcoco and Tlacopan to defeat it in 1428, founding the Triple Alliance."],
+        "development": ["Under rulers such as Itzcoatl, Motecuhzoma I and Ahuitzotl, the alliance expanded by conquest and tribute. Motecuhzoma II (Moctezuma) ruled when Hernán Cortés arrived in 1519. Disease, Spanish weapons and alliances with Indigenous groups resentful of Aztec tribute led to the fall of Tenochtitlan in August 1521."],
+        "political": ["Rule was exercised through a hegemonic system: conquered city-states generally kept local rulers but paid tribute and provided troops. The tlatoani, or ‘speaker’, led Tenochtitlan, and a council of nobles helped choose him."],
+        "society": ["Society was divided into nobles (pipiltin), commoners (macehualtin), and unfree workers. Education was widespread, with calmecac schools for elites and telpochcalli for commoners. Poetry, music, and featherwork were highly valued."],
+        "religion": ["Aztec religion was polytheistic, with deities including Huitzilopochtli, Tlaloc and Quetzalcoatl, and a cosmos structured by cycles of creation and destruction. Human sacrifice was central to state ritual and is well attested, though interpretations of its scale and meaning are debated."],
+        "economy": ["Intensive agriculture used chinampas, artificial plots in the lake that produced multiple harvests. Markets such as Tlatelolco amazed Spanish observers, and long-distance merchants, the pochteca, also acted as informants. Tribute supplied cloth, food, and luxury goods."],
+        "military": ["Warfare was both a political and religious activity, and young men gained status by capturing prisoners. Armies used obsidian-edged weapons (macuahuitl), atlatls and quilted armor, with large logistics supported by tribute."],
+        "achievements": ["Tenochtitlan featured causeways, aqueducts, a Great Temple, and urban planning that impressed visitors. Aztec scholars kept codices, calendars and poetry, and their agricultural engineering remains admired."],
+        "legacy": ["After the conquest, Nahua communities persisted under colonial rule; Nahuatl is still spoken by well over a million people. Tenochtitlan’s ruins lie beneath Mexico City, with the Templo Mayor excavated in the late twentieth century."]
+      }
+    },
+    {
+      "id": "inca-empire",
+      "title": "The Inca Empire",
+      "description": "Tawantinsuyu, the largest empire of the pre-Columbian Americas, bound together by roads and record-keeping without writing.",
+      "location": "The Andes from modern Ecuador to Chile, with the capital at Cusco",
+      "dateLabel": "c. 1438–1533 CE",
+      "sections": {
+        "overview": ["The Inca Empire, called Tawantinsuyu or ‘the four parts together’, was the largest state in pre-Columbian America. In less than a century it united up to ten million people along the Andes, governing a landscape of extreme altitude and diversity without a written script or the wheel for transport."],
+        "location": ["The empire ran along the Andean spine from southern Colombia through Ecuador, Peru, Bolivia and northern Chile to northwestern Argentina. Cusco, in the southern highlands of Peru, served as its sacred and political capital."],
+        "origins": ["Inca tradition describes a founding dynasty in the Cusco valley, but the empire’s rapid growth began with Pachacuti, who took the throne around 1438 after a victory over the Chanka. His successors Topa Inca and Huayna Capac extended its borders."],
+        "development": ["Conquest was combined with alliance and relocation. Huayna Capac’s death around 1527, possibly from an epidemic that preceded the Spanish arrival, sparked a civil war between his sons Huáscar and Atahualpa. Francisco Pizarro captured Atahualpa at Cajamarca in 1532, and Cusco fell in 1533. Resistance continued from Vilcabamba until 1572."],
+        "political": ["The Sapa Inca was considered a descendant of the sun god Inti. The empire was divided into four quarters and further provinces under governors. The mit’a labor tax required communities to work on state projects, and the state redistributed goods through storehouses."],
+        "society": ["Society was organized in kin-based communities called ayllus, which worked land collectively. Conquered peoples were sometimes relocated (mitmaq) to secure territories. Quechua was promoted as an administrative language."],
+        "religion": ["Religion honored Inti, Viracocha, Pachamama and sacred places (huacas). Mummified ancestors were venerated and consulted, and festivals and offerings, including rarely, child sacrifice (capacocha), linked the state to the sacred landscape."],
+        "economy": ["Terraced agriculture produced maize and potatoes at varied altitudes, freeze-dried foods stored for years, and llamas and alpacas provided wool and transport. Instead of markets or money, the state coordinated labor and distributed goods."],
+        "military": ["Armies of conscripted soldiers used slings, clubs, spears and bronze or stone weapons, relying on roads and way stations for supply. Fortresses such as Sacsayhuamán showcased imperial power."],
+        "achievements": ["The Inca built over 30,000 kilometers of roads with rope bridges, a postal relay of runners (chasqui), and precisely fitted stone architecture at Machu Picchu and Cusco. Their khipu, knotted cords, recorded numerical and possibly narrative information."],
+        "legacy": ["Spanish rule dismantled the state but Andean communities maintained languages, textiles and agricultural practices. Quechua remains widely spoken, and the Qhapaq Ñan road system is a UNESCO World Heritage Site."]
+      }
+    },
+    {
+      "id": "srivijaya",
+      "title": "Srivijaya",
+      "description": "A maritime Buddhist empire based in Sumatra that controlled the straits linking the Indian Ocean and the South China Sea.",
+      "location": "Southeastern Sumatra (Palembang) with influence over the Malacca and Sunda straits and parts of the Malay Peninsula",
+      "dateLabel": "c. 7th–13th century CE",
+      "sections": {
+        "overview": ["Srivijaya was a thalassocracy, a state whose power rested on sea trade, centered on Sumatra. For several centuries it dominated the maritime routes between India and China, and was a major center of Buddhist learning in Southeast Asia."],
+        "location": ["Its core lay around the Musi River at Palembang in southern Sumatra. Control of the Strait of Malacca and the Sunda Strait allowed it to tax and protect passing ships, with satellite ports along the Sumatran and Malay coasts."],
+        "origins": ["The state’s first clear evidence comes from late seventh-century inscriptions in Old Malay, such as the Kedukan Bukit inscription dated 683 CE, and from Chinese pilgrim accounts. The monk Yijing visited around 671 and 689, describing a thriving Buddhist community."],
+        "development": ["Srivijaya extended influence over ports in Sumatra, the Malay Peninsula and western Java through the eighth to eleventh centuries. A rivalry with the Chola dynasty, including Chola raids in 1025, weakened its hold. Trade shifted and regional centers such as Jambi rose, and by the thirteenth and fourteenth centuries Srivijaya’s power had faded as Majapahit and Malay sultanates emerged."],
+        "political": ["Srivijaya was probably a network of vassal ports loyal to a central ruler, the maharaja, rather than a tightly governed territory. Oaths of loyalty, recorded in inscriptions, bound local chiefs to the center, and sea peoples contributed naval power."],
+        "society": ["The multi-ethnic port society included Malay, Indian, Chinese and Arab merchants and monks. Old Malay became a language of administration and religion, and later formed a foundation for Malay and Indonesian as lingua francas."],
+        "religion": ["Mahayana and Vajrayana Buddhism flourished, and Srivijaya attracted pilgrims and scholars from across Asia, among them Atisha, who studied there in the eleventh century. Hindu and local traditions were also present."],
+        "economy": ["Prosperity came from trade in spices, camphor, resin, gold, ceramics and silk, and from port dues. Chinese records note tribute missions to the Tang and Song courts, which also granted commercial privileges."],
+        "military": ["Naval power was important to police the straits and suppress piracy, though details are sparse. Alliances and tribute from coastal communities supplied ships and crews."],
+        "achievements": ["Srivijaya fostered Buddhist scholarship, international diplomacy, and the spread of Old Malay inscriptions. The Muara Takus and Muaro Jambi temple sites, and artifacts around Palembang, illustrate its cultural reach."],
+        "legacy": ["The empire was largely forgotten until the French scholar George Cœdès published his identification of Srivijaya in 1918. It remains an important reference in Indonesian historical memory about maritime unity, and research on its capital’s precise location continues."]
+      }
+    },
+    {
+      "id": "majapahit",
+      "title": "Majapahit",
+      "description": "The Hindu-Buddhist empire of East Java that dominated much of maritime Southeast Asia in the fourteenth century.",
+      "location": "East Java, with a capital at Trowulan and tributary networks across the Indonesian archipelago and the Malay world",
+      "dateLabel": "1293–c. 1527 CE",
+      "sections": {
+        "overview": ["Majapahit was an Indianized kingdom centered in East Java that, in the fourteenth century, claimed authority across much of the Indonesian archipelago. It left a rich literary and artistic heritage and is a major point of reference in Indonesian historical memory."],
+        "location": ["The capital stood at Trowulan on the Brantas river plain of East Java, with the river providing a route to the sea. The kingdom’s sphere of influence reached Sumatra, Bali, Kalimantan, Sulawesi and the eastern islands, though the extent of real control is debated."],
+        "origins": ["After the fall of the Singhasari kingdom, Raden Wijaya, with support from Mongol-Yuan forces sent to punish Singhasari’s king, established Majapahit in 1293 and then turned on his former allies. He took the royal name Kertarajasa."],
+        "development": ["The empire peaked under Queen Tribhuwana Tunggadewi and especially Hayam Wuruk (r. 1350–1389), with the chief minister Gajah Mada reportedly vowing to unify the archipelago (the Palapa oath). After 1389 succession disputes, notably the Paregreg war, and the rise of Islamic coastal sultanates weakened the kingdom, which ended around the early sixteenth century."],
+        "political": ["The kingdom was organized with a king at the center and relatives and officials governing provinces. Outer regions were tributary, linked by alliance and obligation rather than direct administration, and loyalty was maintained through ritual and marriage."],
+        "society": ["The Nagarakretagama, written in 1365 by Prapanca, describes court life and pilgrimage. Society blended Hindu-Shaiva and Buddhist elements with Javanese custom. Villages supported temples and the court through taxes and labor."],
+        "religion": ["Shaivism and Buddhism coexisted, expressed in the motto Bhinneka Tunggal Ika found in the Kakawin Sutasoma by Mpu Tantular, which later became Indonesia’s national motto, though in its original context it described harmony between the two faiths."],
+        "economy": ["Wet-rice agriculture on Java’s fertile plains underpinned the economy, along with trade in spices, rice and textiles through ports such as Tuban and Gresik. Chinese coins circulated widely."],
+        "military": ["Majapahit used a navy to project power across the archipelago and military expeditions to assert tributary claims, including the campaign on Bali in 1343. Details of the army’s organization are less certain."],
+        "achievements": ["Majapahit art and architecture are seen in brick temples such as Candi Bajang Ratu, in terracotta, and in literature including the Pararaton and Nagarakretagama. Its legal and administrative texts also survive."],
+        "legacy": ["Islam gradually became dominant in coastal Java, and Majapahit’s elites relocated, partly to Bali, where aspects of its culture persist. In the twentieth century, Indonesian nationalists drew on Majapahit as a symbol of archipelagic unity."]
+      }
+    },
+    {
+      "id": "ottoman-empire",
+      "title": "The Ottoman Empire",
+      "description": "A multi-ethnic Islamic empire that ruled Southeast Europe, Anatolia, the Middle East and North Africa for over six centuries.",
+      "location": "Anatolia and the Balkans at its core, extending across the Middle East, North Africa and parts of Central Europe",
+      "dateLabel": "c. 1299–1922 CE",
+      "sections": {
+        "overview": ["The Ottoman Empire began as a small frontier principality in northwestern Anatolia and grew into one of the world’s great early modern empires. Its sultans ruled diverse Muslim, Christian and Jewish populations from their capital at Constantinople (Istanbul) after 1453."],
+        "location": ["At its height in the sixteenth and seventeenth centuries the empire controlled the Balkans, Hungary, Anatolia, Syria, Iraq, Egypt, the Hijaz and much of North Africa, bordering the Mediterranean, Black Sea and Red Sea."],
+        "origins": ["The dynasty is named for Osman I, a Turkic leader whose beylik arose around 1299 in the borderlands of the declining Byzantine Empire. His successors expanded into the Balkans, crossing into Europe in the fourteenth century."],
+        "development": ["The capture of Constantinople in 1453 under Mehmed II marked the empire’s emergence as a major power. Selim I conquered Syria and Egypt in 1516–17, and Suleiman the Magnificent (r. 1520–1566) brought the empire to its zenith, besieging Vienna in 1529. From the late seventeenth century the empire lost territory and underwent reform in the nineteenth century (Tanzimat). It entered the First World War on the side of the Central Powers and was dissolved after the war, with the sultanate abolished in 1922 and the Republic of Turkey proclaimed in 1923."],
+        "political": ["The sultan headed a dynastic state with a vizierate and a professional bureaucracy. The devshirme system recruited some Christian boys into the Janissary corps and administration. The millet system allowed religious communities to manage their own affairs under imperial oversight."],
+        "society": ["The empire was multi-ethnic and multi-religious, with Turks, Arabs, Greeks, Armenians, Slavs, Jews and many others. Coffeehouses, bazaars and imperial cities such as Istanbul, Cairo and Damascus were cultural hubs."],
+        "religion": ["Sunni Islam was the state religion, with the sultan claiming the title of caliph in later centuries. Non-Muslims paid special taxes but typically had legal autonomy in family and religious matters. Sufi orders were influential."],
+        "economy": ["The empire controlled major trade routes between Europe, Asia and Africa, and levied taxes, customs and agricultural revenue. The timar system gave cavalry soldiers rights to revenue. In later centuries European competition and new sea routes reshaped trade."],
+        "military": ["Early Ottoman strength lay in cavalry and the well-trained Janissary infantry, with early adoption of gunpowder weapons and artillery. A strong navy contested the Mediterranean, including at the Battle of Lepanto (1571)."],
+        "achievements": ["The empire’s master architect Mimar Sinan designed mosques such as the Süleymaniye, and Ottoman achievements include court poetry, miniature painting, ceramics from Iznik, calligraphy, music and a distinctive cuisine."],
+        "legacy": ["The empire’s dissolution created new states across the Balkans and the Middle East, and its legacies, including borders and communal relations, remain subjects of intense historical debate. Its architecture and cultural traditions remain widely visible."]
+      }
+    }
+  ]
+}

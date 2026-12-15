@@ -1,0 +1,48 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { LANGS, useT } from '../../lib/i18n';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const { lang } = Astro.params as { lang: 'en' | 'id' };
+const t = useT(lang);
+const body = {
+  en: {
+    vision: ['A world where anyone can walk through human history the way they walk through a great museum: freely, with curiosity, and with trustworthy guidance.'],
+    mission: ['To make history readable, connected and beautiful. CHRONOS pairs careful, plain-language writing with a calm visual design, so that a single article invites the next one.'],
+    what: ['CHRONOS is a static, bilingual (English and Indonesian) digital encyclopedia. It covers civilizations, events and historical figures across six broad periods and eight themes, linked by timelines, an atlas and a search.', 'It is a launch edition. Articles are condensed overviews, not exhaustive monographs, and the archive is intended to grow.'],
+    edit: ['Each article is written in both languages as a counterpart, not run through automatic translation. Dates are given as ranges where scholars disagree and are marked approximate (c.) when they are. Contested topics are described with the main positions rather than a single verdict.', 'Every entry closes with a reading list of published books and links to the home pages of major reference sources.'],
+    method: ['Entries are written from established secondary scholarship and standard reference works. The reading lists show the type of source behind each entry. Readers who need to cite a claim should consult the listed works directly, not this site.'],
+    acc: ['We aim for accuracy but do not claim perfection. Please treat CHRONOS as a starting point. Where evidence is thin (for example early prehistory or the Indus script) the text says so. If you find an error, it should be corrected at the source data and republished.'],
+    img: ['No photograph on this site is presented as something it is not. In this launch edition the gallery and article plates are original CHRONOS illustrations: schematic artistic interpretations, not photographs, artifacts or reproductions of artworks. Each plate states its source and license.', 'Real images from museums and open archives will be added only when the license is verified, with creator, source, license and date recorded in the gallery data file.'],
+    disc: ['CHRONOS is an educational project. It is not a peer-reviewed publication and not a substitute for academic sources. Map outlines of empires are rough, schematic approximations of maximum extent, not legal or exact borders.'],
+    tech: ['The site is generated ahead of time with Astro and served as plain static files. It has no database, accounts or tracking. Bookmarks, reading progress and language choice are stored only in your own browser (localStorage). Search, the atlas and the daily “On This Day” list run locally from files shipped with the site.'],
+  },
+  id: {
+    vision: ['Dunia tempat siapa pun bisa menelusuri sejarah manusia seperti berjalan di museum besar: bebas, penuh rasa ingin tahu, dengan panduan yang dapat dipercaya.'],
+    mission: ['Membuat sejarah mudah dibaca, saling terhubung, dan indah. CHRONOS memadukan tulisan yang cermat dan bahasa lugas dengan desain visual yang tenang, sehingga satu artikel mengajak ke artikel berikutnya.'],
+    what: ['CHRONOS adalah ensiklopedia digital statis dwibahasa (Inggris dan Indonesia). Isinya peradaban, peristiwa, dan tokoh sejarah di enam periode besar dan delapan tema, dihubungkan oleh lini masa, atlas, dan pencarian.', 'Ini adalah edisi peluncuran. Artikel berupa ringkasan padat, bukan monograf lengkap, dan arsip ini dimaksudkan terus bertambah.'],
+    edit: ['Setiap artikel ditulis dalam kedua bahasa sebagai padanan, bukan hasil terjemahan otomatis. Tanggal diberikan sebagai rentang bila ahli berbeda pendapat dan ditandai perkiraan (sekitar) bila memang demikian. Topik yang diperdebatkan dijelaskan dengan posisi utamanya, bukan satu vonis.', 'Setiap entri ditutup dengan daftar bacaan berupa buku terbitan dan tautan ke beranda sumber rujukan besar.'],
+    method: ['Entri disusun dari kajian sekunder yang mapan dan karya rujukan standar. Daftar bacaan menunjukkan jenis sumber di balik tiap entri. Pembaca yang perlu mengutip suatu klaim sebaiknya membuka karya yang tercantum, bukan situs ini.'],
+    acc: ['Kami berusaha akurat tetapi tidak mengklaim sempurna. Anggaplah CHRONOS sebagai titik awal. Bila bukti tipis (misalnya prasejarah awal atau aksara Indus), teks menyatakannya. Jika Anda menemukan kekeliruan, perbaikan dilakukan pada data sumber lalu diterbitkan ulang.'],
+    img: ['Tidak ada foto di situs ini yang disajikan sebagai sesuatu yang bukan dirinya. Pada edisi peluncuran ini, galeri dan lempeng artikel adalah ilustrasi orisinal CHRONOS: tafsir artistik skematis, bukan foto, artefak, atau reproduksi karya seni. Tiap lempeng menyebut sumber dan lisensinya.', 'Gambar asli dari museum dan arsip terbuka hanya akan ditambahkan setelah lisensinya terverifikasi, dengan pencipta, sumber, lisensi, dan tanggal tercatat di berkas data galeri.'],
+    disc: ['CHRONOS adalah proyek edukasi. Bukan terbitan yang ditelaah sejawat dan bukan pengganti sumber akademik. Garis wilayah kekaisaran pada peta adalah perkiraan kasar dan skematis atas luas maksimum, bukan batas hukum atau tepat.'],
+    tech: ['Situs dibuat lebih dulu dengan Astro dan disajikan sebagai berkas statis biasa. Tanpa basis data, akun, atau pelacakan. Markah, progres baca, dan pilihan bahasa disimpan hanya di peramban Anda (localStorage). Pencarian, atlas, dan daftar “Hari Ini dalam Sejarah” berjalan lokal dari berkas yang dikirim bersama situs.'],
+  },
+}[lang];
+const secs = [['vision', 'vision'], ['mission', 'mission'], ['what', 'what'], ['edit', 'editorial'], ['method', 'method'], ['acc', 'accuracy'], ['img', 'attribution'], ['disc', 'disclaimer'], ['tech', 'tech']] as const;
+---
+<MainLayout lang={lang} title={t('page.about.title')} description={t('page.about.desc')} path="about/" section="about">
+  <section class="border-b border-line bg-gradient-to-b from-ink-2 to-ink"><div class="wrap pt-8 pb-12">
+    <Breadcrumbs lang={lang} crumbs={[{ name: t('nav.home'), href: `/${lang}/` }, { name: t('page.about.title') }]} />
+    <h1 class="serif h-display mt-8">{t('page.about.title')}</h1>
+    <p class="lede mt-5">{t('page.about.desc')}</p>
+  </div></section>
+  <div class="wrap section grid lg:grid-cols-[16rem_minmax(0,42rem)] gap-12">
+    <nav class="toc hidden lg:block sticky top-28 self-start" aria-label={t('meta.toc')}>
+      {secs.map(([k, id]) => <a href={`#${id}`}>{t(`about.${k}.h`)}</a>)}
+    </nav>
+    <article class="prose-chronos">
+      {secs.map(([k, id]) => <section><h2 id={id}>{t(`about.${k}.h`)}</h2>{body[k].map((p) => <p>{p}</p>)}</section>)}
+    </article>
+  </div>
+</MainLayout>

@@ -1,0 +1,77 @@
+---
+import MainLayout from '../../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Icon from '../../../components/Icon.astro';
+import { getPeriods, getEntries } from '../../../lib/data';
+import { LANGS, useT, fmtRange } from '../../../lib/i18n';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const { lang } = Astro.params as { lang: 'en' | 'id' };
+const t = useT(lang);
+const periods = await getPeriods(lang);
+const entries = await getEntries(lang);
+---
+<MainLayout lang={lang} title={t('page.timeline.title')} description={t('page.timeline.desc')} path="timeline/" section="timeline">
+  <section class="border-b border-line bg-gradient-to-b from-ink-2 to-ink">
+    <div class="wrap pt-8 pb-12">
+      <Breadcrumbs lang={lang} crumbs={[{ name: t('nav.home'), href: `/${lang}/` }, { name: t('page.timeline.title') }]} />
+      <h1 class="serif h-display mt-8">{t('page.timeline.title')}</h1>
+      <p class="lede mt-5">{t('page.timeline.desc')}</p>
+      <p class="mt-6 border-l-2 border-gold-dim pl-4 text-mute text-[.95rem] max-w-3xl">{t('tl.periodization')}</p>
+    </div>
+  </section>
+
+  <section class="section" data-timeline>
+    <div class="wrap">
+      <p class="label mb-4">{t('tl.jump')}</p>
+      <div role="tablist" aria-label={t('page.timeline.title')} class="flex gap-0 overflow-x-auto border-b border-line -mx-5 px-5 md:mx-0 md:px-0 snap-x" style="scrollbar-width:thin">
+        {periods.map((p, i) => (
+          <button type="button" role="tab" id={`tab-${p.id}`} data-tl-tab={p.id} aria-controls={`panel-${p.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}
+            class="snap-start shrink-0 text-left px-4 sm:px-6 py-4 min-h-[3.5rem] border-b-2 border-transparent aria-selected:border-gold aria-selected:text-gold text-mute hover:text-paper transition-colors">
+            <span class="meta block">0{i + 1}</span>
+            <span class="font-serif text-xl sm:text-2xl whitespace-nowrap">{p.title}</span>
+          </button>
+        ))}
+      </div>
+
+      {periods.map((p, i) => {
+        const inP = entries.filter((e) => e.period === p.id);
+        return (
+          <div role="tabpanel" id={`panel-${p.id}`} aria-labelledby={`tab-${p.id}`} data-tl-panel={p.id} hidden={i !== 0} class="pt-10 grid lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-5">
+              <p class="label">{t('tl.range')}</p>
+              <p class="meta mt-1 text-paper normal-case tracking-normal">{p.range}</p>
+              <h2 class="serif h-1 mt-4">{p.title}</h2>
+              <p class="lede mt-4">{p.description}</p>
+              <p class="text-[.98rem] text-[#d9d5ca] mt-5">{p.intro[0]}</p>
+              <div class="flex flex-wrap gap-3 mt-7">
+                <a class="btn btn-solid" href={p.url}>{t('btn.read')}<Icon name="arrow-right" /></a>
+                {i > 0 && <button type="button" class="btn" data-tl-go={periods[i - 1].id}><Icon name="chevron-left" />{periods[i - 1].title}</button>}
+                {i < periods.length - 1 && <button type="button" class="btn" data-tl-go={periods[i + 1].id}>{periods[i + 1].title}<Icon name="chevron-right" /></button>}
+              </div>
+            </div>
+            <div class="lg:col-span-7">
+              <ol class="relative border-l border-gold-dim ml-2 grid gap-6">
+                {p.milestones.map((m) => (
+                  <li class="pl-6 relative">
+                    <span class="absolute -left-[5px] top-2 size-2.5 rounded-full bg-gold"></span>
+                    <p class="meta text-gold">{m.y}</p>
+                    <p class="text-paper mt-1">{m.t}</p>
+                  </li>
+                ))}
+              </ol>
+              {inP.length > 0 && (
+                <div class="mt-10">
+                  <p class="label mb-3">{t('per.civs')} · {t('per.events')} · {t('per.figures')}</p>
+                  <div class="flex flex-wrap gap-2">
+                    {inP.sort((a, b) => a.date.start - b.date.start).map((e) => <a class="chip hover:border-gold hover:text-gold" href={e.url}>{e.title}</a>)}
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        );
+      })}
+      <noscript><style>[data-tl-panel][hidden]{display:grid !important}</style></noscript>
+    </div>
+  </section>
+</MainLayout>

@@ -1,0 +1,88 @@
+---
+import MainLayout from '../../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Card from '../../../components/Card.astro';
+import Icon from '../../../components/Icon.astro';
+import { getPeriods, getEntries, getEntryById, readingFor, onlineRefs, type Entry } from '../../../lib/data';
+import { LANGS, useT } from '../../../lib/i18n';
+export async function getStaticPaths() {
+  const out = [];
+  const byLang = { en: await getPeriods('en'), id: await getPeriods('id') };
+  for (const lang of LANGS) for (const p of byLang[lang]) {
+    const alt = { en: byLang.en.find((x) => x.id === p.id)!.url, id: byLang.id.find((x) => x.id === p.id)!.url };
+    out.push({ params: { lang, slug: p.slug[lang] }, props: { id: p.id, alt } });
+  }
+  return out;
+}
+const { lang, slug } = Astro.params as { lang: 'en' | 'id'; slug: string };
+const { id, alt } = Astro.props as { id: string; alt: { en: string; id: string } };
+const t = useT(lang);
+const periods = await getPeriods(lang);
+const idx = periods.findIndex((p) => p.id === id);
+const p = periods[idx];
+const all = await getEntries(lang);
+const extra = (await Promise.all((p.extra.civilizations ?? []).map((i) => getEntryById(lang, i)))).filter(Boolean) as Entry[];
+const inP = all.filter((e) => e.period === id);
+const civs = [...inP.filter((e) => e.type === 'civilizations'), ...extra.filter((x) => !inP.includes(x))];
+const events = inP.filter((e) => e.type === 'events');
+const figs = inP.filter((e) => e.type === 'figures');
+const kindOf = (x: Entry) => x.type === 'civilizations' ? t('cat.civilizations') : x.type === 'events' ? t('cat.events') : t('cat.figures');
+const reading = readingFor(id);
+const online = onlineRefs('period', p.title, lang);
+const prev = periods[idx - 1], next = periods[idx + 1];
+const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, inLanguage: lang, author: { '@type': 'Organization', name: 'CHRONOS' }, mainEntityOfPage: 'https://chronos.vercel.app' + p.url }];
+---
+<MainLayout lang={lang} title={p.title} description={p.description} path={`timeline/${slug}/`} alt={alt} section="timeline" ogType="article" jsonLd={ld}>
+  <section class="border-b border-line bg-gradient-to-b from-ink-2 to-ink">
+    <div class="wrap pt-8 pb-12">
+      <Breadcrumbs lang={lang} crumbs={[{ name: t('nav.home'), href: `/${lang}/` }, { name: t('nav.timeline'), href: `/${lang}/timeline/` }, { name: p.title }]} />
+      <p class="label mt-8">{t('cat.periods')} 0{idx + 1}</p>
+      <h1 class="serif h-display mt-3">{p.title}</h1>
+      <p class="font-serif italic text-mute text-2xl mt-2"><span lang={lang === 'en' ? 'id' : 'en'}>{p.altTitle}</span></p>
+      <p class="lede mt-5">{p.description}</p>
+      <p class="meta mt-5 text-paper normal-case tracking-normal">{t('tl.range')}: {p.range}</p>
+      <p class="mt-6 border-l-2 border-gold-dim pl-4 text-mute text-[.95rem] max-w-3xl">{t('tl.periodization')}</p>
+    </div>
+  </section>
+
+  <div class="wrap section grid lg:grid-cols-[minmax(0,42rem)_1fr] gap-14">
+    <article class="prose-chronos">
+      <section><h2 id="intro">{t('per.intro')}</h2>{p.intro.map((x, i) => <p class={i === 0 ? 'dropcap' : ''}>{x}</p>)}</section>
+      <section><h2 id="background">{t('per.background')}</h2>{p.background.map((x) => <p>{x}</p>)}</section>
+      <section><h2 id="developments">{t('per.developments')}</h2><ul>{p.developments.map((x) => <li class="mb-2">{x}</li>)}</ul></section>
+      <section>
+        <h2 id="events">{t('per.events')}</h2>
+        <ol class="relative border-l border-gold-dim ml-2 grid gap-5 !pl-0 list-none">
+          {p.milestones.map((m) => <li class="pl-6 relative"><span class="absolute -left-[5px] top-2 size-2.5 rounded-full bg-gold"></span><p class="meta text-gold !mb-1">{m.y}</p><p class="!mb-0">{m.t}</p></li>)}
+        </ol>
+      </section>
+      <section id="reading">
+        <h2>{t('per.reading')}</h2>
+        <ul class="grid gap-3 !pl-0 list-none">
+          {reading.map((r) => <li class="border-l-2 border-gold-dim pl-4 text-[.95rem]">{r.a}, <em>{r.t}</em>{r.y && ` (${r.y})`}{r.p && `, ${r.p}`}.</li>)}
+          {online.map((o) => <li class="border-l-2 border-line pl-4 text-[.95rem]"><a href={o.u} rel="noopener noreferrer" target="_blank">{o.n}</a></li>)}
+        </ul>
+      </section>
+    </article>
+    <aside class="hidden lg:block">
+      <nav class="toc sticky top-28" aria-label={t('meta.toc')}>
+        <p class="label mb-4">{t('meta.on')}</p>
+        <a href="#intro">{t('per.intro')}</a><a href="#background">{t('per.background')}</a><a href="#developments">{t('per.developments')}</a><a href="#events">{t('per.events')}</a><a href="#people">{t('per.figures')}</a><a href="#civs">{t('per.civs')}</a><a href="#reading">{t('per.reading')}</a>
+      </nav>
+    </aside>
+  </div>
+
+  {events.length > 0 && <section class="border-t border-line"><div class="wrap py-14"><h2 class="serif h-2 mb-6">{t('sec.events')}</h2><div class="grid-cards c3">{events.map((x) => <Card lang={lang} id={`pe-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div></div></section>}
+  <section id="people" class="border-t border-line bg-ink-2"><div class="wrap py-14"><h2 class="serif h-2 mb-6">{t('per.figures')}</h2>
+    {figs.length ? <div class="grid-cards c3">{figs.map((x) => <Card lang={lang} id={`pf-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div>
+    : <p class="text-mute">{lang === 'en' ? 'No individual profiles from this period are in the archive yet. Prehistoric people are known from archaeology, not from named biographies.' : 'Belum ada profil individu dari periode ini di arsip. Manusia prasejarah dikenal dari arkeologi, bukan dari biografi bernama.'}</p>}
+  </div></section>
+  <section id="civs" class="border-t border-line"><div class="wrap py-14"><h2 class="serif h-2 mb-6">{t('per.civs')}</h2>
+    {civs.length ? <div class="grid-cards c3">{civs.map((x) => <Card lang={lang} id={`pc-${x.id}`} url={x.url} title={x.title} alt={x.altTitle} description={x.description} motif={x.motif} kind={kindOf(x)} meta={x.dateLabel.split(' (')[0]} />)}</div> : <p class="text-mute">—</p>}
+  </div></section>
+
+  <nav class="border-t border-line" aria-label="Period navigation"><div class="wrap py-8 flex justify-between gap-4 flex-wrap">
+    {prev ? <a class="btn" href={prev.url}><Icon name="chevron-left" />{prev.title}</a> : <span />}
+    {next ? <a class="btn" href={next.url}>{next.title}<Icon name="chevron-right" /></a> : <span />}
+  </div></nav>
+</MainLayout>

@@ -1,0 +1,52 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Plate from '../../components/Plate.astro';
+import Lightbox from '../../components/Lightbox.astro';
+import { getPeriods } from '../../lib/data';
+import { LANGS, useT } from '../../lib/i18n';
+import gallery from '../../data/gallery.json';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const { lang } = Astro.params as { lang: 'en' | 'id' };
+const t = useT(lang);
+const periods = await getPeriods(lang);
+const pName = (id: string) => periods.find((p) => p.id === id)?.title ?? id;
+const cats = ['architecture', 'artifacts', 'manuscripts', 'maps', 'paintings', 'photography', 'museum'];
+const used = new Set(gallery.map((g) => g.category));
+---
+<MainLayout lang={lang} title={t('page.gallery.title')} description={t('page.gallery.desc')} path="gallery/" section="gallery">
+  <section class="border-b border-line bg-gradient-to-b from-ink-2 to-ink"><div class="wrap pt-8 pb-12">
+    <Breadcrumbs lang={lang} crumbs={[{ name: t('nav.home'), href: `/${lang}/` }, { name: t('page.gallery.title') }]} />
+    <h1 class="serif h-display mt-8">{t('page.gallery.title')}</h1>
+    <p class="lede mt-5">{t('page.gallery.desc')}</p>
+    <p class="mt-6 border-l-2 border-gold-dim pl-4 text-mute text-[.95rem] max-w-3xl">{t('gal.note')} <a href={`/${lang}/about/#attribution`} class="text-gold border-b border-gold-dim">{t('about.img.h')}</a></p>
+  </div></section>
+  <section class="section" data-filter-root><div class="wrap">
+    <div class="flex flex-wrap gap-2 mb-10" data-filter-group role="group" aria-label={t('meta.category')}>
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">{t('gal.all')} ({gallery.length})</button>
+      {cats.filter((c) => used.has(c)).map((c) => <button type="button" class="chip" data-filter={c} aria-pressed="false">{t(`gal.cat.${c}`)}</button>)}
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {gallery.map((g) => (
+        <figure id={g.id} data-filter-item={g.category} class="card fade-up">
+          <button type="button" class="block w-full text-left cursor-zoom-in" data-lb data-title={g.title[lang]} data-caption={g.caption[lang]} data-meta={`${pName(g.period)} · ${g.location[lang]} · ${g.source} · ${g.license}`} aria-label={`${g.title[lang]} — ${t('btn.open')}`}>
+            <Plate motif={g.motif} id={`g-${g.id}`} />
+          </button>
+          <figcaption class="p-5">
+            <p class="label">{t(`gal.cat.${g.category}`)}</p>
+            <h2 class="serif h-3 mt-2">{g.title[lang]}</h2>
+            <p class="text-mute text-[.93rem] mt-2">{g.caption[lang]}</p>
+            <dl class="mt-4 grid gap-1 text-[.8rem] text-mute border-t border-line pt-3">
+              <div><dt class="inline meta">{t('gal.period')}: </dt><dd class="inline">{pName(g.period)}</dd></div>
+              <div><dt class="inline meta">{t('gal.location')}: </dt><dd class="inline">{g.location[lang]}</dd></div>
+              <div><dt class="inline meta">{t('gal.source')}: </dt><dd class="inline">{g.source}</dd></div>
+              <div><dt class="inline meta">{t('gal.license')}: </dt><dd class="inline">{g.license}</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+    <p class="mt-12 text-mute text-[.95rem] max-w-3xl">{lang === 'en' ? 'Paintings, archival photography and museum collections are not shown yet: they will be added only with verified open licenses and full attribution.' : 'Lukisan, fotografi arsip, dan koleksi museum belum ditampilkan: akan ditambahkan hanya dengan lisensi terbuka terverifikasi dan atribusi lengkap.'}</p>
+  </div></section>
+  <Lightbox lang={lang} />
+</MainLayout>

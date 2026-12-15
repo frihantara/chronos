@@ -1,0 +1,354 @@
+[
+ {
+  "id": "g-ziggurat",
+  "motif": "ziggurat",
+  "category": "architecture",
+  "period": "ancient",
+  "title": {
+   "en": "Stepped temple tower",
+   "id": "Menara kuil berundak"
+  },
+  "caption": {
+   "en": "A schematic ziggurat of the kind that rose over Mesopotamian cities, each stage a platform for the city’s patron deity.",
+   "id": "Ziggurat skematis seperti yang menjulang di kota-kota Mesopotamia, tiap undak adalah landasan bagi dewa pelindung kota."
+  },
+  "location": {
+   "en": "Southern Mesopotamia (modern Iraq)",
+   "id": "Mesopotamia selatan (Irak modern)"
+  },
+  "ref": "mesopotamia",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-pyramid",
+  "motif": "pyramid",
+  "category": "architecture",
+  "period": "ancient",
+  "title": {
+   "en": "Pyramids and desert sun",
+   "id": "Piramida dan matahari gurun"
+  },
+  "caption": {
+   "en": "A simplified view of Old Kingdom pyramid tombs on the Nile’s west bank. Proportions are stylized.",
+   "id": "Pandangan sederhana makam piramida Kerajaan Lama di tepi barat Nil. Proporsi digayakan."
+  },
+  "location": {
+   "en": "Nile Valley, Egypt",
+   "id": "Lembah Nil, Mesir"
+  },
+  "ref": "ancient-egypt",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-column",
+  "motif": "column",
+  "category": "architecture",
+  "period": "ancient",
+  "title": {
+   "en": "Doric colonnade",
+   "id": "Barisan tiang Doria"
+  },
+  "caption": {
+   "en": "A generic Greek temple front in the Doric manner, five columns beneath a pediment. Not a depiction of a specific temple.",
+   "id": "Muka kuil Yunani generik bergaya Doria, lima tiang di bawah pedimen. Bukan gambaran kuil tertentu."
+  },
+  "location": {
+   "en": "Greek world",
+   "id": "Dunia Yunani"
+  },
+  "ref": "ancient-greece",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-arch",
+  "motif": "arch",
+  "category": "architecture",
+  "period": "ancient",
+  "title": {
+   "en": "Roman arcade",
+   "id": "Arkade Romawi"
+  },
+  "caption": {
+   "en": "Round arches in tiers, the structural idea behind Roman aqueducts, bridges and amphitheaters.",
+   "id": "Lengkung bundar bertingkat, gagasan struktural di balik saluran air, jembatan, dan amfiteater Romawi."
+  },
+  "location": {
+   "en": "Roman Mediterranean",
+   "id": "Mediterania Romawi"
+  },
+  "ref": "roman-empire",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-dome",
+  "motif": "dome",
+  "category": "architecture",
+  "period": "medieval",
+  "title": {
+   "en": "Domed basilica",
+   "id": "Basilika berkubah"
+  },
+  "caption": {
+   "en": "A large central dome on a square base with semi-domes, the signature solution of Byzantine church builders.",
+   "id": "Kubah pusat besar di atas dasar persegi dengan setengah kubah, solusi khas para pembangun gereja Bizantium."
+  },
+  "location": {
+   "en": "Eastern Mediterranean",
+   "id": "Mediterania timur"
+  },
+  "ref": "byzantine-empire",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-maya",
+  "motif": "steppyramid",
+  "category": "architecture",
+  "period": "ancient",
+  "title": {
+   "en": "Stepped temple-pyramid",
+   "id": "Piramida kuil berundak"
+  },
+  "caption": {
+   "en": "A stylized Maya temple on a stepped platform with a summit shrine and a central stair.",
+   "id": "Kuil Maya bergaya di atas landasan berundak dengan kuil puncak dan tangga tengah."
+  },
+  "location": {
+   "en": "Mesoamerica",
+   "id": "Mesoamerika"
+  },
+  "ref": "maya-civilization",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-inca",
+  "motif": "terraces",
+  "category": "architecture",
+  "period": "early-modern",
+  "title": {
+   "en": "Andean agricultural terraces",
+   "id": "Teras pertanian Andes"
+  },
+  "caption": {
+   "en": "Terraced hillsides allowed farming at varied altitudes across the Inca realm.",
+   "id": "Lereng berteras memungkinkan pertanian di berbagai ketinggian di wilayah Inca."
+  },
+  "location": {
+   "en": "Andes, South America",
+   "id": "Andes, Amerika Selatan"
+  },
+  "ref": "inca-empire",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-majapahit",
+  "motif": "splitgate",
+  "category": "architecture",
+  "period": "medieval",
+  "title": {
+   "en": "Split gate",
+   "id": "Gerbang terbelah"
+  },
+  "caption": {
+   "en": "A split gateway in the manner of the candi bentar tradition of Java and Bali, a design associated with East Javanese brickwork.",
+   "id": "Gerbang terbelah menurut tradisi candi bentar Jawa dan Bali, rancangan yang dikaitkan dengan bata Jawa Timur."
+  },
+  "location": {
+   "en": "East Java, Indonesia",
+   "id": "Jawa Timur, Indonesia"
+  },
+  "ref": "majapahit",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-bronze",
+  "motif": "bronze",
+  "category": "artifacts",
+  "period": "ancient",
+  "title": {
+   "en": "Bronze ritual vessel",
+   "id": "Bejana ritual perunggu"
+  },
+  "caption": {
+   "en": "A tripod ritual vessel in the manner of early Chinese bronze casting, used in ancestor offerings.",
+   "id": "Bejana ritual berkaki tiga menurut pengecoran perunggu Tiongkok awal, dipakai dalam persembahan leluhur."
+  },
+  "location": {
+   "en": "Yellow River basin, China",
+   "id": "Lembah Sungai Kuning, Tiongkok"
+  },
+  "ref": "ancient-china",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-sun",
+  "motif": "sun",
+  "category": "artifacts",
+  "period": "early-modern",
+  "title": {
+   "en": "Solar calendar motif",
+   "id": "Motif kalender surya"
+  },
+  "caption": {
+   "en": "A radiating sun disc in concentric rings, a motif common in Mesoamerican calendrical art. Original design, not a copy of any museum object.",
+   "id": "Cakram matahari memancar dalam cincin konsentris, motif umum dalam seni kalender Mesoamerika. Rancangan orisinal, bukan salinan benda museum mana pun."
+  },
+  "location": {
+   "en": "Valley of Mexico",
+   "id": "Lembah Meksiko"
+  },
+  "ref": "aztec-civilization",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-stone",
+  "motif": "stone",
+  "category": "artifacts",
+  "period": "prehistoric",
+  "title": {
+   "en": "Hand axe",
+   "id": "Kapak genggam"
+  },
+  "caption": {
+   "en": "A flaked stone hand axe, among the longest-used tool forms in human history.",
+   "id": "Kapak genggam batu serpih, salah satu bentuk perkakas yang paling lama dipakai dalam sejarah manusia."
+  },
+  "location": {
+   "en": "Africa, Europe and Asia",
+   "id": "Afrika, Eropa, dan Asia"
+  },
+  "ref": null,
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-ship",
+  "motif": "ship",
+  "category": "artifacts",
+  "period": "medieval",
+  "title": {
+   "en": "Trading vessel of the maritime realm",
+   "id": "Kapal dagang negeri maritim"
+  },
+  "caption": {
+   "en": "An outrigger-style sailing vessel of the kind that carried goods between the Indonesian archipelago, India and China.",
+   "id": "Kapal layar bercadik seperti yang membawa barang antara Nusantara, India, dan Tiongkok."
+  },
+  "location": {
+   "en": "Straits of Malacca and Sunda",
+   "id": "Selat Malaka dan Sunda"
+  },
+  "ref": "srivijaya",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-book",
+  "motif": "book",
+  "category": "manuscripts",
+  "period": "medieval",
+  "title": {
+   "en": "Open codex",
+   "id": "Kodeks terbuka"
+  },
+  "caption": {
+   "en": "An open bound manuscript with ruled columns. A symbol of the scholarly work that preserved and transmitted ancient learning.",
+   "id": "Naskah berjilid terbuka dengan kolom bergaris. Lambang kerja keilmuan yang melestarikan dan menyalurkan pengetahuan kuno."
+  },
+  "location": {
+   "en": "Islamic world and Europe",
+   "id": "Dunia Islam dan Eropa"
+  },
+  "ref": "ibn-sina",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-proportion",
+  "motif": "vitruvian",
+  "category": "manuscripts",
+  "period": "early-modern",
+  "title": {
+   "en": "Study in geometric proportion",
+   "id": "Kajian proporsi geometris"
+  },
+  "caption": {
+   "en": "A circle and a square in shared proportion, a classical idea revived by Renaissance architects and artists. Original geometric study.",
+   "id": "Lingkaran dan persegi dalam proporsi bersama, gagasan klasik yang dihidupkan lagi arsitek dan seniman Renaisans. Kajian geometris orisinal."
+  },
+  "location": {
+   "en": "Renaissance Italy",
+   "id": "Italia Renaisans"
+  },
+  "ref": "renaissance",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-routes",
+  "motif": "routes",
+  "category": "maps",
+  "period": "medieval",
+  "title": {
+   "en": "Trade routes, schematic",
+   "id": "Jalur dagang, skematis"
+  },
+  "caption": {
+   "en": "A schematic diagram of caravan and sea routes linking distant ports. For the interactive version see the World Atlas.",
+   "id": "Diagram skematis jalur kafilah dan laut yang menghubungkan pelabuhan jauh. Untuk versi interaktif lihat Atlas Dunia."
+  },
+  "location": {
+   "en": "Afro-Eurasia",
+   "id": "Afro-Eurasia"
+  },
+  "ref": null,
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ },
+ {
+  "id": "g-indus",
+  "motif": "grid",
+  "category": "maps",
+  "period": "ancient",
+  "title": {
+   "en": "Planned city grid",
+   "id": "Tata kota berkisi"
+  },
+  "caption": {
+   "en": "A schematic of the rectilinear street grid typical of Indus cities, with a citadel block.",
+   "id": "Skema tata jalan berkisi khas kota-kota Indus, dengan blok sitadel."
+  },
+  "location": {
+   "en": "Indus plains",
+   "id": "Dataran Indus"
+  },
+  "ref": "indus-valley",
+  "source": "CHRONOS original illustration",
+  "license": "Original artwork © CHRONOS; not a photograph or museum object",
+  "kind": "illustration"
+ }
+]

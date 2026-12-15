@@ -1,0 +1,158 @@
+{
+  "lang": "id",
+  "items": [
+    {
+      "id": "alexander-the-great",
+      "title": "Alexander Agung",
+      "description": "Raja Makedonia yang menaklukkan Kekaisaran Persia dan menyebarkan budaya Yunani dari Mesir hingga Indus.",
+      "role": "Raja Makedonia dan penakluk",
+      "location": "Makedonia, Kekaisaran Persia, Mesir, dan Asia Tengah",
+      "born": "Pella, Makedonia · Juli 356 SM",
+      "died": "Babilonia · Juni 323 SM",
+      "sections": {
+        "biography": ["Alexander III dari Makedonia lahir di Pella, putra Raja Filipus II dan Olympias. Sempat diajar Aristoteles, ia menjadi raja pada usia dua puluh setelah Filipus dibunuh pada 336 SM. Dalam tiga belas tahun ia memimpin pasukan dari Makedonia hingga perbatasan India tanpa pernah kalah dalam pertempuran besar."],
+        "background": ["Filipus II telah menyatukan sebagian besar Yunani di bawah kepemimpinan Makedonia dan membangun pasukan profesional yang tangguh. Persia, saingan besar yang menyerbu Yunani satu setengah abad sebelumnya, diperintah Darius III. Rencana kampanye melawan Persia adalah warisan Filipus kepada putranya."],
+        "achievements": ["Alexander mengalahkan Persia di Granikos (334 SM), Issos (333), dan Gaugamela (331), merebut Mesir, tempat ia mendirikan Aleksandria, dan mencapai Babilonia, Susa, dan Persepolis. Ia terus ke Asia Tengah dan menyeberangi Indus, memenangi Pertempuran Hydaspes pada 326 SM sebelum pasukannya menolak melangkah lebih jauh."],
+        "contributions": ["Kampanyenya membuka perdagangan dan pertukaran budaya antara Mediterania dan Asia, meluncurkan zaman Helenistik. Kota-kota yang didirikan atas namanya, termasuk banyak yang bernama Aleksandria, menjadi pusat bahasa dan keilmuan Yunani. Perpaduan praktik Makedonia, Yunani, dan Persia dalam administrasinya memengaruhi para penerusnya."],
+        "controversies": ["Penaklukan Alexander membawa korban jiwa yang sangat besar, dan episode seperti penghancuran Thebes dan pembakaran istana di Persepolis diperdebatkan. Pembunuhan perwira Kleitos dalam pertengkaran saat mabuk dan eksekusi rekan-rekannya atas tuduhan komplotan membentuk reputasinya, begitu pula penerimaannya atas adat istana Persia yang tidak disukai sebagian orang Makedonia."],
+        "legacy": ["Alexander wafat di Babilonia pada Juni 323 SM, pada usia tiga puluh dua tahun, kemungkinan karena demam, meskipun penjelasan lain telah diajukan. Kekaisarannya terpecah di antara para jenderalnya (Diadokhoi), mendirikan kerajaan Ptolemeus, Seleukid, dan Antigonid. Ia tetap menjadi arketipe kejeniusan militer dan ambisi kekaisaran, dipandang berbeda-beda sebagai pahlawan, visioner, dan penakluk."]
+      }
+    },
+    {
+      "id": "julius-caesar",
+      "title": "Julius Caesar",
+      "description": "Jenderal dan negarawan Romawi yang kebangkitannya mengakhiri Republik dan membuka jalan bagi Kekaisaran.",
+      "role": "Jenderal, negarawan, dan diktator Romawi",
+      "location": "Roma, Galia, Mesir",
+      "born": "Roma · 100 SM (secara tradisional 12 atau 13 Juli)",
+      "died": "Roma · 15 Maret 44 SM",
+      "sections": {
+        "biography": ["Gaius Julius Caesar lahir dalam keluarga patrisian tua dengan kekayaan sederhana. Ia menapaki karier politik Romawi sebagai kuaestor, praetor, dan konsul, serta membentuk aliansi tidak resmi yang dikenal sebagai Triumvirat Pertama bersama Pompeius dan Krassus. Komandonya di Galia menjadikannya termasyhur, kaya, dan kuat secara militer."],
+        "background": ["Republik Romawi akhir terbebani ketimpangan, jenderal ambisius dengan pasukan setia, dan persaingan politik keras antara faksi seperti populares dan optimates. Lembaga Senat kesulitan mengelola kekaisaran yang telah melampaui struktur negara-kotanya."],
+        "achievements": ["Antara 58 dan 50 SM Caesar menaklukkan Galia, yang ia gambarkan dalam Commentarii de Bello Gallico. Pada 49 SM ia menyeberangi Rubicon dan berperang saudara melawan Pompeius dan Senat, menang di Farsalus pada 48 SM. Ia kemudian berkampanye di Mesir, Asia Kecil, Afrika, dan Spanyol, dan diangkat sebagai diktator."],
+        "contributions": ["Sebagai diktator, ia menjalankan reformasi termasuk pengenalan kalender Julius pada 45 SM, keringanan utang, perluasan kewarganegaraan, pendirian koloni bagi veteran, dan proyek bangunan publik. Tulisannya tetap menjadi karya klasik prosa Latin."],
+        "controversies": ["Kampanye Caesar di Galia menimbulkan korban jiwa sangat besar di antara bangsa Galia, dan sebagian penulis kuno maupun modern menyebutnya kekejaman. Penyeberangannya di Rubicon dipandang banyak orang sebagai perebutan kekuasaan ilegal, dan pengangkatannya sebagai diktator seumur hidup mencemaskan para senator yang takut akan akhir Republik."],
+        "legacy": ["Sekelompok senator, termasuk Brutus dan Cassius, membunuh Caesar pada Idus Maret 44 SM. Perang saudara menyusul, berakhir dengan kemenangan pewaris angkatnya, Oktavianus, kelak Augustus, dan pembentukan Kekaisaran. Namanya menjadi gelar, seperti Kaiser dan Tsar, dan ia tetap sentral dalam perdebatan tentang kekuasaan, republikanisme, dan kepemimpinan."]
+      }
+    },
+    {
+      "id": "cleopatra",
+      "title": "Kleopatra VII",
+      "description": "Penguasa aktif terakhir Mesir Ptolemeus, diplomat cakap yang terseret perang saudara Romawi.",
+      "role": "Ratu Mesir, penguasa Ptolemeus terakhir",
+      "location": "Aleksandria, Mesir; Roma",
+      "born": "Aleksandria · 69 SM",
+      "died": "Aleksandria · 30 SM (secara tradisional 12 Agustus)",
+      "sections": {
+        "biography": ["Kleopatra VII Philopator berasal dari dinasti Ptolemeus, keturunan jenderal Yunani-Makedonia pengikut Alexander. Ia menjadi penguasa bersama ayahnya, Ptolemeus XII, pada 51 SM, lalu bersaing dengan saudaranya Ptolemeus XIII memperebutkan takhta. Sumber kuno menyebut ia menguasai beberapa bahasa, termasuk bahasa Mesir, yang tidak dikuasai para pendahulunya."],
+        "background": ["Pada abad pertama SM Mesir kaya tetapi bergantung pada kemurahan hati Romawi. Jenderal Romawi bersaing merebut pengaruh, dan perebutan suksesi dalam keluarga Ptolemeus membuat penguasa memerlukan dukungan luar."],
+        "achievements": ["Kleopatra mengamankan takhtanya dengan bantuan Julius Caesar, yang darinya ia memiliki seorang putra, Kaisarion. Setelah Caesar wafat, ia bersekutu dengan Marcus Antonius dan memerintah Mesir serta beberapa wilayah di Mediterania timur. Ia menampilkan diri dalam tradisi Mesir sebagai penjelmaan Isis, memperkuat legitimasinya."],
+        "contributions": ["Ia memulihkan sebagian kekuatan dan kemakmuran Mesir melalui diplomasi, serta mendukung perekonomian dan pembangunan kuil. Pasokan gandum Mesir tetap vital bagi Roma, dan Kleopatra memanfaatkan daya tawar itu dengan lihai."],
+        "controversies": ["Sebagian besar catatan tentang Kleopatra berasal dari penulis Romawi yang memusuhinya, yang menekankan rayuan dan kemewahan, citra yang kemudian diperkuat seni dan film. Sejarawan modern justru menekankan kemampuan politik dan administrasinya. Rincian seperti cara kematiannya, secara tradisional dikaitkan dengan ular tedung, tetap tidak pasti."],
+        "legacy": ["Setelah dikalahkan Oktavianus di Aktium pada 31 SM dan jatuhnya Aleksandria, Kleopatra dan Antonius bunuh diri pada 30 SM. Mesir menjadi provinsi Romawi. Ia tetap menjadi tokoh kuat dalam sastra, seni, dan budaya populer, serta objek penilaian ulang ilmiah yang berlanjut."]
+      }
+    },
+    {
+      "id": "genghis-khan",
+      "title": "Jenghis Khan",
+      "description": "Pendiri Kekaisaran Mongol, yang menyatukan bangsa stepa dan memulai penaklukan di seluruh Eurasia.",
+      "role": "Pendiri dan khan pertama Kekaisaran Mongol",
+      "location": "Stepa Mongolia; Asia Tengah; Tiongkok utara",
+      "born": "Dekat Sungai Onon, Mongolia · sekitar 1162 (tanggal tidak pasti)",
+      "died": "Saat kampanye melawan Xia Barat · Agustus 1227",
+      "sections": {
+        "biography": ["Lahir sebagai Temüjin dari kepala suku Mongol, Yesügei, ia hidup dalam kesulitan setelah ayahnya wafat, bergantung pada kerabat dan sekutu. Melalui aliansi cerdik, keterampilan militer, dan kekejaman ia mengalahkan saingan seperti suku Tatar dan Naiman. Pada 1206 majelis pemimpin Mongol memproklamasikannya Jenghis Khan, ‘penguasa semesta’ atau ‘penguasa garang’."],
+        "background": ["Stepa terbagi di antara konfederasi yang saling bersaing, dengan aliansi yang terus berubah. Negara tetangga, termasuk Dinasti Jin di Tiongkok utara, memanipulasi perpecahan ini untuk menjaga kaum nomaden tetap lemah."],
+        "achievements": ["Ia menyatukan suku Mongol dan Turki, menata pasukan dalam satuan desimal, mengangkat komandan berdasarkan kecakapan, dan menaklukkan Xia Barat, sebagian besar wilayah Jin, serta Kekaisaran Khwarazmia. Saat ia wafat, kekuasaan Mongol membentang dari Tiongkok utara hingga Laut Kaspia."],
+        "contributions": ["Jenghis memerintahkan penciptaan aksara Mongol yang diadaptasi dari tulisan Uighur, mendukung jaringan kurir, dan mengizinkan kebebasan beragama. Pemerintahannya melindungi jalur dagang, dan para penerusnya melanjutkan ekspansi yang melahirkan kekaisaran darat berkesinambungan terbesar dalam sejarah."],
+        "controversies": ["Kampanye Mongol, terutama terhadap kota Khwarazmia seperti Nishapur, Merv, dan Bukhara, membawa pembunuhan massal dan kehancuran. Sejarawan memperdebatkan skala korban, yang mungkin dibesar-besarkan penulis kronik abad pertengahan, tetapi kebrutalannya tidak diragukan. Sebagian penulis juga memuji perannya memungkinkan pertukaran budaya, dan pandangan tentangnya sangat beragam antarwilayah."],
+        "legacy": ["Jenghis wafat pada 1227 saat berkampanye melawan Xia Barat; letak makamnya tidak diketahui. Keturunannya memerintah di Tiongkok, Persia, Rusia, dan Asia Tengah. Di Mongolia modern ia adalah tokoh pendiri bangsa, sedangkan di wilayah lain ingatan akan penaklukannya masih menyakitkan."]
+      }
+    },
+    {
+      "id": "ibn-sina",
+      "title": "Ibnu Sina (Avicenna)",
+      "description": "Polimatik Persia yang karya Canon of Medicine dan filsafatnya membentuk pemikiran Islam dan Eropa abad pertengahan.",
+      "role": "Dokter, filsuf, dan polimatik",
+      "location": "Bukhara, Rayy, Isfahan, Hamadan (Iran Raya)",
+      "born": "Afshana, dekat Bukhara · 980",
+      "died": "Hamadan · Juni 1037",
+      "sections": {
+        "biography": ["Abu Ali al-Husayn bin Abdullah bin Sina, dikenal di Eropa Latin sebagai Avicenna, lahir dekat Bukhara di wilayah Samaniyah. Menurut autobiografinya, ia menguasai hukum Islam, logika, matematika, dan kedokteran pada masa muda serta berpraktik sebagai dokter ketika masih remaja. Ia kemudian mengabdi di istana Khwarazm, Rayy, Hamadan, dan Isfahan."],
+        "background": ["Dunia Islam abad kesepuluh dan kesebelas adalah pusat penerjemahan dan keilmuan, menyerap tradisi Yunani, Persia, dan India. Bukhara adalah pusat intelektual terkemuka, dengan perpustakaan dan patronase dari istana Samaniyah."],
+        "achievements": ["Ibnu Sina menulis sekitar 450 karya, sekitar 240 di antaranya masih ada, meliputi kedokteran, filsafat, fisika, astronomi, musik, dan puisi. Karya utamanya mencakup al-Qanun fi al-Tibb (Canon of Medicine) dan Kitab al-Shifa (Kitab Penyembuhan), ensiklopedia filsafat."],
+        "contributions": ["Canon menyistematisasi pengetahuan kedokteran, menggambarkan penyakit, diagnosis, farmakologi, dan gagasan penularan, serta diterjemahkan ke bahasa Latin pada abad kedua belas. Ia menjadi buku teks standar di universitas Eropa selama berabad-abad. Dalam filsafat, ia mengembangkan argumen seperti eksperimen pikiran ‘manusia melayang’ dan pembedaan antara esensi dan eksistensi."],
+        "controversies": ["Sebagian ulama, terutama al-Ghazali, mengkritik bagian filsafatnya, seperti pandangannya tentang keabadian dunia dan kebangkitan jasmani. Reputasinya di dunia Islam abad pertengahan karenanya diperdebatkan, meskipun pengaruhnya sangat luas."],
+        "legacy": ["Ibnu Sina wafat di Hamadan pada 1037, dan makamnya di sana menjadi penanda kota. Pemikirannya memengaruhi filsafat dan kedokteran Islam, pemikir skolastik seperti Thomas Aquinas, dan perkembangan pendidikan kedokteran Eropa. Ia dihormati di dunia berbahasa Persia, dunia Islam, dan lebih luas lagi."]
+      }
+    },
+    {
+      "id": "leonardo-da-vinci",
+      "title": "Leonardo da Vinci",
+      "description": "Pelukis, insinyur, dan pengamat alam Renaisans Italia yang catatannya merentang seni dan sains.",
+      "role": "Pelukis, insinyur, dan filsuf alam",
+      "location": "Florensia, Milan, Roma, Prancis",
+      "born": "Vinci, Republik Florensia · 15 April 1452",
+      "died": "Amboise, Prancis · 2 Mei 1519",
+      "sections": {
+        "biography": ["Leonardo lahir dekat Vinci, anak tidak sah dari seorang notaris, Ser Piero, dan perempuan desa, Caterina. Magang di Florensia pada seniman Andrea del Verrocchio, ia kemudian bekerja untuk Ludovico Sforza di Milan, di Florensia, di Roma, dan akhirnya untuk Francis I dari Prancis, yang memberinya kediaman dekat Amboise."],
+        "background": ["Florensia Renaisans memadukan perdagangan, perbankan, dan patronase yang berkembang dengan bengkel yang melatih seniman dalam keterampilan teknis. Minat pada keilmuan klasik dan kajian alam mendorong rasa ingin tahu lintas disiplin."],
+        "achievements": ["Leonardo melukis Mona Lisa dan Perjamuan Terakhir, di antara sedikit lukisan yang masih ada dan dapat dipastikan sebagai karyanya. Buku catatannya berisi kajian anatomi, hidrolika, optika, geologi, penerbangan, dan rekayasa, termasuk rancangan mesin seperti alat terbang dan jembatan."],
+        "contributions": ["Tekniknya, sfumato, dan penguasaannya atas perspektif dan cahaya mengubah seni lukis. Gambar anatominya, berdasarkan pembedahan, luar biasa akurat. Leonardo menunjukkan bahwa seni dan pengamatan ilmiah dapat saling menguatkan, meskipun sebagian besar catatannya tidak diterbitkan semasa hidupnya."],
+        "controversies": ["Leonardo meninggalkan banyak karya yang belum selesai dan sering dikritik pelindungnya karena keterlambatan. Kisah populer modern sering melebih-lebihkannya sebagai penemu tunggal yang mendahului zamannya, sedangkan sarjana menekankan bahwa banyak gagasannya bagian dari tradisi rekayasa Renaisans yang lebih luas dan hanya sedikit rancangan yang dibangun."],
+        "legacy": ["Leonardo wafat pada 1519. Buku catatannya tersebar dan ditemukan kembali secara bertahap, dan lukisannya menjadi ikon seni Barat. Ia dipandang sebagai ‘manusia Renaisans’ sejati, meskipun sarjana mencatat istilah itu menyederhanakan karier yang kompleks."]
+      }
+    },
+    {
+      "id": "napoleon-bonaparte",
+      "title": "Napoleon Bonaparte",
+      "description": "Jenderal Prancis yang bangkit dari Revolusi menjadi Kaisar dan membentuk ulang hukum dan politik Eropa.",
+      "role": "Jenderal, Konsul Pertama, dan Kaisar Prancis",
+      "location": "Prancis dan Eropa; Mesir; Santa Helena",
+      "born": "Ajaccio, Korsika · 15 Agustus 1769",
+      "died": "Longwood, Santa Helena · 5 Mei 1821",
+      "sections": {
+        "biography": ["Lahir di Korsika dari keluarga bangsawan kecil, Napoleone di Buonaparte dilatih sebagai perwira artileri di Prancis. Ia naik cepat dalam perang Revolusi, terutama di Italia pada 1796–97 dan Mesir pada 1798–99. Pada November 1799 ia merebut kekuasaan lewat kudeta, menjadi Konsul Pertama, dan memahkotai dirinya sebagai Kaisar pada 1804."],
+        "background": ["Revolusi melepaskan ketidakstabilan politik dan perang dengan kekuatan Eropa lain. Perwira berbakat dapat naik cepat, dan Direktori yang lemah mengandalkan jenderal demi stabilitas dan keberhasilan militer."],
+        "achievements": ["Napoleon meraih kemenangan menentukan di Marengo, Austerlitz, Jena, dan Wagram serta menciptakan Eropa yang didominasi Prancis. Ia menata ulang negara, mendirikan Bank Prancis, memusatkan administrasi, dan mensponsori Kitab Undang-Undang Sipil 1804, dikenal sebagai Kode Napoleon."],
+        "contributions": ["Kode itu mengukuhkan kesetaraan hukum, hak milik, dan hukum perkawinan sekuler, serta memengaruhi sistem hukum di seluruh dunia. Reformasinya di bidang pendidikan, administrasi, dan infrastruktur bertahan melebihi kekaisarannya, dan ekspedisi Mesir menyumbang pada Egiptologi melalui penemuan Batu Rosetta."],
+        "controversies": ["Napoleon memerintah secara otoriter, menyensor pers dan menekan oposisi, dan perangnya menewaskan jutaan orang. Ia menghidupkan kembali perbudakan di koloni Prancis pada 1802, yang memicu konflik di Saint-Domingue (Haiti). Sejarawan memperdebatkan apakah ia pewaris Revolusi atau orang yang mengakhirinya."],
+        "legacy": ["Setelah invasi Rusia yang membawa bencana pada 1812 dan kekalahan pada 1813–14, Napoleon turun takhta dan diasingkan ke Elba. Ia kembali untuk Seratus Hari tetapi dikalahkan di Waterloo pada Juni 1815 dan diasingkan ke Santa Helena, tempat ia wafat. Warisan hukum dan administrasinya bertahan, dan ia tetap menjadi salah satu tokoh sejarah yang paling banyak dikaji dan diperdebatkan."]
+      }
+    },
+    {
+      "id": "isaac-newton",
+      "title": "Isaac Newton",
+      "description": "Matematikawan dan filsuf alam Inggris yang merumuskan hukum gerak dan gravitasi universal.",
+      "role": "Matematikawan, fisikawan, dan filsuf alam",
+      "location": "Woolsthorpe, Cambridge, London",
+      "born": "Woolsthorpe, Lincolnshire · 25 Desember 1642 (kalender Julian; 4 Januari 1643 kalender Gregorian)",
+      "died": "Kensington, London · 20 Maret 1727 (kalender Julian; 31 Maret kalender Gregorian)",
+      "sections": {
+        "biography": ["Newton lahir prematur di Lincolnshire pedesaan setelah ayahnya wafat. Ia belajar di Trinity College, Cambridge, dan selama tahun wabah 1665–66, ketika universitas ditutup, ia mengembangkan gagasan awal kalkulus, optika, dan gravitasi di rumah. Ia menjadi Profesor Matematika Lucasian pada 1669."],
+        "background": ["Abad ketujuh belas adalah zaman Revolusi Ilmiah, dengan Kopernikus, Kepler, dan Galileo telah menantang kosmologi lama. Royal Society, didirikan pada 1660, menyediakan forum bagi filsafat alam eksperimental."],
+        "achievements": ["Dalam Philosophiae Naturalis Principia Mathematica (1687), Newton memaparkan tiga hukum gerak dan hukum gravitasi universal, menjelaskan orbit planet dan pasang surut. Opticks (1704) melaporkan eksperimen tentang cahaya dan warna, termasuk pemisahan cahaya putih dengan prisma."],
+        "contributions": ["Newton mengembangkan kalkulus (metode yang juga dirumuskan secara mandiri oleh Gottfried Leibniz), membuat teleskop pemantul praktis pertama, dan merumuskan kaidah penalaran empiris. Mekanikanya mendominasi fisika hingga revolusi relativitas dan teori kuantum abad kedua puluh."],
+        "controversies": ["Sengketa prioritas yang pahit dengan Leibniz tentang penemuan kalkulus melibatkan tuduhan plagiarisme dan dipengaruhi pemanfaatan jabatan Newton sebagai presiden Royal Society. Newton juga mencurahkan banyak waktu pada alkimia dan kronologi Alkitab, yang dikaji sejarawan sebagai bagian dari dunia intelektualnya."],
+        "legacy": ["Sebagai Master of the Royal Mint, Newton mengawasi pencetakan ulang koin 1696 dan dianugerahi gelar kesatria pada 1705. Ia wafat pada 1727 dan dimakamkan di Westminster Abbey. Karyanya mengubah sains dan membentuk citra Pencerahan tentang alam semesta yang teratur dan diatur hukum."]
+      }
+    },
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "description": "Fisikawan dan kimiawan Polandia-Prancis perintis penelitian radioaktivitas yang meraih dua Hadiah Nobel.",
+      "role": "Fisikawan dan kimiawan",
+      "location": "Warsawa, Paris",
+      "born": "Warsawa, saat itu di Kekaisaran Rusia · 7 November 1867",
+      "died": "Passy, Haute-Savoie, Prancis · 4 Juli 1934",
+      "sections": {
+        "biography": ["Lahir sebagai Maria Skłodowska di Warsawa, ia dilarang menempuh pendidikan tinggi bagi perempuan di Polandia di bawah kekuasaan Rusia dan pindah ke Paris pada 1891 untuk belajar di Sorbonne. Ia menikahi fisikawan Pierre Curie pada 1895, dan mereka bekerja bersama pada radioaktivitas, istilah yang ia ciptakan."],
+        "background": ["Dasawarsa 1890-an menyaksikan penemuan sinar-X oleh Röntgen dan radiasi uranium oleh Becquerel. Fisika berada di ambang pemahaman atom, tetapi bidang ini, seperti kebanyakan lembaga ilmiah, didominasi laki-laki."],
+        "achievements": ["Keluarga Curie menemukan polonium dan radium pada 1898, dan pada 1903 Marie, Pierre, dan Henri Becquerel berbagi Hadiah Nobel Fisika. Pada 1911 ia memenangi Hadiah Nobel Kimia atas karyanya tentang radium dan polonium, menjadi orang pertama yang meraih Hadiah Nobel di dua bidang sains."],
+        "contributions": ["Curie mengembangkan teknik mengisolasi isotop radioaktif dan mengusulkan bahwa radioaktivitas adalah sifat atom. Selama Perang Dunia I ia membantu melengkapi unit sinar-X bergerak, dijuluki ‘petites Curies’, untuk rumah sakit lapangan. Ia mendirikan lembaga penelitian di Paris dan Warsawa."],
+        "controversies": ["Curie menghadapi serangan pers yang xenofobik dan seksis, terutama pada 1911 terkait hubungan pribadinya setelah Pierre wafat pada 1906. Ia dan rekan-rekannya bekerja bertahun-tahun tanpa memahami risiko kesehatan radiasi, dan buku catatannya masih radioaktif hingga kini."],
+        "legacy": ["Marie Curie wafat pada 1934 karena anemia aplastik, kemungkinan akibat paparan radiasi jangka panjang. Putrinya, Irène Joliot-Curie, meraih Hadiah Nobel Kimia pada 1935. Marie Curie tetap menjadi teladan bagi perempuan dalam sains, dan penelitiannya meletakkan dasar fisika nuklir dan terapi kanker."]
+      }
+    }
+  ]
+}

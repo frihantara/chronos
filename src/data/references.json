@@ -1,0 +1,414 @@
+{
+ "mesopotamia": [
+  {
+   "a": "Marc Van De Mieroop",
+   "t": "A History of the Ancient Near East, ca. 3000–323 BC",
+   "y": "2004",
+   "p": "Blackwell"
+  }
+ ],
+ "ancient-egypt": [
+  {
+   "a": "Ian Shaw (ed.)",
+   "t": "The Oxford History of Ancient Egypt",
+   "y": "2000",
+   "p": "Oxford University Press"
+  }
+ ],
+ "indus-valley": [
+  {
+   "a": "Jonathan Mark Kenoyer",
+   "t": "Ancient Cities of the Indus Valley Civilization",
+   "y": "1998",
+   "p": "Oxford University Press"
+  }
+ ],
+ "ancient-china": [
+  {
+   "a": "Mark Edward Lewis",
+   "t": "The Early Chinese Empires: Qin and Han",
+   "y": "2007",
+   "p": "Harvard University Press"
+  }
+ ],
+ "ancient-greece": [
+  {
+   "a": "Robin Osborne",
+   "t": "Greece in the Making, 1200–479 BC",
+   "y": "1996",
+   "p": "Routledge"
+  }
+ ],
+ "roman-empire": [
+  {
+   "a": "Mary Beard",
+   "t": "SPQR: A History of Ancient Rome",
+   "y": "2015",
+   "p": "Profile Books"
+  }
+ ],
+ "persian-empire": [
+  {
+   "a": "Pierre Briant",
+   "t": "From Cyrus to Alexander: A History of the Persian Empire",
+   "y": "2002",
+   "p": "Eisenbrauns"
+  }
+ ],
+ "byzantine-empire": [
+  {
+   "a": "Judith Herrin",
+   "t": "Byzantium: The Surprising Life of a Medieval Empire",
+   "y": "2007",
+   "p": "Allen Lane"
+  }
+ ],
+ "mongol-empire": [
+  {
+   "a": "David Morgan",
+   "t": "The Mongols (2nd ed.)",
+   "y": "2007",
+   "p": "Blackwell"
+  }
+ ],
+ "maya-civilization": [
+  {
+   "a": "Michael D. Coe",
+   "t": "The Maya",
+   "y": "",
+   "p": "Thames & Hudson (multiple editions)"
+  }
+ ],
+ "aztec-civilization": [
+  {
+   "a": "Michael E. Smith",
+   "t": "The Aztecs (3rd ed.)",
+   "y": "2012",
+   "p": "Wiley-Blackwell"
+  }
+ ],
+ "inca-empire": [
+  {
+   "a": "Terence N. D’Altroy",
+   "t": "The Incas",
+   "y": "2002",
+   "p": "Blackwell"
+  }
+ ],
+ "srivijaya": [
+  {
+   "a": "Georges Cœdès",
+   "t": "The Indianized States of Southeast Asia",
+   "y": "1968",
+   "p": "East-West Center Press"
+  }
+ ],
+ "majapahit": [
+  {
+   "a": "M. C. Ricklefs",
+   "t": "A History of Modern Indonesia since c. 1200 (3rd ed.)",
+   "y": "2001",
+   "p": "Palgrave / Stanford University Press"
+  },
+  {
+   "a": "Georges Cœdès",
+   "t": "The Indianized States of Southeast Asia",
+   "y": "1968",
+   "p": "East-West Center Press"
+  }
+ ],
+ "ottoman-empire": [
+  {
+   "a": "Caroline Finkel",
+   "t": "Osman’s Dream: The Story of the Ottoman Empire, 1300–1923",
+   "y": "2005",
+   "p": "John Murray"
+  }
+ ],
+ "fall-of-western-roman-empire": [
+  {
+   "a": "Peter Heather",
+   "t": "The Fall of the Roman Empire",
+   "y": "2005",
+   "p": "Macmillan"
+  },
+  {
+   "a": "Bryan Ward-Perkins",
+   "t": "The Fall of Rome and the End of Civilization",
+   "y": "2005",
+   "p": "Oxford University Press"
+  }
+ ],
+ "norman-conquest": [
+  {
+   "a": "Marc Morris",
+   "t": "The Norman Conquest",
+   "y": "2012",
+   "p": "Hutchinson"
+  }
+ ],
+ "black-death": [
+  {
+   "a": "Ole J. Benedictow",
+   "t": "The Black Death, 1346–1353: The Complete History",
+   "y": "2004",
+   "p": "Boydell Press"
+  }
+ ],
+ "renaissance": [
+  {
+   "a": "Peter Burke",
+   "t": "The European Renaissance: Centres and Peripheries",
+   "y": "1998",
+   "p": "Blackwell"
+  },
+  {
+   "a": "Jacob Burckhardt",
+   "t": "The Civilization of the Renaissance in Italy (classic study)",
+   "y": "1860",
+   "p": ""
+  }
+ ],
+ "american-revolution": [
+  {
+   "a": "Gordon S. Wood",
+   "t": "The American Revolution: A History",
+   "y": "2002",
+   "p": "Modern Library"
+  }
+ ],
+ "french-revolution": [
+  {
+   "a": "William Doyle",
+   "t": "The Oxford History of the French Revolution",
+   "y": "1989",
+   "p": "Oxford University Press"
+  }
+ ],
+ "industrial-revolution": [
+  {
+   "a": "Robert C. Allen",
+   "t": "The British Industrial Revolution in Global Perspective",
+   "y": "2009",
+   "p": "Cambridge University Press"
+  }
+ ],
+ "world-war-i": [
+  {
+   "a": "Christopher Clark",
+   "t": "The Sleepwalkers: How Europe Went to War in 1914",
+   "y": "2012",
+   "p": "Allen Lane"
+  },
+  {
+   "a": "Hew Strachan",
+   "t": "The First World War",
+   "y": "2003",
+   "p": "Simon & Schuster"
+  }
+ ],
+ "world-war-ii": [
+  {
+   "a": "Gerhard L. Weinberg",
+   "t": "A World at Arms: A Global History of World War II",
+   "y": "1994",
+   "p": "Cambridge University Press"
+  },
+  {
+   "a": "Antony Beevor",
+   "t": "The Second World War",
+   "y": "2012",
+   "p": "Weidenfeld & Nicolson"
+  }
+ ],
+ "cold-war": [
+  {
+   "a": "John Lewis Gaddis",
+   "t": "The Cold War: A New History",
+   "y": "2005",
+   "p": "Penguin"
+  }
+ ],
+ "moon-landing": [
+  {
+   "a": "Andrew Chaikin",
+   "t": "A Man on the Moon",
+   "y": "1994",
+   "p": "Viking"
+  }
+ ],
+ "fall-of-berlin-wall": [
+  {
+   "a": "Mary Elise Sarotte",
+   "t": "The Collapse: The Accidental Opening of the Berlin Wall",
+   "y": "2014",
+   "p": "Basic Books"
+  }
+ ],
+ "indonesian-proclamation": [
+  {
+   "a": "M. C. Ricklefs",
+   "t": "A History of Modern Indonesia since c. 1200 (3rd ed.)",
+   "y": "2001",
+   "p": "Palgrave / Stanford University Press"
+  },
+  {
+   "a": "Benedict R. O’G. Anderson",
+   "t": "Java in a Time of Revolution: Occupation and Resistance, 1944–1946",
+   "y": "1972",
+   "p": "Cornell University Press"
+  }
+ ],
+ "fall-of-constantinople": [
+  {
+   "a": "Steven Runciman",
+   "t": "The Fall of Constantinople, 1453",
+   "y": "1965",
+   "p": "Cambridge University Press"
+  },
+  {
+   "a": "Roger Crowley",
+   "t": "1453: The Holy War for Constantinople and the Clash of Islam and the West",
+   "y": "2005",
+   "p": "Hyperion"
+  }
+ ],
+ "alexander-the-great": [
+  {
+   "a": "Paul Cartledge",
+   "t": "Alexander the Great: The Hunt for a New Past",
+   "y": "2004",
+   "p": "Macmillan"
+  },
+  {
+   "a": "Robin Lane Fox",
+   "t": "Alexander the Great",
+   "y": "1973",
+   "p": "Allen Lane"
+  }
+ ],
+ "julius-caesar": [
+  {
+   "a": "Adrian Goldsworthy",
+   "t": "Caesar: Life of a Colossus",
+   "y": "2006",
+   "p": "Yale University Press"
+  }
+ ],
+ "cleopatra": [
+  {
+   "a": "Stacy Schiff",
+   "t": "Cleopatra: A Life",
+   "y": "2010",
+   "p": "Little, Brown"
+  },
+  {
+   "a": "Duane W. Roller",
+   "t": "Cleopatra: A Biography",
+   "y": "2010",
+   "p": "Oxford University Press"
+  }
+ ],
+ "genghis-khan": [
+  {
+   "a": "Paul Ratchnevsky",
+   "t": "Genghis Khan: His Life and Legacy",
+   "y": "1991",
+   "p": "Blackwell"
+  }
+ ],
+ "ibn-sina": [
+  {
+   "a": "Dimitri Gutas",
+   "t": "Avicenna and the Aristotelian Tradition (2nd ed.)",
+   "y": "2014",
+   "p": "Brill"
+  },
+  {
+   "a": "Lenn E. Goodman",
+   "t": "Avicenna",
+   "y": "1992",
+   "p": "Routledge"
+  }
+ ],
+ "leonardo-da-vinci": [
+  {
+   "a": "Martin Kemp",
+   "t": "Leonardo da Vinci: The Marvellous Works of Nature and Man",
+   "y": "1981",
+   "p": "J. M. Dent"
+  }
+ ],
+ "napoleon-bonaparte": [
+  {
+   "a": "Andrew Roberts",
+   "t": "Napoleon: A Life",
+   "y": "2014",
+   "p": "Viking"
+  }
+ ],
+ "isaac-newton": [
+  {
+   "a": "Richard S. Westfall",
+   "t": "Never at Rest: A Biography of Isaac Newton",
+   "y": "1980",
+   "p": "Cambridge University Press"
+  }
+ ],
+ "marie-curie": [
+  {
+   "a": "Susan Quinn",
+   "t": "Marie Curie: A Life",
+   "y": "1995",
+   "p": "Simon & Schuster"
+  }
+ ],
+ "prehistoric": [
+  {
+   "a": "Chris Scarre (ed.)",
+   "t": "The Human Past: World Prehistory and the Development of Human Societies",
+   "y": "",
+   "p": "Thames & Hudson (multiple editions)"
+  }
+ ],
+ "ancient": [
+  {
+   "a": "Chris Scarre & Brian Fagan",
+   "t": "Ancient Civilizations (4th ed.)",
+   "y": "2016",
+   "p": "Routledge"
+  }
+ ],
+ "medieval": [
+  {
+   "a": "Chris Wickham",
+   "t": "Medieval Europe",
+   "y": "2016",
+   "p": "Yale University Press"
+  }
+ ],
+ "early-modern": [
+  {
+   "a": "Merry E. Wiesner-Hanks",
+   "t": "Early Modern Europe, 1450–1789",
+   "y": "2006",
+   "p": "Cambridge University Press"
+  }
+ ],
+ "modern": [
+  {
+   "a": "C. A. Bayly",
+   "t": "The Birth of the Modern World, 1780–1914",
+   "y": "2004",
+   "p": "Blackwell"
+  }
+ ],
+ "contemporary": [
+  {
+   "a": "Tony Judt",
+   "t": "Postwar: A History of Europe since 1945",
+   "y": "2005",
+   "p": "Penguin"
+  }
+ ]
+}

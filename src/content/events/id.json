@@ -1,0 +1,215 @@
+{
+  "lang": "id",
+  "items": [
+    {
+      "id": "fall-of-western-roman-empire",
+      "title": "Kejatuhan Kekaisaran Romawi Barat",
+      "description": "Runtuhnya otoritas kekaisaran di Barat secara bertahap, secara tradisional ditandai digulingkannya Romulus Augustulus pada 476 M.",
+      "location": "Italia dan provinsi barat Kekaisaran Romawi",
+      "dateLabel": "sekitar 376–476 M (tanggal akhir tradisional: 476)",
+      "sections": {
+        "overview": ["‘Kejatuhan’ Roma lebih merupakan transformasi panjang daripada satu peristiwa. Pada 476 M, Odoaker, komandan Germanik di Italia, menggulingkan kaisar belia Romulus Augustulus dan mengirim regalia kekaisaran ke Konstantinopel. Sejarawan memakai tahun itu sebagai penanda praktis, sambil memperdebatkan apakah masa ini lebih tepat disebut kejatuhan, transformasi, atau transisi."],
+        "background": ["Pada akhir abad keempat kekaisaran terbagi secara administratif dan sangat bergantung pada tentara non-Romawi. Perbatasannya di Rhein dan Donau mendapat tekanan dari bangsa seperti Goth, Vandal, Frank, dan Hun, sementara beban fiskal dan perang saudara melemahkan kendali pusat."],
+        "causes": ["Para sarjana menekankan kombinasi faktor: kekalahan militer seperti Adrianopel (378), ketidakstabilan politik dan perebutan takhta, tekanan ekonomi, migrasi dan invasi besar-besaran, serta hilangnya provinsi kaya pajak seperti Afrika Utara ke tangan Vandal pada 430-an. Bobot relatif kemerosotan internal dibanding tekanan eksternal masih diperdebatkan."],
+        "developments": ["Bangsa Goth di bawah Alarik menjarah Roma pada 410, Vandal merebut Kartago pada 439 dan menjarah Roma pada 455, dan pasukan Hun Attila menyerbu Galia dan Italia pada 440-an dan 450-an. Otoritas kekaisaran makin dijalankan jenderal seperti Stilicho dan Ricimer. Pada 476 Odoaker menggulingkan Romulus Augustulus, dan kaisar Timur Zeno akhirnya mengakui kekuasaannya di Italia."],
+        "consequences": ["Kerajaan penerus, seperti Visigoth di Spanyol dan Galia, Frank di Galia utara, Ostrogoth di Italia, dan Vandal di Afrika, memerintah bekas provinsi Romawi, sering mempertahankan hukum dan administrasi Romawi. Kekaisaran Romawi Timur bertahan, kemudian disebut Bizantium. Dunia Mediterania terpecah secara politik dan jaringan dagang menyusut, dengan dampak yang beragam menurut wilayah."],
+        "significance": ["Periode ini membentuk ulang peta politik Eropa dan membuka jalan bagi Susunan Kristen abad pertengahan. Ia juga membentuk cara generasi kemudian memahami kemunduran dan pembaruan. Sejarawan kini sering menekankan kesinambungan di samping keterputusan, mencatat bahwa lembaga, bahasa, dan Gereja Romawi bertahan di banyak tempat."]
+      }
+    },
+    {
+      "id": "norman-conquest",
+      "title": "Penaklukan Norman",
+      "description": "Invasi Inggris tahun 1066 oleh William dari Normandia yang mengubah pemerintahan, bahasa, dan kepemilikan tanah Inggris.",
+      "location": "Inggris, terutama Sussex (Hastings) dan London",
+      "dateLabel": "1066–1087 M (penaklukan sejak 1066)",
+      "sections": {
+        "overview": ["Pada 1066 William, Adipati Normandia, menyerbu Inggris dan mengalahkan Raja Harold II dalam Pertempuran Hastings pada 14 Oktober. Dinobatkan sebagai raja pada Hari Natal, ia dan para pengikutnya berangsur menggantikan kelas penguasa Inggris dan membentuk ulang lembaga kerajaan."],
+        "background": ["Edward sang Pengaku wafat tanpa anak pada Januari 1066. Harold Godwinson, earl terkemuka Inggris, dipilih menjadi raja, tetapi William mengklaim Edward pernah menjanjikan takhta kepadanya, dan raja Norwegia Harald Hardrada juga mengajukan klaim."],
+        "causes": ["Penyebab langsungnya adalah sengketa suksesi. Sumber Norman menyatakan Harold pernah bersumpah mendukung William, meskipun catatan berbeda-beda. William memperoleh dukungan Paus dan menghimpun armada invasi besar, sementara Harold harus menghadapi invasi terpisah dari utara."],
+        "developments": ["Harold mengalahkan Hardrada di Stamford Bridge pada 25 September, lalu bergerak ke selatan menghadapi William, yang mendarat di Pevensey pada 28 September. Di Hastings, barisan perisai Inggris bertahan sebagian besar hari hingga Harold terbunuh. William dinobatkan di Biara Westminster dan menghadapi pemberontakan yang ia tumpas, terutama dalam Penghancuran Utara (1069–70)."],
+        "consequences": ["Tanah berpindah ke tuan Norman dan Prancis, kastil menyebar di seluruh negeri, dan survei Domesday 1086 mencatat kepemilikan tanah. Bahasa Prancis Norman memengaruhi kosakata dan hukum Inggris. Hubungan Inggris dengan Normandia dan kemudian Prancis membentuk politiknya selama berabad-abad."],
+        "significance": ["Penaklukan ini sering dipandang sebagai titik balik besar sejarah Inggris, meskipun sarjana memperdebatkan seberapa tajam ia memisahkan Inggris Anglo-Saxon dan abad pertengahan. Ia juga menunjukkan bagaimana satu pertempuran dapat mengubah elite penguasa. Permadani Bayeux tetap menjadi sumber yang hidup, meski berpihak, tentang peristiwa ini."]
+      }
+    },
+    {
+      "id": "black-death",
+      "title": "Wabah Hitam",
+      "description": "Pandemi pes pertengahan abad keempat belas yang menewaskan sebagian besar penduduk Eurasia dan Afrika Utara.",
+      "location": "Eurasia dan Afrika Utara, menyebar dari Asia Tengah dan Laut Hitam ke Eropa",
+      "dateLabel": "sekitar 1346–1353 M",
+      "sections": {
+        "overview": ["Wabah Hitam adalah pandemi pes dahsyat yang melanda Eropa, Timur Tengah, dan Afrika Utara antara sekitar 1346 dan 1353. Perkiraan bervariasi, tetapi umumnya dianggap menewaskan antara sepertiga dan setengah penduduk Eropa, dengan kerugian serius di tempat lain."],
+        "background": ["Eurasia abad keempat belas terhubung oleh jalur dagang dan kota besar, dan Eropa mengalami kelaparan pada awal 1300-an. Pes kemungkinan endemik pada populasi hewan pengerat di Asia Tengah, dan jaringan pedagang, termasuk yang melintasi wilayah kekuasaan Mongol, membuka jalan penyebarannya."],
+        "causes": ["Studi genetik DNA kuno dari situs pemakaman memastikan bakteri Yersinia pestis sebagai penyebabnya. Ia menyebar melalui kutu pada hewan pengerat dan, dalam beberapa kasus, dari orang ke orang dalam bentuk pneumonik. Kapal dan kafilah membawanya ke pelabuhan dan kota di seluruh Mediterania."],
+        "developments": ["Laporan mengaitkan kedatangan wabah di Eropa dengan kapal Genoa yang melarikan diri dari Caffa di Laut Hitam, tiba di Sisilia pada 1347. Wabah menyebar ke Italia, Prancis, Iberia, Inggris, dan Eropa Tengah pada 1348–49 dan terus ke Skandinavia dan Rusia. Masyarakat menanggapinya dengan karantina, prosesi keagamaan, dan sayangnya juga persekusi kekerasan terhadap Yahudi dan minoritas lain."],
+        "consequences": ["Kekurangan tenaga kerja menguatkan posisi tawar para penyintas, turut menaikkan upah dan mengubah hubungan feodal, serta memicu gejolak seperti Pemberontakan Petani Inggris 1381. Pes berulang selama berabad-abad, dan lembaga seperti dewan kesehatan masyarakat berkembang sebagai tanggapan."],
+        "significance": ["Pandemi ini membentuk ulang masyarakat, agama, seni, dan ekonomi Eropa, serta menunjukkan betapa terhubungnya dunia abad pertengahan. Ia tetap menjadi studi kasus utama dalam sejarah penyakit, kesehatan masyarakat, dan dampak sosial kematian massal."]
+      }
+    },
+    {
+      "id": "renaissance",
+      "title": "Renaisans",
+      "description": "‘Kelahiran kembali’ budaya yang dimulai di Italia dan mengubah seni, keilmuan, dan gagasan Eropa.",
+      "location": "Negara-kota Italia (terutama Florensia, Venesia, dan Roma), menyebar ke seluruh Eropa",
+      "dateLabel": "sekitar abad ke-14 hingga ke-17 M",
+      "sections": {
+        "overview": ["Renaisans, berarti ‘kelahiran kembali’, adalah periode perubahan budaya, seni, dan intelektual yang dimulai di Italia pada abad keempat belas dan menyebar ke seluruh Eropa. Ia dikaitkan dengan minat baru pada zaman klasik, pendidikan humanis, serta inovasi dalam seni, sains, dan politik."],
+        "background": ["Negara-kota Italia kaya dari perdagangan dan perbankan serta bersaing secara politik. Kontak dengan keilmuan Bizantium dan Islam melestarikan dan menyalurkan teks kuno, dan kelas kota yang bangkit menyediakan patronase."],
+        "causes": ["Sejarawan menunjuk kemakmuran ekonomi, persaingan antarkota, patronase keluarga seperti Medici, pemulihan teks klasik, dan pengaruh sarjana humanis seperti Petrarca. Gerakan ini juga bertumpu pada keilmuan abad pertengahan, dan sarjana kini mengingatkan agar Abad Pertengahan tidak digambarkan sekadar gelap."],
+        "developments": ["Seniman seperti Giotto, Brunelleschi, Leonardo da Vinci, Michelangelo, dan Raphael mengembangkan perspektif linear dan penggambaran realistis. Mesin cetak Johannes Gutenberg, diperkenalkan pada 1450-an, mempercepat penyebaran gagasan. Humanis seperti Erasmus memajukan kajian kritis atas teks, dan penjelajah memperluas cakrawala geografis."],
+        "consequences": ["Humanisme Renaisans memengaruhi Reformasi, Revolusi Ilmiah, dan pemikiran politik modern awal. Pendekatan baru dalam seni, arsitektur, anatomi, dan astronomi membentuk ulang budaya Eropa, sementara istana dan kota menjadi pusat keilmuan."],
+        "significance": ["Renaisans lama dipandang sebagai jembatan antara Eropa abad pertengahan dan modern. Sarjana masa kini menekankan batas dan kontradiksinya, termasuk fokusnya pada elite dan keterkaitannya dengan penjelajahan, perbudakan, dan konflik agama, serta mencatat kebangkitan keilmuan serupa di belahan dunia lain."]
+      }
+    },
+    {
+      "id": "american-revolution",
+      "title": "Revolusi Amerika",
+      "description": "Konflik dan gejolak politik yang mengubah tiga belas koloni Inggris menjadi Amerika Serikat.",
+      "location": "Tiga belas koloni Inggris di pesisir Atlantik Amerika Utara",
+      "dateLabel": "1765–1783 M",
+      "sections": {
+        "overview": ["Revolusi Amerika adalah perjuangan politik dan militer ketika tiga belas koloni Amerika Utara menolak otoritas Inggris dan mendirikan republik merdeka. Ia memadukan perlawanan terhadap pajak dan kendali kekaisaran dengan argumen baru tentang hak dan pemerintahan sendiri."],
+        "background": ["Setelah Perang Tujuh Tahun (1756–1763), Inggris mencari pendapatan dari koloni untuk membayar utang perang dan mempertahankan wilayah yang membesar. Kolonis, yang terbiasa dengan pemerintahan lokal yang luas, menolak dipajaki Parlemen yang tidak memiliki wakil mereka."],
+        "causes": ["Sengketa atas Undang-Undang Materai (1765), bea Townshend, Undang-Undang Teh, dan Undang-Undang yang Tak Tertahankan (Koersif) 1774 mengeraskan penentangan. Gagasan Pencerahan tentang hak kodrati dan persetujuan yang diperintah memberi gerakan ini dasar intelektual, dan majelis koloni serta komite korespondensi mengorganisasi perlawanan."],
+        "developments": ["Pertempuran dimulai di Lexington dan Concord pada April 1775. Kongres Kontinental mengadopsi Deklarasi Kemerdekaan pada 4 Juli 1776. Kemenangan Amerika di Saratoga (1777) membantu membawa Prancis ke dalam perang, dan kemenangan gabungan Prancis-Amerika di Yorktown pada 1781 menghasilkan Perjanjian Paris 1783, ketika Inggris mengakui kemerdekaan Amerika."],
+        "consequences": ["Negara-negara bagian baru bereksperimen dengan pemerintahan republik, pertama di bawah Anggaran Konfederasi lalu Konstitusi 1787. Revolusi tidak menyelesaikan perbudakan, dan ia menggusur banyak kaum Loyalis serta bangsa pribumi. Cita-citanya tetap mengilhami gerakan kemudian."],
+        "significance": ["Revolusi membantu menyebarkan gagasan kedaulatan rakyat dan konstitusi tertulis. Ia bagian dari era ‘Revolusi Atlantik’ yang mencakup revolusi Prancis dan Haiti. Sejarawan terus memperdebatkan radikalisme sosialnya dan kontradiksinya, terutama soal perbudakan serta hak perempuan dan bangsa pribumi."]
+      }
+    },
+    {
+      "id": "french-revolution",
+      "title": "Revolusi Prancis",
+      "description": "Gejolak yang mengakhiri monarki Bourbon dan menata ulang politik Prancis di sekitar kewargaan dan hak.",
+      "location": "Prancis, terutama Paris dan Versailles",
+      "dateLabel": "1789–1799 M",
+      "sections": {
+        "overview": ["Revolusi Prancis mengubah Prancis dari monarki absolut menjadi republik dan akhirnya kekaisaran Napoleon. Semboyannya tentang kebebasan, kesetaraan, dan persaudaraan, serta penghapusan hak istimewa bangsawan, bergema di seluruh Eropa dan dunia."],
+        "background": ["Prancis pada 1780-an menghadapi krisis fiskal yang diperparah utang perang, termasuk dukungannya pada Revolusi Amerika. Masyarakat terbagi dalam tiga golongan, dengan rohaniwan dan bangsawan menikmati hak istimewa sementara Golongan Ketiga menanggung sebagian besar beban pajak, dan gagal panen menaikkan harga roti."],
+        "causes": ["Keruntuhan keuangan, kebencian sosial, kritik Pencerahan atas absolutisme, dan kebuntuan politik mendorong Louis XVI memanggil Etats-Généraux pada 1789. Sengketa tata cara pemungutan suara membuat Golongan Ketiga menyatakan diri sebagai Majelis Nasional."],
+        "developments": ["Penyerbuan Bastille pada 14 Juli 1789, Deklarasi Hak Manusia dan Warga Negara, serta penghapusan hak istimewa feodal menandai fase awal. Monarki dihapus pada 1792 dan Louis XVI dieksekusi pada 1793. Teror di bawah Komite Keselamatan Umum (1793–94) mengeksekusi ribuan orang. Setelah jatuhnya Robespierre, Direktori berkuasa hingga kudeta Napoleon Bonaparte pada 1799."],
+        "consequences": ["Revolusi menghapus feodalisme, menciptakan konsep modern kewargaan, dan memicu perang di seluruh Eropa. Ia juga berujung pada kekuasaan otoriter di bawah Napoleon dan konflik politik panjang di Prancis antara revolusi dan reaksi."],
+        "significance": ["Revolusi Prancis menjadi titik rujukan politik modern, mengilhami gerakan liberal dan radikal sekaligus kontra-revolusi. Sejarawan memperdebatkan penyebab, kekerasan, dan hubungannya dengan totalitarianisme kemudian, dan warisannya tetap diperdebatkan dalam politik maupun kesarjanaan."]
+      }
+    },
+    {
+      "id": "industrial-revolution",
+      "title": "Revolusi Industri",
+      "description": "Peralihan dari produksi tangan dan ekonomi agraris ke industri bermesin berbahan bakar fosil, dimulai di Inggris.",
+      "location": "Mula-mula Inggris (Lancashire, Midlands), kemudian Eropa Barat, Amerika Utara, dan sekitarnya",
+      "dateLabel": "sekitar 1760–1840 M di Inggris, dengan fase berikutnya di tempat lain",
+      "sections": {
+        "overview": ["Revolusi Industri adalah transisi panjang ketika produksi berpindah dari bengkel dan rumah ke pabrik yang digerakkan mesin dan tenaga tak hidup. Ia dimulai di Inggris pada akhir abad kedelapan belas dan menyebar tidak merata di dunia, mengubah cara orang bekerja, hidup, dan bepergian."],
+        "background": ["Inggris memiliki perbaikan pertanian, perdagangan luar negeri yang tumbuh, batu bara yang mudah diakses, sistem keuangan, dan budaya penemuan praktis. Industri tekstil dan logam sebelumnya serta pasar yang berkembang, dalam negeri maupun koloni, menciptakan permintaan atas produksi lebih besar."],
+        "causes": ["Sejarawan mengemukakan kombinasi upah tinggi dan energi murah yang mendorong mesin penghemat tenaga kerja, batu bara melimpah, lembaga komersial, budaya ilmiah, serta akses ke pasar koloni dan bahan mentah seperti kapas, sebagian dihasilkan lewat perbudakan. Penjelasannya masih diperdebatkan."],
+        "developments": ["Inovasi utama meliputi spinning jenny, water frame, dan alat tenun bertenaga di industri tekstil, perbaikan mesin uap oleh James Watt, peleburan besi dengan kokas, kanal, dan sejak 1820-an kereta api. Kota pabrik seperti Manchester tumbuh pesat, dan mekanisasi kemudian menyebar ke Belgia, Prancis, Jerman, Amerika Serikat, dan Jepang."],
+        "consequences": ["Produksi dan penduduk meningkat, dan taraf hidup akhirnya membaik, tetapi kota industri awal menderita kepadatan, polusi, dan kondisi pabrik yang keras, termasuk pekerja anak. Kelas sosial baru, gerakan buruh, dan undang-undang reformasi muncul. Industrialisasi juga mempertajam perdagangan global dan persaingan imperial."],
+        "significance": ["Revolusi Industri termasuk transformasi paling berpengaruh dalam sejarah manusia, memulai pertumbuhan ekonomi berkelanjutan dan ekonomi bahan bakar fosil yang dampak lingkungannya, termasuk perubahan iklim, terus membentuk masa kini. Tanggal dan wataknya berbeda menurut wilayah dan industri, sehingga sejarawan sering lebih suka menyebut revolusi industri dalam bentuk jamak."]
+      }
+    },
+    {
+      "id": "world-war-i",
+      "title": "Perang Dunia I",
+      "description": "Konflik global 1914–1918 yang menghancurkan empat kekaisaran dan membentuk ulang dunia modern.",
+      "location": "Eropa (Front Barat dan Timur), Timur Tengah, Afrika, Asia Timur, dan samudra",
+      "dateLabel": "1914–1918 M",
+      "sections": {
+        "overview": ["Perang Dunia Pertama, terutama antara Blok Sekutu (Prancis, Inggris, Rusia, kemudian Italia, Jepang, dan Amerika Serikat) dan Blok Sentral (Jerman, Austria-Hungaria, Kekaisaran Ottoman, dan Bulgaria), menewaskan jutaan orang dan menghancurkan masyarakat. Perang berakhir dengan gencatan senjata 1918 dan perjanjian damai 1919–1920."],
+        "background": ["Eropa sebelum 1914 terbagi dalam blok aliansi, dengan perlombaan senjata, persaingan imperial, dan gerakan nasionalis, terutama di Balkan. Ekonomi industri dan rencana mobilisasi kereta api memungkinkan eskalasi cepat."],
+        "causes": ["Pemicu langsungnya adalah pembunuhan Adipati Agung Franz Ferdinand dari Austria-Hungaria di Sarajevo pada 28 Juni 1914 oleh Gavrilo Princip. Ultimatum Austria-Hungaria kepada Serbia, didukung Jerman, menggerakkan kewajiban aliansi. Sejarawan masih memperdebatkan bobot sebab struktural jangka panjang dibanding keputusan dalam Krisis Juli."],
+        "developments": ["Setelah serbuan Jerman dihentikan di Marne, Front Barat menetap dalam perang parit, dengan pertempuran mahal di Verdun dan Somme pada 1916. Senjata baru mencakup senapan mesin, gas beracun, tank, dan pesawat. Rusia mundur setelah revolusi 1917, sementara Amerika Serikat memasuki perang pada 1917. Ofensif musim semi Jerman 1918 gagal, dan gencatan senjata berlaku pada 11 November 1918."],
+        "consequences": ["Perjanjian Versailles dan perjanjian terkait menggambar ulang batas negara dan membubarkan kekaisaran Jerman, Austria-Hungaria, Rusia, dan Ottoman. Berjuta orang tewas, dan pandemi influenza 1918–19 menambah korban. Kekacauan ekonomi dan kemarahan atas penyelesaian damai berkontribusi pada ketidakstabilan antarperang."],
+        "significance": ["Perang mengakhiri tatanan Eropa abad kesembilan belas, mempercepat revolusi, hak pilih perempuan, dan gerakan dekolonisasi, serta memperkenalkan perang massal yang diindustrialisasi. Banyak sejarawan memandangnya sebagai pembuka ‘abad kedua puluh yang pendek’."]
+      }
+    },
+    {
+      "id": "world-war-ii",
+      "title": "Perang Dunia II",
+      "description": "Perang paling luas dan mematikan dalam sejarah, berkecamuk di Eropa, Asia, Afrika, dan samudra pada 1939–1945.",
+      "location": "Eropa, Atlantik, Afrika Utara, Uni Soviet, Asia Timur dan Tenggara, serta Pasifik",
+      "dateLabel": "1939–1945 M",
+      "sections": {
+        "overview": ["Perang Dunia II adalah konflik global antara Blok Sekutu, termasuk Britania Raya, Uni Soviet, Amerika Serikat, dan Tiongkok, melawan Blok Poros yang dipimpin Jerman, Italia, dan Jepang. Perang ini menyebabkan perkiraan 70–85 juta kematian, termasuk Holokaus, dan mengubah tatanan global."],
+        "background": ["Akibat Perang Dunia I, Depresi Besar, bangkitnya rezim fasis dan militeris, serta kegagalan Liga Bangsa-Bangsa menciptakan kondisi bagi agresi. Jepang menyerbu Manchuria pada 1931 dan Tiongkok pada 1937, Italia menyerang Ethiopia pada 1935, dan Jerman mencaplok Austria dan wilayah Cekoslovakia pada 1938–39."],
+        "causes": ["Perang di Eropa dimulai pada 1 September 1939 ketika Jerman menyerbu Polandia, mendorong Inggris dan Prancis menyatakan perang. Ideologi ekspansionis Hitler, kebijakan peredaan, dan Pakta Nazi–Soviet 1939 menjadi pusat penjelasan, sementara perang di Asia tumbuh dari ambisi imperial Jepang."],
+        "developments": ["Jerman menaklukkan sebagian besar Eropa pada 1941, lalu menyerbu Uni Soviet pada Juni 1941. Jepang menyerang Pearl Harbor dan Asia Tenggara pada Desember 1941. Titik balik mencakup Stalingrad, Midway, dan El Alamein pada 1942–43, pendaratan Sekutu di Normandia pada Juni 1944, dan kemajuan Soviet ke Jerman. Jerman menyerah pada Mei 1945. Setelah pengeboman atom Hiroshima dan Nagasaki dan deklarasi perang Soviet, Jepang menyerah pada Agustus dan menandatangani pada 2 September 1945."],
+        "consequences": ["Eropa dan Asia porak-poranda, dan jutaan orang terlantar. Perserikatan Bangsa-Bangsa didirikan pada 1945, pengadilan kejahatan perang digelar di Nuremberg dan Tokyo, dan Amerika Serikat serta Uni Soviet muncul sebagai negara adidaya. Dekolonisasi dipercepat di Asia dan Afrika."],
+        "significance": ["Perang membentuk ulang perbatasan, lembaga, dan hukum internasional, dan Holokaus menjadi rujukan moral yang menentukan. Perang ini juga menyaksikan penggunaan pertama senjata nuklir, yang mengubah strategi dan diplomasi. Ingatannya terus membentuk politik dan budaya di seluruh dunia."]
+      }
+    },
+    {
+      "id": "cold-war",
+      "title": "Perang Dingin",
+      "description": "Persaingan puluhan tahun antara Amerika Serikat dan Uni Soviet beserta sekutunya, tanpa perang langsung berskala penuh di antara mereka.",
+      "location": "Global, dengan titik panas di Eropa (Berlin), Korea, Kuba, Vietnam, Afganistan, dan Afrika",
+      "dateLabel": "sekitar 1947–1991 M",
+      "sections": {
+        "overview": ["Perang Dingin adalah persaingan geopolitik, ideologis, dan ekonomi antara Amerika Serikat beserta sekutunya (‘Barat’) dan Uni Soviet beserta sekutunya (‘Timur’). Karena kedua pihak memiliki senjata nuklir, mereka menghindari perang langsung berskala besar dan bertarung lewat perang perwakilan, spionase, perlombaan senjata, dan propaganda."],
+        "background": ["Aliansi masa perang melawan Poros merenggang akibat penyelesaian pascaperang di Eropa, terutama Polandia dan Jerman. Perbedaan sistem politik dan ekonomi, demokrasi kapitalis dan komunisme satu partai, memperdalam kecurigaan timbal balik."],
+        "causes": ["Pembagian Jerman, pengaruh Soviet di Eropa Timur, dan ketakutan Amerika akan ekspansi komunis melahirkan Doktrin Truman (1947) dan Rencana Marshall. Sejarawan memperdebatkan tanggung jawab, dengan tafsir tradisional, revisionis, dan pasca-revisionis menekankan pelaku dan motif berbeda."],
+        "developments": ["Episode utama meliputi Blokade Berlin dan jembatan udara (1948–49), pembentukan NATO (1949) dan Pakta Warsawa (1955), Perang Korea (1950–53), Krisis Rudal Kuba (1962), Perang Vietnam, dan masa détente pada 1970-an. Ketegangan meningkat lagi pada awal 1980-an sebelum reformasi glasnost dan perestroika Mikhail Gorbachev."],
+        "consequences": ["Tembok Berlin runtuh pada 1989, pemerintahan komunis Eropa Timur jatuh, dan Uni Soviet bubar pada Desember 1991. Konflik ini meninggalkan warisan persenjataan nuklir, perang regional, dan perpecahan politik di Korea dan tempat lain."],
+        "significance": ["Perang Dingin membentuk politik, sains, dan budaya global selama hampir setengah abad, termasuk Perlombaan Antariksa dan penyebaran dekolonisasi. Sejarawan masih memperdebatkan penyebab, akhir, dan peran masalah ekonomi internal Soviet dibanding tekanan eksternal dalam kesudahannya."]
+      }
+    },
+    {
+      "id": "moon-landing",
+      "title": "Pendaratan di Bulan",
+      "description": "Misi Apollo 11 pada Juli 1969, ketika manusia pertama kali menginjakkan kaki di dunia lain.",
+      "location": "Kennedy Space Center, Florida (peluncuran); Laut Ketenangan di Bulan",
+      "dateLabel": "16–24 Juli 1969 (pendaratan pada 20 Juli)",
+      "sections": {
+        "overview": ["Pada 20 Juli 1969, modul bulan Eagle dari misi Apollo 11 NASA mendarat di Laut Ketenangan. Neil Armstrong, disusul Buzz Aldrin, berjalan di permukaan bulan sementara Michael Collins mengorbit di atas dalam modul komando. Mereka kembali ke Bumi pada 24 Juli."],
+        "background": ["Peluncuran Sputnik oleh Soviet pada 1957 dan penerbangan Yuri Gagarin pada 1961 mempertajam Perlombaan Antariksa. Pada Mei 1961 Presiden John F. Kennedy berkomitmen mendaratkan manusia di Bulan sebelum dekade berakhir. Program Mercury dan Gemini mengembangkan teknik yang diperlukan."],
+        "causes": ["Persaingan Perang Dingin demi gengsi dan kepemimpinan teknologi mendorong pendanaan program, sementara rasa ingin tahu ilmiah dan ambisi rekayasa juga berperan. Program Apollo mempekerjakan ratusan ribu orang dan menelan biaya yang diperkirakan lebih dari seratus miliar dolar dalam nilai kini."],
+        "developments": ["Apollo 11 diluncurkan dengan roket Saturn V pada 16 Juli. Setelah memasuki orbit bulan, Eagle turun, dengan Armstrong mengambil kendali manual untuk menghindari medan bebatuan dan mendarat dengan bahan bakar tersisa tipis. Para astronaut menghabiskan sekitar dua setengah jam di permukaan, mengumpulkan sampel dan memasang instrumen, dan sekitar 600 juta orang menyaksikan siarannya."],
+        "consequences": ["Lima pendaratan berawak lagi menyusul hingga Apollo 17 pada 1972. Misi-misi itu membawa pulang 382 kilogram sampel bulan yang mengubah pemahaman tentang asal dan sejarah Bulan. Minat publik dan dana kemudian menurun, dan tidak ada manusia yang melampaui orbit rendah Bumi sejak 1972."],
+        "significance": ["Pendaratan ini dipandang sebagai salah satu capaian teknologi paling menentukan umat manusia dan tonggak penjelajahan. Ia menunjukkan apa yang dapat dicapai rekayasa terkoordinasi dan melahirkan teknologi turunan, sekaligus memperlihatkan bagaimana sains dan geopolitik berkelindan. Misi ini termasuk peristiwa yang paling terdokumentasi dalam sejarah."]
+      }
+    },
+    {
+      "id": "fall-of-berlin-wall",
+      "title": "Runtuhnya Tembok Berlin",
+      "description": "Dibukanya perbatasan antara Berlin Timur dan Barat pada 9 November 1989, lambang berakhirnya Perang Dingin di Eropa.",
+      "location": "Berlin, Jerman",
+      "dateLabel": "9 November 1989",
+      "sections": {
+        "overview": ["Pada malam 9 November 1989, penguasa Jerman Timur mengumumkan bahwa warga boleh menyeberangi perbatasan ke Barat. Kerumunan berkumpul di pos perlintasan dan para penjaga akhirnya membuka gerbang, sementara orang dari kedua sisi merayakannya di atas dan sekitar Tembok."],
+        "background": ["Tembok dibangun pada Agustus 1961 untuk menghentikan emigrasi dari Berlin Timur ke Barat. Hampir tiga dekade ia membelah kota, dengan zona perbatasan berbenteng dan banyak korban jiwa di antara mereka yang mencoba melarikan diri. Pada 1989 reformasi di Uni Soviet dan dibukanya perbatasan Hungaria menekan rezim Jerman Timur."],
+        "causes": ["Stagnasi ekonomi, protes massal seperti demonstrasi Senin di Leipzig, eksodus warga Jerman Timur melalui Hungaria dan Cekoslovakia, serta penolakan Gorbachev menggunakan kekuatan Soviet untuk menopang rezim sekutu bersama-sama melemahkan pemerintah."],
+        "developments": ["Dalam konferensi pers 9 November, pejabat Günter Schabowski mengumumkan aturan perjalanan baru, yang tampaknya berlaku segera. Ribuan orang berbondong ke pos perbatasan, dan di Bornholmer Straße para penjaga membuka gerbang larut malam itu. Orang mulai membongkar bagian Tembok pada hari dan pekan berikutnya."],
+        "consequences": ["Partai Persatuan Sosialis kehilangan kekuasaan, pemilu bebas digelar pada Maret 1990, dan Jerman bersatu kembali pada 3 Oktober 1990. Pemerintahan komunis di seluruh Eropa Timur jatuh, dan Uni Soviet bubar pada 1991."],
+        "significance": ["Runtuhnya Tembok menjadi simbol kebebasan bergerak dan berakhirnya pembelahan Eropa oleh Perang Dingin. Sejarawan mencatat bahwa pembukaan itu merupakan hasil perpaduan tekanan rakyat dan kebingungan birokrasi, bukan satu keputusan terencana."]
+      }
+    },
+    {
+      "id": "indonesian-proclamation",
+      "title": "Proklamasi Kemerdekaan Indonesia",
+      "description": "Pernyataan yang dibacakan Sukarno dan Mohammad Hatta di Jakarta pada 17 Agustus 1945, membuka Revolusi Nasional Indonesia.",
+      "location": "Jakarta (saat itu Batavia), Jawa, Indonesia",
+      "dateLabel": "17 Agustus 1945",
+      "sections": {
+        "overview": ["Pada 17 Agustus 1945, Sukarno, didampingi Mohammad Hatta, membacakan teks singkat proklamasi kemerdekaan di kediamannya di Jalan Pegangsaan Timur 56, Jakarta. Teks itu menyatakan bahwa bangsa Indonesia memproklamasikan kemerdekaannya dan bahwa pemindahan kekuasaan akan dilaksanakan dengan cara saksama dan dalam tempo sesingkat-singkatnya."],
+        "background": ["Pemerintah kolonial Belanda menguasai Hindia Timur selama berabad-abad, tetapi Jepang menduduki kepulauan itu pada 1942. Kaum nasionalis Indonesia, yang aktif sejak awal abad kedua puluh lewat organisasi seperti Budi Utomo dan Partai Nasional Indonesia, memanfaatkan masa pendudukan untuk membangun organisasi dan dukungan massa."],
+        "causes": ["Ketika kekalahan Jepang mendekat, Jepang menjanjikan kemerdekaan dan membentuk badan seperti BPUPKI dan PPKI untuk mempersiapkannya. Setelah Jepang menyerah pada pertengahan Agustus 1945, para pemuda mendesak Sukarno dan Hatta segera memproklamasikan kemerdekaan, yang terkenal dalam peristiwa Rengasdengklok, alih-alih menunggu persetujuan Jepang."],
+        "developments": ["Teks dirumuskan semalaman dan ditandatangani Sukarno dan Hatta atas nama bangsa Indonesia. Undang-Undang Dasar berdasarkan Pancasila disahkan PPKI pada 18 Agustus. Kabar menyebar lewat radio dan dari mulut ke mulut, dan Belanda, pada awalnya didukung pasukan Sekutu pimpinan Inggris, berusaha memulihkan kekuasaan kolonial."],
+        "consequences": ["Perang kemerdekaan dan diplomasi berlangsung hingga Belanda secara resmi mengakui kedaulatan Indonesia pada 27 Desember 1949 setelah Konferensi Meja Bundar. Konflik itu mencakup episode besar seperti Pertempuran Surabaya pada November 1945 dan dua agresi militer Belanda."],
+        "significance": ["Proklamasi diperingati setiap 17 Agustus sebagai Hari Kemerdekaan Indonesia. Ia menandai penegasan kedaulatan Indonesia dan menjadi bagian gelombang dekolonisasi yang lebih luas setelah Perang Dunia II. Sejarawan membahas peran para pemimpin, kelompok pemuda, dan mobilisasi massa dalam Revolusi."]
+      }
+    },
+    {
+      "id": "fall-of-constantinople",
+      "title": "Kejatuhan Konstantinopel",
+      "description": "Penaklukan ibu kota Bizantium oleh Ottoman pada 29 Mei 1453, mengakhiri Kekaisaran Romawi Timur.",
+      "location": "Konstantinopel (Istanbul modern), Turki",
+      "dateLabel": "6 April–29 Mei 1453",
+      "sections": {
+        "overview": ["Pada 29 Mei 1453, setelah pengepungan sekitar lima puluh tiga hari, pasukan Ottoman di bawah Sultan Mehmed II merebut Konstantinopel. Kaisar Bizantium terakhir, Konstantinus XI Palaiologos, gugur mempertahankan kota, dan penaklukan itu mengakhiri kekaisaran yang asal-usulnya ditelusuri hingga Roma kuno."],
+        "background": ["Pada abad kelima belas Kekaisaran Bizantium menyusut menjadi Konstantinopel, wilayah sekitarnya, dan beberapa wilayah di Yunani, setelah penjarahan Perang Salib Keempat pada 1204 dan ekspansi Ottoman di Anatolia dan Balkan. Penduduk kota menurun, meskipun Tembok Theodosius tetap tangguh."],
+        "causes": ["Mehmed II, yang naik takhta pada 1451 sebagai penguasa muda, memandang perebutan Konstantinopel penting untuk mengonsolidasi kekuasaan Ottoman. Letak kota memisahkan wilayah Ottoman di Eropa dan Asia. Seruan kaisar Bizantium untuk bantuan Barat menghasilkan sedikit dukungan nyata."],
+        "developments": ["Ottoman mengerahkan pasukan dan armada besar serta memakai meriam raksasa, termasuk yang dicor insinyur Orban. Para pembela, mungkin 7.000 orang dengan pasukan Genoa dan Venesia di bawah Giovanni Giustiniani, menahan serangan selama berpekan-pekan. Kapal Ottoman diseret lewat darat ke Tanduk Emas, dan serangan terakhir datang sebelum fajar 29 Mei."],
+        "consequences": ["Kota itu, yang dalam penggunaan umum disebut Istanbul, menjadi ibu kota Ottoman. Mehmed membangunnya kembali, memukimkan kembali penduduk, dan mengukuhkan patriark Ortodoks. Sarjana Yunani bermigrasi ke Italia, meskipun pemulihan keilmuan Yunani oleh Renaisans telah dimulai sebelumnya."],
+        "significance": ["Penaklukan ini sering dipakai untuk menandai akhir Abad Pertengahan, meskipun sejarawan memperlakukan tanggal seperti itu sebagai konvensi. Ia menegakkan Ottoman sebagai kekuatan besar Eropa dan Mediterania serta mengubah jalur dagang dan hubungan diplomatik."]
+      }
+    }
+  ]
+}

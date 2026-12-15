@@ -1,0 +1,44 @@
+---
+import MainLayout from '../../../layouts/MainLayout.astro';
+import Card from '../../../components/Card.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import { getEntries, getPeriods, TYPES, type EntryType } from '../../../lib/data';
+import { LANGS, useT } from '../../../lib/i18n';
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => TYPES.map((type) => ({ params: { lang, type } })));
+}
+const { lang, type } = Astro.params as { lang: 'en' | 'id'; type: EntryType };
+const t = useT(lang);
+const key = type === 'civilizations' ? 'civs' : type;
+const entries = (await getEntries(lang, type)).sort((a, b) => a.date.start - b.date.start);
+const periods = await getPeriods(lang);
+const usedPeriods = periods.filter((p) => entries.some((e) => e.period === p.id));
+const figCats = [...new Set(entries.map((e) => e.figureCategory).filter(Boolean))] as string[];
+const kind = (type === 'civilizations' ? t('cat.civilizations') : type === 'events' ? t('cat.events') : t('cat.figures'));
+---
+<MainLayout lang={lang} title={t(`page.${key}.title`)} description={t(`page.${key}.desc`)} path={`${type}/`} section={type}>
+  <section class="border-b border-line bg-gradient-to-b from-ink-2 to-ink">
+    <div class="wrap pt-8 pb-12 lg:pb-16">
+      <Breadcrumbs lang={lang} crumbs={[{ name: t('nav.home'), href: `/${lang}/` }, { name: t(`page.${key}.title`) }]} />
+      <h1 class="serif h-display mt-8">{t(`page.${key}.title`)}</h1>
+      <p class="lede mt-5">{t(`page.${key}.desc`)}</p>
+    </div>
+  </section>
+  <section class="section" data-filter-root>
+    <div class="wrap">
+      <div class="flex flex-wrap gap-2 mb-10" data-filter-group role="group" aria-label={t('meta.category')}>
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">{t('cat.all')} ({entries.length})</button>
+        {type === 'figures'
+          ? figCats.map((c) => <button type="button" class="chip" data-filter={c} aria-pressed="false">{t(`fig.cat.${c}`)}</button>)
+          : usedPeriods.map((p) => <button type="button" class="chip" data-filter={p.id} aria-pressed="false">{p.title}</button>)}
+      </div>
+      <div class="grid-cards c3">
+        {entries.map((e) => (
+          <div data-filter-item={`${e.period} ${e.figureCategory ?? ''}`}>
+            <Card lang={lang} id={`l-${e.id}`} url={e.url} title={e.title} alt={e.altTitle} description={e.description} motif={e.motif} kind={e.figureCategory ? t(`fig.cat.${e.figureCategory}`) : kind} meta={e.dateLabel.split(' (')[0].split(';')[0]} />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</MainLayout>

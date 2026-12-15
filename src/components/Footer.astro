@@ -1,0 +1,44 @@
+---
+import Logo from './Logo.astro';
+import { useT, type Lang } from '../lib/i18n';
+import nav from '../data/navigation.json';
+const { lang, alt } = Astro.props as { lang: Lang; alt: Record<Lang, string> };
+const t = useT(lang);
+const year = new Date().getFullYear();
+---
+<footer class="border-t border-line bg-ink-2 mt-10">
+  <div class="wrap py-14 grid gap-10 md:grid-cols-12">
+    <div class="md:col-span-5">
+      <Logo size={40} />
+      <p class="mt-5 text-mute max-w-md text-[.95rem]">{t('brand.desc')}</p>
+      <p class="label mt-6">{t('brand.tagline')}</p>
+    </div>
+    <div class="md:col-span-3">
+      <h2 class="label mb-4">{t('footer.explore')}</h2>
+      <ul class="grid gap-2 text-[.95rem]">
+        {nav.main.map((k) => <li><a class="text-mute hover:text-gold" href={`/${lang}/${k}/`}>{t(`nav.${k}`)}</a></li>)}
+      </ul>
+    </div>
+    <div class="md:col-span-2">
+      <h2 class="label mb-4">{t('footer.more')}</h2>
+      <ul class="grid gap-2 text-[.95rem]">
+        {nav.secondary.map((k) => <li><a class="text-mute hover:text-gold" href={`/${lang}/${k}/`}>{t(`nav.${k}`)}</a></li>)}
+        <li><a class="text-mute hover:text-gold" href={`/${lang}/about/#editorial`}>{t('footer.editorial')}</a></li>
+        <li><a class="text-mute hover:text-gold" href={`/${lang}/about/#attribution`}>{t('footer.sources')}</a></li>
+      </ul>
+    </div>
+    <div class="md:col-span-2">
+      <h2 class="label mb-4">{t('footer.langs')}</h2>
+      <ul class="grid gap-2 text-[.95rem]">
+        <li><a class="text-mute hover:text-gold" href={alt.en} hreflang="en" lang="en" data-lang-pref="en">English</a></li>
+        <li><a class="text-mute hover:text-gold" href={alt.id} hreflang="id" lang="id" data-lang-pref="id">Bahasa Indonesia</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-line">
+    <div class="wrap py-6 flex flex-col sm:flex-row justify-between gap-2 meta normal-case tracking-normal">
+      <span>© {year} CHRONOS. {t('footer.copy')}</span>
+      <span>chronos.vercel.app</span>
+    </div>
+  </div>
+</footer>

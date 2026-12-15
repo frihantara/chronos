@@ -1,0 +1,5 @@
+---
+import { motifSvg } from '../lib/motifs';
+const { motif, id = 'x', class: cls = '' } = Astro.props;
+---
+<div class={`plate ${cls}`} set:html={motifSvg(motif, String(id))} />

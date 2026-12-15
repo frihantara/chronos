@@ -1,0 +1,158 @@
+{
+  "lang": "en",
+  "items": [
+    {
+      "id": "alexander-the-great",
+      "title": "Alexander the Great",
+      "description": "The Macedonian king who conquered the Persian Empire and spread Greek culture from Egypt to the Indus.",
+      "role": "King of Macedon and conqueror",
+      "location": "Macedon, the Persian Empire, Egypt and Central Asia",
+      "born": "Pella, Macedon · July 356 BCE",
+      "died": "Babylon · June 323 BCE",
+      "sections": {
+        "biography": ["Alexander III of Macedon was born in Pella, the son of King Philip II and Olympias. Tutored for a time by Aristotle, he became king at twenty after Philip’s assassination in 336 BCE. Within thirteen years he led an army from Macedon to the borders of India, never losing a major battle."],
+        "background": ["Philip II had unified much of Greece under Macedonian leadership and built a formidable professional army. Persia, the great rival that had invaded Greece a century and a half earlier, was ruled by Darius III. A planned campaign against Persia was Philip’s legacy to his son."],
+        "achievements": ["Alexander defeated the Persians at the Granicus (334 BCE), Issus (333) and Gaugamela (331), took Egypt, where he founded Alexandria, and reached Babylon, Susa and Persepolis. He pressed on to Central Asia and crossed the Indus, winning the Battle of the Hydaspes in 326 BCE before his troops refused to go farther."],
+        "contributions": ["His campaigns opened trade and cultural exchange between the Mediterranean and Asia, launching the Hellenistic age. Cities founded in his name, including many named Alexandria, became centers of Greek language and learning. His blending of Macedonian, Greek and Persian practices in administration influenced his successors."],
+        "controversies": ["Alexander’s conquests brought enormous loss of life, and episodes such as the destruction of Thebes and the burning of the palace at Persepolis are debated. His killing of the officer Cleitus in a drunken quarrel and his execution of associates for alleged plots shaped his reputation, as did his adoption of Persian court customs, which some Macedonians resented."],
+        "legacy": ["Alexander died in Babylon in June 323 BCE, aged thirty-two, probably of fever, though other explanations have been proposed. His empire split among his generals (the Diadochi), founding the Ptolemaic, Seleucid and Antigonid kingdoms. He has remained an archetype of military genius and imperial ambition, treated variously as hero, visionary and conqueror."]
+      }
+    },
+    {
+      "id": "julius-caesar",
+      "title": "Julius Caesar",
+      "description": "The Roman general and statesman whose rise ended the Republic and paved the way for the Empire.",
+      "role": "Roman general, statesman and dictator",
+      "location": "Rome, Gaul, Egypt",
+      "born": "Rome · 100 BCE (traditionally 12 or 13 July)",
+      "died": "Rome · 15 March 44 BCE",
+      "sections": {
+        "biography": ["Gaius Julius Caesar was born into an old patrician family of modest wealth. He rose through the Roman political career, serving as quaestor, praetor and consul, and formed the informal alliance known as the First Triumvirate with Pompey and Crassus. His command in Gaul made him famous, wealthy and militarily powerful."],
+        "background": ["The late Roman Republic was strained by inequality, ambitious generals with loyal armies, and violent political rivalry between factions such as the populares and optimates. The Senate’s institutions struggled to manage an empire that had outgrown its city-state structures."],
+        "achievements": ["Between 58 and 50 BCE Caesar conquered Gaul, which he described in his Commentarii de Bello Gallico. In 49 BCE he crossed the Rubicon and fought a civil war against Pompey and the Senate, winning at Pharsalus in 48 BCE. He then campaigned in Egypt, Asia Minor, Africa and Spain, and was named dictator."],
+        "contributions": ["As dictator, he carried out reforms including the introduction of the Julian calendar in 45 BCE, debt relief measures, the extension of citizenship, the founding of colonies for veterans and public building projects. His writings remain classics of Latin prose."],
+        "controversies": ["Caesar’s campaigns in Gaul caused enormous casualties among the Gallic peoples, and some ancient and modern writers describe them as atrocities. His crossing of the Rubicon is seen by many as an illegal seizure of power, and his appointment as dictator for life alarmed senators who feared the end of the Republic."],
+        "legacy": ["A group of senators, including Brutus and Cassius, assassinated Caesar on the Ides of March in 44 BCE. Civil war followed, ending with the victory of his adopted heir Octavian, later Augustus, and the creation of the Empire. His name became a title, as in Kaiser and Tsar, and he remains central to debates about power, republicanism and leadership."]
+      }
+    },
+    {
+      "id": "cleopatra",
+      "title": "Cleopatra VII",
+      "description": "The last active ruler of Ptolemaic Egypt, a skilled diplomat entangled in Rome’s civil wars.",
+      "role": "Queen of Egypt, last Ptolemaic ruler",
+      "location": "Alexandria, Egypt; Rome",
+      "born": "Alexandria · 69 BCE",
+      "died": "Alexandria · 30 BCE (traditionally 12 August)",
+      "sections": {
+        "biography": ["Cleopatra VII Philopator belonged to the Ptolemaic dynasty, descended from a Macedonian Greek general of Alexander. She became joint ruler with her father, Ptolemy XII, in 51 BCE, and later contended with her brother Ptolemy XIII for the throne. Ancient sources suggest she spoke multiple languages, including Egyptian, which her predecessors had not."],
+        "background": ["By the first century BCE Egypt was wealthy but dependent on Roman goodwill. Roman generals competed for influence, and succession struggles within the Ptolemaic family left rulers needing outside support."],
+        "achievements": ["Cleopatra secured her throne with the help of Julius Caesar, with whom she had a son, Caesarion. After Caesar’s death, she allied with Mark Antony and ruled Egypt and several territories in the eastern Mediterranean. She presented herself in Egyptian tradition as an incarnation of Isis, strengthening her legitimacy."],
+        "contributions": ["She restored a measure of Egyptian power and prosperity through diplomacy, and supported the economy and temple building. Egypt’s grain supply remained essential to Rome, and Cleopatra used this leverage skillfully."],
+        "controversies": ["Most accounts of Cleopatra come from Roman writers hostile to her, who emphasized seduction and decadence, an image that later art and film amplified. Modern historians stress her political and administrative abilities instead. Details such as the manner of her death, traditionally attributed to an asp, remain uncertain."],
+        "legacy": ["After defeat by Octavian at Actium in 31 BCE and the fall of Alexandria, Cleopatra and Antony died by suicide in 30 BCE. Egypt became a Roman province. She remains a powerful figure in literature, art and popular culture, and the subject of ongoing scholarly reassessment."]
+      }
+    },
+    {
+      "id": "genghis-khan",
+      "title": "Genghis Khan",
+      "description": "Founder of the Mongol Empire, who united the steppe peoples and launched conquests across Eurasia.",
+      "role": "Founder and first khan of the Mongol Empire",
+      "location": "Mongolian steppe; Central Asia; northern China",
+      "born": "Near the Onon River, Mongolia · c. 1162 (date uncertain)",
+      "died": "During the campaign against Western Xia · August 1227",
+      "sections": {
+        "biography": ["Born Temüjin to a Mongol chieftain, Yesügei, he was left in hardship after his father’s death, relying on kin and allies. Through shrewd alliances, military skill and ruthlessness he overcame rivals such as the Tatars and Naimans. In 1206 an assembly of Mongol leaders proclaimed him Genghis Khan, ‘universal ruler’ or ‘fierce ruler’."],
+        "background": ["The steppe was divided among rival confederations, constantly shifting alliances. Neighboring states, including the Jin dynasty in northern China, manipulated these divisions to keep the nomads weak."],
+        "achievements": ["He unified the Mongol and Turkic tribes, reorganized the army into decimal units, appointed commanders by merit, and conquered the Western Xia, much of the Jin territory and the Khwarazmian Empire. At his death the Mongol realm stretched from northern China to the Caspian Sea."],
+        "contributions": ["Genghis commissioned the creation of a Mongol script adapted from Uyghur writing, supported a courier network, and allowed religious freedom. His rule protected trade routes, and his successors continued the expansion that created the largest contiguous land empire in history."],
+        "controversies": ["Mongol campaigns, particularly against Khwarazmian cities such as Nishapur, Merv and Bukhara, brought mass killing and destruction. Historians debate the scale of casualties, which medieval chroniclers may have exaggerated, but there is no doubt about the brutality. Some writers also credit him with enabling cultural exchange, and views of him vary widely between regions."],
+        "legacy": ["Genghis died in 1227 while campaigning against Western Xia; his burial place is unknown. His descendants ruled in China, Persia, Russia and Central Asia. In modern Mongolia he is a national founding figure, while in other regions memories of the conquests remain painful."]
+      }
+    },
+    {
+      "id": "ibn-sina",
+      "title": "Ibn Sina (Avicenna)",
+      "description": "The Persian polymath whose Canon of Medicine and philosophical works shaped medieval Islamic and European thought.",
+      "role": "Physician, philosopher and polymath",
+      "location": "Bukhara, Rayy, Isfahan, Hamadan (Greater Iran)",
+      "born": "Afshana, near Bukhara · 980",
+      "died": "Hamadan · June 1037",
+      "sections": {
+        "biography": ["Abu Ali al-Husayn ibn Abd Allah ibn Sina, known in Latin Europe as Avicenna, was born near Bukhara in the Samanid realm. According to his autobiography, he mastered Islamic law, logic, mathematics and medicine as a youth and practiced as a physician while still a teenager. He later served courts in Khwarazm, Rayy, Hamadan and Isfahan."],
+        "background": ["The Islamic world of the tenth and eleventh centuries was a center of translation and scholarship, drawing on Greek, Persian and Indian traditions. Bukhara was a prominent intellectual center, with libraries and patronage from the Samanid court."],
+        "achievements": ["Ibn Sina wrote around 450 works, of which about 240 survive, covering medicine, philosophy, physics, astronomy, music and poetry. His major works include al-Qanun fi al-Tibb (The Canon of Medicine) and Kitab al-Shifa (The Book of Healing), a philosophical encyclopedia."],
+        "contributions": ["The Canon systematized medical knowledge, describing diseases, diagnosis, pharmacology and the idea of contagion, and was translated into Latin in the twelfth century. It became a standard textbook in European universities for centuries. In philosophy, he developed arguments such as the ‘floating man’ thought experiment and distinctions between essence and existence."],
+        "controversies": ["Some religious scholars, notably al-Ghazali, criticized parts of his philosophy, such as his views on the eternity of the world and bodily resurrection. His reputation in the medieval Islamic world was therefore contested, even as his influence was vast."],
+        "legacy": ["Ibn Sina died in Hamadan in 1037, and his tomb there is a landmark. His thought influenced Islamic philosophy and medicine, scholastic thinkers such as Thomas Aquinas, and the development of European medical education. He is honored across the Persian-speaking and Islamic world and beyond."]
+      }
+    },
+    {
+      "id": "leonardo-da-vinci",
+      "title": "Leonardo da Vinci",
+      "description": "The Italian Renaissance painter, engineer and observer of nature whose notebooks span art and science.",
+      "role": "Painter, engineer and natural philosopher",
+      "location": "Florence, Milan, Rome, France",
+      "born": "Vinci, Republic of Florence · 15 April 1452",
+      "died": "Amboise, France · 2 May 1519",
+      "sections": {
+        "biography": ["Leonardo was born near Vinci, the illegitimate son of a notary, Ser Piero, and a peasant woman, Caterina. Apprenticed in Florence to the artist Andrea del Verrocchio, he later worked for Ludovico Sforza in Milan, in Florence, in Rome, and finally for Francis I of France, who gave him a residence near Amboise."],
+        "background": ["Renaissance Florence combined thriving commerce, banking and patronage with workshops training artists in technical craft. Interest in classical learning and the study of nature encouraged cross-disciplinary curiosity."],
+        "achievements": ["Leonardo painted the Mona Lisa and The Last Supper, among very few surviving paintings securely attributed to him. His notebooks contain studies of anatomy, hydraulics, optics, geology, flight and engineering, including designs for machines such as flying devices and bridges."],
+        "contributions": ["His technique of sfumato and his command of perspective and light changed painting. His anatomical drawings, based on dissections, were remarkable for accuracy. Leonardo showed that art and scientific observation could reinforce each other, though most of his notebooks remained unpublished during his life."],
+        "controversies": ["Leonardo left many works unfinished and was often criticized by patrons for delays. Modern popular accounts often exaggerate him as a lone inventor ahead of his time, whereas scholars emphasize that many of his ideas belonged to a wider tradition of Renaissance engineering and that few designs were built."],
+        "legacy": ["Leonardo died in 1519. His notebooks were dispersed and rediscovered gradually, and his paintings became icons of Western art. He is regarded as the archetypal ‘Renaissance man’, though scholars note that the term simplifies a complex career."]
+      }
+    },
+    {
+      "id": "napoleon-bonaparte",
+      "title": "Napoleon Bonaparte",
+      "description": "The French general who rose from the Revolution to become Emperor and reshaped European law and politics.",
+      "role": "General, First Consul and Emperor of the French",
+      "location": "France and Europe; Egypt; Saint Helena",
+      "born": "Ajaccio, Corsica · 15 August 1769",
+      "died": "Longwood, Saint Helena · 5 May 1821",
+      "sections": {
+        "biography": ["Born in Corsica to a minor noble family, Napoleone di Buonaparte trained as an artillery officer in France. He rose rapidly during the Revolutionary wars, notably in Italy in 1796–97 and in Egypt in 1798–99. In November 1799 he took power in a coup, becoming First Consul, and crowned himself Emperor in 1804."],
+        "background": ["The Revolution had unleashed political instability and war with other European powers. A talented officer could rise quickly, and the weak Directory relied on generals for stability and military success."],
+        "achievements": ["Napoleon won decisive victories at Marengo, Austerlitz, Jena and Wagram and created a French-dominated Europe. He reorganized the state, founded the Bank of France, centralized administration, and sponsored the Civil Code of 1804, known as the Napoleonic Code."],
+        "contributions": ["The Code enshrined legal equality, property rights and secular marriage law, and influenced legal systems around the world. His reforms in education, administration and infrastructure outlasted his empire, and the Egyptian expedition contributed to Egyptology through the discovery of the Rosetta Stone."],
+        "controversies": ["Napoleon ruled as an authoritarian, censoring the press and suppressing opposition, and his wars caused millions of deaths. He reintroduced slavery in French colonies in 1802, leading to conflict in Saint-Domingue (Haiti). Historians debate whether to see him as the heir of the Revolution or as the one who ended it."],
+        "legacy": ["After the disastrous invasion of Russia in 1812 and defeats in 1813–14, Napoleon abdicated and was exiled to Elba. He returned for the Hundred Days but was defeated at Waterloo in June 1815 and exiled to Saint Helena, where he died. His legal and administrative legacy endures, and he remains one of history’s most studied and debated figures."]
+      }
+    },
+    {
+      "id": "isaac-newton",
+      "title": "Isaac Newton",
+      "description": "The English mathematician and natural philosopher who formulated the laws of motion and universal gravitation.",
+      "role": "Mathematician, physicist and natural philosopher",
+      "location": "Woolsthorpe, Cambridge, London",
+      "born": "Woolsthorpe, Lincolnshire · 25 December 1642 (Old Style; 4 January 1643 New Style)",
+      "died": "Kensington, London · 20 March 1727 (Old Style; 31 March New Style)",
+      "sections": {
+        "biography": ["Newton was born prematurely in rural Lincolnshire after his father’s death. He studied at Trinity College, Cambridge, and during the plague years of 1665–66, when the university closed, he developed early ideas on calculus, optics and gravitation at home. He became Lucasian Professor of Mathematics in 1669."],
+        "background": ["The seventeenth century was the age of the Scientific Revolution, with Copernicus, Kepler and Galileo having challenged older cosmologies. The Royal Society, founded in 1660, provided a forum for experimental natural philosophy."],
+        "achievements": ["In his Philosophiae Naturalis Principia Mathematica (1687) Newton set out the three laws of motion and the law of universal gravitation, explaining planetary orbits and tides. His Opticks (1704) reported experiments on light and color, including the splitting of white light with prisms."],
+        "contributions": ["Newton developed the calculus (a method also devised independently by Gottfried Leibniz), built the first practical reflecting telescope, and formulated rules for empirical reasoning. His mechanics dominated physics until the twentieth-century revolutions of relativity and quantum theory."],
+        "controversies": ["A bitter priority dispute with Leibniz over the invention of calculus involved accusations of plagiarism and was influenced by Newton’s use of his position as president of the Royal Society. Newton also devoted much time to alchemy and biblical chronology, which historians study as part of his intellectual world."],
+        "legacy": ["As Master of the Royal Mint, Newton oversaw the recoinage of 1696 and he was knighted in 1705. He died in 1727 and was buried in Westminster Abbey. His work transformed science and shaped the Enlightenment’s image of an orderly, law-governed universe."]
+      }
+    },
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "description": "The Polish-French physicist and chemist who pioneered research on radioactivity and won two Nobel Prizes.",
+      "role": "Physicist and chemist",
+      "location": "Warsaw, Paris",
+      "born": "Warsaw, then in the Russian Empire · 7 November 1867",
+      "died": "Passy, Haute-Savoie, France · 4 July 1934",
+      "sections": {
+        "biography": ["Born Maria Skłodowska in Warsaw, she was barred from higher education for women in Russian-ruled Poland and moved to Paris in 1891 to study at the Sorbonne. She married the physicist Pierre Curie in 1895, and they worked together on radioactivity, a term she coined."],
+        "background": ["The 1890s saw the discoveries of X-rays by Röntgen and of uranium’s radiation by Becquerel. Physics stood on the threshold of understanding the atom, but the field, like most scientific institutions, was dominated by men."],
+        "achievements": ["The Curies discovered polonium and radium in 1898, and in 1903 Marie, Pierre and Henri Becquerel shared the Nobel Prize in Physics. In 1911 she won the Nobel Prize in Chemistry for her work on radium and polonium, becoming the first person to win Nobel Prizes in two scientific fields."],
+        "contributions": ["Curie developed techniques for isolating radioactive isotopes and proposed that radioactivity was an atomic property. During World War I she helped equip mobile X-ray units, known as ‘petites Curies’, for field hospitals. She founded research institutes in Paris and Warsaw."],
+        "controversies": ["Curie faced xenophobic and sexist press attacks, particularly in 1911 over her relationship after Pierre’s death in 1906. She and her colleagues worked for years without understanding the health risks of radiation, and her notebooks remain radioactive today."],
+        "legacy": ["Marie Curie died in 1934 of aplastic anemia, probably caused by long exposure to radiation. Her daughter Irène Joliot-Curie won a Nobel Prize in Chemistry in 1935. Marie Curie remains a model for women in science, and her research laid foundations for nuclear physics and cancer therapy."]
+      }
+    }
+  ]
+}

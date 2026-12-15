@@ -1,0 +1,69 @@
+{
+ "lang": "id",
+ "items": [
+  {
+   "id": "wars",
+   "title": "Perang & Konflik",
+   "description": "Bagaimana negara, kekaisaran, dan bangsa bertempur, dan apa yang diubah perang.",
+   "intro": [
+    "Peperangan telah membentuk perbatasan, teknologi, ekonomi, dan identitas. Koleksi ini menelusuri konflik dari kampanye kuno hingga perang dunia dan Perang Dingin, dengan menekankan sebab, akibat, dan harga kemanusiaannya, bukan mengagungkan pertempuran."
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Sains & Penemuan",
+   "description": "Penemuan dan gagasan yang mengubah cara manusia memahami dan membentuk dunia.",
+   "intro": [
+    "Dari astronomi Mesopotamia hingga mekanika Newton dan kajian radioaktivitas, tema ini mengikuti orang dan lembaga yang membangun pengetahuan sistematis, serta penemuan yang tumbuh darinya."
+   ]
+  },
+  {
+   "id": "religion",
+   "title": "Agama & Filsafat",
+   "description": "Sistem kepercayaan dan aliran pemikiran yang membentuk etika, hukum, dan kehidupan sehari-hari.",
+   "intro": [
+    "Koleksi ini menjelajahi bagaimana manusia mencari makna, dari kultus kuil dan aliran filsafat hingga agama dunia, dan bagaimana gagasan melintasi batas dan zaman."
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "Politik & Kekaisaran",
+   "description": "Negara, penguasa, dan revolusi: bagaimana kekuasaan ditata, dibenarkan, dan diperebutkan.",
+   "intro": [
+    "Kekaisaran dan republik, dinasti dan revolusi: tema ini menelusuri lembaga dan gagasan yang dipakai masyarakat untuk memerintah diri sendiri dan orang lain."
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "Budaya & Masyarakat",
+   "description": "Kehidupan sehari-hari, identitas, ingatan, dan bentuk komunitas.",
+   "intro": [
+    "Sejarah bukan hanya tentang penguasa dan pertempuran. Koleksi ini melihat masyarakat, komunitas, kehidupan keluarga, ingatan, dan ekspresi budaya yang memberi karakter pada peradaban."
+   ]
+  },
+  {
+   "id": "trade",
+   "title": "Perdagangan & Penjelajahan",
+   "description": "Pedagang, jalur, pelayaran, dan pertukaran barang dan gagasan.",
+   "intro": [
+    "Dari kafilah di Jalur Sutra hingga perdagangan musim di Samudra Hindia dan pelayaran samudra, tema ini mengikuti bagaimana pertukaran menghubungkan masyarakat yang berjauhan."
+   ]
+  },
+  {
+   "id": "art",
+   "title": "Seni & Arsitektur",
+   "description": "Monumen, citra, dan lingkungan binaan sebagai bukti sejarah.",
+   "intro": [
+    "Kuil, katedral, lukisan, dan istana menunjukkan apa yang dihargai masyarakat. Koleksi ini membaca seni dan arsitektur sebagai keindahan sekaligus bukti."
+   ]
+  },
+  {
+   "id": "technology",
+   "title": "Teknologi",
+   "description": "Perkakas, mesin, dan sistem yang mengubah pekerjaan dan kehidupan sehari-hari.",
+   "intro": [
+    "Teknologi menghubungkan irigasi kuno dengan mesin uap, roket, dan isotop radioaktif di laboratorium modern. Tema ini mengikuti bagaimana perkakas mengubah apa yang dapat dilakukan masyarakat, dan dengan biaya apa."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+---
+import Logo from './Logo.astro';
+import Icon from './Icon.astro';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import nav from '../data/navigation.json';
+import { useT, type Lang } from '../lib/i18n';
+const { lang, alt, section } = Astro.props as { lang: Lang; alt: Record<Lang, string>; section: string };
+const t = useT(lang);
+const items = [{ key: 'home', href: `/${lang}/` }, ...nav.main.map((k) => ({ key: k, href: `/${lang}/${k}/` }))];
+const more = nav.secondary.map((k) => ({ key: k, href: `/${lang}/${k}/` }));
+const isActive = (k: string) => (k === 'home' ? section === '' : section === k);
+---
+<header id="site-header" class="sticky top-0 z-40 border-b border-line/70 bg-ink/85 backdrop-blur-md transition-transform duration-300">
+  <div class="wrap flex items-center justify-between h-16 lg:h-[4.5rem] gap-3">
+    <a href={`/${lang}/`} aria-label="CHRONOS — home" class="shrink-0"><Logo size={34} /></a>
+    <nav aria-label={t('nav.main')} class="hidden xl:flex items-center gap-1">
+      {items.map((i) => (
+        <a href={i.href} aria-current={isActive(i.key) ? 'page' : undefined}
+          class={`relative whitespace-nowrap px-2.5 py-2 font-mono text-[.68rem] tracking-[.08em] uppercase transition-colors after:absolute after:left-2.5 after:right-2.5 after:-bottom-0.5 after:h-px after:bg-gold after:origin-left after:transition-transform ${isActive(i.key) ? 'text-gold after:scale-x-100' : 'text-mute hover:text-paper after:scale-x-0 hover:after:scale-x-100'}`}>
+          {t(`nav.${i.key}`)}
+        </a>
+      ))}
+    </nav>
+    <div class="flex items-center gap-1 sm:gap-2">
+      <button type="button" class="icon-btn" data-search-open aria-label={t('nav.search')} title="Ctrl K">
+        <Icon name="search" />
+      </button>
+      <a href={`/${lang}/bookmarks/`} class="icon-btn hidden sm:inline-flex" aria-label={t('nav.bookmarks')} title={t('nav.bookmarks')}><Icon name="bookmark" /></a>
+      <LanguageSwitcher lang={lang} alt={alt} />
+      <button type="button" class="icon-btn xl:hidden" id="menu-btn" aria-controls="mobile-menu" aria-expanded="false" aria-label={t('nav.menu')}>
+        <Icon name="menu" class="m-open" /><Icon name="x" class="m-close hidden" />
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" aria-label={t('nav.main')} class="xl:hidden hidden border-t border-line bg-ink-2 max-h-[calc(100dvh-4rem)] overflow-y-auto">
+    <div class="wrap py-4 grid gap-1">
+      {[...items, ...more].map((i) => (
+        <a href={i.href} aria-current={isActive(i.key) ? 'page' : undefined}
+          class={`flex items-center justify-between min-h-[3rem] border-b border-line/60 font-serif text-[1.5rem] ${isActive(i.key) ? 'text-gold' : 'text-paper'}`}>
+          {t(`nav.${i.key}`)}<Icon name="chevron-right" class="text-gold-dim" />
+        </a>
+      ))}
+    </div>
+  </nav>
+</header>

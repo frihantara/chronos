@@ -1,0 +1,15 @@
+---
+import Plate from './Plate.astro';
+import { useT, type Lang } from '../lib/i18n';
+const { lang, url, title, alt, description, motif, kind, meta, id, wide = false } = Astro.props as { lang: Lang; url: string; title: string; alt?: string; description: string; motif: string; kind: string; meta?: string; id: string; wide?: boolean };
+const t = useT(lang);
+---
+<a href={url} class="card group fade-up">
+  <Plate motif={motif} id={id} />
+  <div class="p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3 mb-3"><span class="label">{kind}</span>{meta && <span class="meta">{meta}</span>}</div>
+    <h3 class="serif h-3 group-hover:text-gold transition-colors">{title}</h3>
+    {alt && alt !== title && <p class="font-serif italic text-mute text-lg leading-tight mt-1">{alt}</p>}
+    <p class="text-mute text-[.93rem] mt-3 line-clamp-3">{description}</p>
+  </div>
+</a>

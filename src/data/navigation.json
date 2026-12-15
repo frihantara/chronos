@@ -1,0 +1,15 @@
+{
+ "main": [
+  "timeline",
+  "civilizations",
+  "events",
+  "figures",
+  "world-atlas",
+  "themes"
+ ],
+ "secondary": [
+  "gallery",
+  "about",
+  "bookmarks"
+ ]
+}

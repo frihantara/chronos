@@ -1,0 +1,78 @@
+---
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import Search from '../components/Search.astro';
+import Icon from '../components/Icon.astro';
+import { SITE, LANGS, useT, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  path?: string; // path after /{lang}/ e.g. "civilizations/roman-empire/"
+  alt?: Partial<Record<Lang, string>>; // translated URLs when they differ
+  section?: string;
+  ogType?: 'website' | 'article';
+  ogImage?: string;
+  jsonLd?: object[];
+  noindex?: boolean;
+  home?: boolean;
+}
+const { lang, title, description, path = '', alt: altIn, section = '', ogType = 'website', ogImage = '/icons/og.png', jsonLd = [], noindex = false, home = false } = Astro.props;
+const t = useT(lang);
+const alt = Object.fromEntries(LANGS.map((l) => [l, altIn?.[l] ?? `/${l}/${altIn ? section + '/' : path}`])) as Record<Lang, string>;
+const canonical = SITE + `/${lang}/${path}`;
+const fullTitle = home ? `CHRONOS — ${t('brand.tagline')}` : `${title} · CHRONOS`;
+const img = SITE + ogImage;
+const base = [
+  { '@context': 'https://schema.org', '@type': 'Organization', name: 'CHRONOS', url: SITE, logo: SITE + '/icons/logo-symbol.svg', slogan: t('brand.tagline') },
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'CHRONOS', url: `${SITE}/${lang}/`, inLanguage: lang, description: t('brand.desc') },
+];
+const ld = [...base, ...jsonLd];
+---
+<!doctype html>
+<html lang={lang} class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#10100F" />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={SITE + alt[l]} />)}
+    <link rel="alternate" hreflang="x-default" href={SITE + alt.en} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:site_name" content="CHRONOS" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={img} />
+    <meta property="og:locale" content={lang === 'id' ? 'id_ID' : 'en_US'} />
+    <meta property="og:locale:alternate" content={lang === 'id' ? 'en_US' : 'id_ID'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={img} />
+    {ld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
+    <script is:inline>document.documentElement.classList.remove('no-js')</script>
+  </head>
+  <body data-lang={lang}>
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-gold focus:text-ink focus:px-4 focus:py-2">{t('nav.skip')}</a>
+    <Navbar lang={lang} alt={alt} section={section} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer lang={lang} alt={alt} />
+    <Search lang={lang} />
+    <button type="button" id="to-top" class="fixed bottom-5 right-5 z-30 icon-btn !bg-ink-2 border !border-line opacity-0 pointer-events-none transition-opacity" aria-label={t('btn.top')} title={t('btn.top')}>
+      <Icon name="arrow-up" />
+    </button>
+    <div id="toast" role="status" aria-live="polite" class="fixed left-1/2 -translate-x-1/2 bottom-6 z-50 bg-gold text-ink font-mono text-xs tracking-wider uppercase px-4 py-3 opacity-0 pointer-events-none transition-opacity"></div>
+    <script>
+      import '../scripts/site.ts';
+    </script>
+  </body>
+</html>

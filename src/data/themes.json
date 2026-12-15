@@ -1,0 +1,66 @@
+[
+ {
+  "id": "wars",
+  "slug": {
+   "en": "wars-conflicts",
+   "id": "perang-konflik"
+  },
+  "motif": "sword"
+ },
+ {
+  "id": "science",
+  "slug": {
+   "en": "science-inventions",
+   "id": "sains-penemuan"
+  },
+  "motif": "atom"
+ },
+ {
+  "id": "religion",
+  "slug": {
+   "en": "religion-philosophy",
+   "id": "agama-filsafat"
+  },
+  "motif": "book"
+ },
+ {
+  "id": "politics",
+  "slug": {
+   "en": "politics-empires",
+   "id": "politik-kekaisaran"
+  },
+  "motif": "crown"
+ },
+ {
+  "id": "culture",
+  "slug": {
+   "en": "culture-society",
+   "id": "budaya-masyarakat"
+  },
+  "motif": "mask"
+ },
+ {
+  "id": "trade",
+  "slug": {
+   "en": "trade-exploration",
+   "id": "perdagangan-penjelajahan"
+  },
+  "motif": "ship"
+ },
+ {
+  "id": "art",
+  "slug": {
+   "en": "art-architecture",
+   "id": "seni-arsitektur"
+  },
+  "motif": "vitruvian"
+ },
+ {
+  "id": "technology",
+  "slug": {
+   "en": "technology",
+   "id": "teknologi"
+  },
+  "motif": "gear"
+ }
+]

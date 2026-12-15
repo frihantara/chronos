@@ -1,0 +1,305 @@
+{
+  "lang": "id",
+  "items": [
+    {
+      "id": "mesopotamia",
+      "title": "Mesopotamia",
+      "description": "Tanah di antara Sungai Tigris dan Efrat, tempat kota, tulisan, dan negara pertama muncul.",
+      "location": "Cekungan Tigris–Efrat: Irak modern, dengan sebagian Suriah, Turki, dan Iran",
+      "dateLabel": "sekitar 3500–539 SM (hingga jatuhnya Babilonia)",
+      "sections": {
+        "overview": ["Mesopotamia, dalam bahasa Yunani berarti ‘di antara sungai-sungai’, menjadi rumah bagi sebagian kota dan negara tertua di dunia. Kerajaan Sumeria, Akkadia, Babilonia, dan Asiria saling menggantikan dan saling meminjam selama hampir tiga ribu tahun, berbagi aksara, budaya juru tulis, dan tradisi kerajaan berbasis kota."],
+        "location": ["Wilayah ini menempati dataran aluvial Sungai Tigris dan Efrat. Hujan di selatan terlalu sedikit untuk bertani, sehingga masyarakat bergantung pada kanal irigasi yang membentuk permukiman, tenaga kerja, dan hukum. Mesopotamia selatan (Sumer dan Akkad) serta dataran tinggi utara (Asiria) berkembang dengan cara berbeda."],
+        "origins": ["Desa-desa petani di kawasan ini tumbuh menjadi kota besar berpusat kuil pada milenium keempat SM. Uruk sering disebut sebagai kota sejati pertama, dengan bangunan monumental, pencatatan administrasi, dan penduduk yang diperkirakan puluhan ribu jiwa pada akhir milenium keempat."],
+        "development": ["Negara-kota seperti Ur, Lagash, dan Kish bersaing pada milenium ketiga SM hingga Sargon dari Akkad menyatukan sebagian besar dataran dan mendirikan salah satu kekaisaran teritorial pertama. Abad-abad berikutnya melahirkan Dinasti Ketiga Ur, masa Babilonia Lama di bawah Hammurabi, bangsa Kassite, dan Kekaisaran Neo-Asiria yang perkasa. Babilonia di bawah Nebukadnezar II berjaya sebelum direbut Koresh Agung pada 539 SM."],
+        "political": ["Negara-kota awal diperintah raja-pendeta atau gubernur yang bertindak atas nama dewa kota, sedangkan penguasa kemudian mengklaim kekuasaan atas mandat ilahi. Kitab hukum tertulis, termasuk yang dikaitkan dengan Hammurabi, menetapkan hukuman dan tata cara, meskipun para sarjana memperdebatkan sejauh mana kitab itu diterapkan sebagai undang-undang di pengadilan."],
+        "society": ["Masyarakat berlapis: penguasa, imam, juru tulis, petani bebas, pengrajin, buruh tergantung, dan orang yang diperbudak. Sekolah juru tulis mengajarkan aksara paku pada lempeng tanah liat, melestarikan sastra seperti Epos Gilgames di samping kontrak, surat, dan daftar pertanda."],
+        "religion": ["Agamanya politeistik: setiap kota memiliki dewa pelindung yang bersemayam di kuil, sering di puncak ziggurat berundak. Dewa seperti Enlil, Inanna, dan Marduk diyakini mengatur tatanan alam dan sosial, dan para imam menjalankan persembahan dan ramalan demi menjaga restu mereka."],
+        "economy": ["Pertanian jelai, kurma, dan ternak ditopang redistribusi kuil dan istana. Karena logam, kayu, dan batu langka di dalam negeri, orang Mesopotamia berdagang untuk mendapatkannya, menghubungkan dataran ini dengan Anatolia, Teluk, Dilmun, dan kawasan Indus. Bobot perak menjadi standar nilai."],
+        "military": ["Pasukan berkembang dari wajib militer kota menjadi pasukan tetap. Asiria terutama membentuk tentara profesional dengan senjata besi, mesin pengepung, dan pasukan berkuda, serta memakai deportasi dan upeti sebagai alat kendali kekaisaran."],
+        "achievements": ["Bangsa Mesopotamia mengembangkan tulisan paku, penggunaan awal roda untuk angkutan, sistem bilangan basis 60 yang masih membentuk cara kita membagi jam dan sudut, catatan astronomi, dan irigasi skala besar. Perpustakaan mereka, seperti milik Asurbanipal di Niniwe, melestarikan sastra yang amat besar."],
+        "legacy": ["Babilonia jatuh ke tangan Persia pada 539 SM, dan kota-kota Mesopotamia berturut-turut berada di bawah kekuasaan Persia, Yunani, Parthia, dan Romawi. Aksara paku meredup tetapi tradisi astronomi dan keilmuan bertahan hingga zaman Helenistik. Warisannya terlihat dalam hukum, matematika, sastra, dan kehidupan perkotaan."]
+      }
+    },
+    {
+      "id": "ancient-egypt",
+      "title": "Mesir Kuno",
+      "description": "Peradaban Lembah Nil yang termasyhur karena firaun, piramida, hieroglif, dan kesinambungan tiga milenium.",
+      "location": "Lembah dan Delta Nil di timur laut Afrika, dengan pengaruh di Nubia dan Levant",
+      "dateLabel": "sekitar 3100–30 SM",
+      "sections": {
+        "overview": ["Mesir Kuno tumbuh di sepanjang Sungai Nil bagian hilir dan bertahan, dengan jeda-jeda, selama sekitar tiga ribu tahun. Gagasan pemersatunya tentang kerajaan, agama, dan tulisan memberinya kesinambungan budaya yang luar biasa, yang berakhir ketika Mesir menjadi provinsi Romawi setelah wafatnya Kleopatra VII."],
+        "location": ["Hampir semua permukiman berada di dataran banjir Nil yang sempit dan Delta, dibatasi gurun. Banjir tahunan sungai yang dapat diperkirakan mengendapkan lumpur subur, sementara gurun memberi perlindungan dan kekayaan mineral. Wilayah pengaruh Mesir meluas ke selatan hingga Nubia dan ke timur hingga Sinai dan Levant."],
+        "origins": ["Komunitas petani Neolitikum di tepi Nil menyatu menjadi kerajaan-kerajaan regional pada milenium keempat SM. Menurut tradisi, penyatuan Mesir di bawah satu raja, yang dalam tradisi kemudian dikaitkan dengan Narmer atau Menes, terjadi sekitar 3100 SM dan membuka periode Dinasti Awal."],
+        "development": ["Para Egiptolog membagi sejarah menjadi Kerajaan Lama (zaman piramida), Kerajaan Tengah, dan Kerajaan Baru, yang dipisahkan Periode Menengah yang terpecah. Kerajaan Baru menyaksikan ekspansi kekaisaran di bawah penguasa seperti Tutmosis III dan Ramses II. Kemudian datang pemerintahan Libya, Nubia, Persia, dan akhirnya Ptolemeus, dinasti terakhir yang berasal dari Yunani-Makedonia."],
+        "political": ["Firaun adalah penguasa sekaligus perantara ilahi yang menegakkan maat, tatanan kosmis. Seorang wazir memimpin birokrasi juru tulis, gubernur provinsi, dan pengelola kuil. Suksesi umumnya bersifat dinasti, meskipun perempuan seperti Hatshepsut pernah memegang kekuasaan kerajaan."],
+        "society": ["Sebagian besar orang Mesir adalah petani yang berutang tenaga dan pajak kepada negara. Juru tulis, imam, pengrajin, dan pejabat membentuk minoritas terdidik. Perempuan dapat memiliki harta, berdagang, dan tercatat dalam dokumen hukum, hal yang menonjol dibandingkan banyak masyarakat kuno."],
+        "religion": ["Agama Mesir politeistik, dengan dewa seperti Ra, Osiris, Isis, dan Horus, serta perhatian besar pada kehidupan setelah mati. Mumifikasi, dekorasi makam, dan teks pemakaman bertujuan menjamin perjalanan aman bagi orang yang meninggal. Kuil adalah pusat ibadah sekaligus lembaga ekonomi utama."],
+        "economy": ["Pertanian gandum menopang negara, yang menyimpan dan membagikan kembali surplus. Mesir memperdagangkan emas dari Nubia, kayu dari Lebanon, serta dupa dan barang eksotis dari kawasan Laut Merah, sambil mengekspor gandum, papirus, dan kain linen."],
+        "military": ["Pasukan awal berupa wajib militer; Kerajaan Baru membentuk pasukan profesional dengan kereta kuda dan busur komposit, sebagian dipelajari dari bangsa Hyksos. Benteng mengamankan perbatasan Nubia, dan kampanye menjangkau Suriah-Palestina."],
+        "achievements": ["Bangsa Mesir membangun arsitektur batu monumental termasuk piramida Giza, mengembangkan aksara hieroglif dan hieratik, matematika dan kedokteran praktis, kalender sipil 365 hari, serta seni relief, lukisan, dan emas yang canggih."],
+        "legacy": ["Mesir diserap ke dalam Kekaisaran Romawi pada 30 SM, dan agama serta bahasanya perlahan berubah di bawah Kristen dan kemudian Islam. Hieroglif dipecahkan pada 1820-an dengan Batu Rosetta, membuka kembali peradaban ini bagi kajian modern."]
+      }
+    },
+    {
+      "id": "indus-valley",
+      "title": "Peradaban Lembah Indus",
+      "description": "Peradaban kota Zaman Perunggu dengan kota terencana, bobot terstandar, dan aksara yang belum terpecahkan.",
+      "location": "Sistem sungai Indus dan Ghaggar-Hakra di Pakistan modern dan India barat laut",
+      "dateLabel": "sekitar 3300–1300 SM (fase matang sekitar 2600–1900 SM)",
+      "sections": {
+        "overview": ["Peradaban Indus atau Harappa adalah salah satu dari tiga budaya perkotaan besar Dunia Lama kuno, di samping Mesopotamia dan Mesir. Pada puncaknya wilayahnya lebih luas daripada keduanya, dengan kota, kota kecil, dan desa yang berbagi budaya material yang sangat seragam."],
+        "location": ["Situs-situsnya membentang di dataran Indus hingga Gujarat, Rajasthan, Punjab, dan Baluchistan, dengan pos terdepan sampai Afganistan utara. Pusat kota utamanya meliputi Harappa, Mohenjo-daro, Dholavira, Rakhigarhi, dan Lothal."],
+        "origins": ["Fase kota matang tumbuh dari budaya pertanian awal seperti Mehrgarh di Baluchistan, tempat pertanian muncul sekitar 7000 SM. Pertumbuhan penduduk dan pertukaran regional pada milenium keempat dan awal milenium ketiga SM melahirkan permukiman lebih besar dan spesialisasi kerajinan."],
+        "development": ["Antara sekitar 2600 dan 1900 SM peradaban ini berada di puncak kematangannya. Sejak sekitar 1900 SM kota-kota menurun dan permukiman bergeser ke timur dan selatan. Penyebabnya diperdebatkan; para sarjana menunjuk perubahan pola monsun, pergeseran sungai, dan melemahnya jaringan dagang, bukan satu sebab tunggal."],
+        "political": ["Organisasi politiknya kurang dipahami karena aksaranya belum terpecahkan. Tidak adanya istana atau makam kerajaan yang jelas menunjukkan bentuk organisasi yang berbeda dari Mesopotamia dan Mesir sezaman, mungkin melibatkan dewan, elite, atau otoritas berbasis kota."],
+        "society": ["Kota-kotanya menunjukkan tata kisi terencana, ukuran bata terstandar, sistem drainase, dan sumur pribadi. Rumah-rumah sering berskala serupa, dan bukti pamer kekayaan ekstrem terbatas dibandingkan negara awal lain. Segel, patung kecil, perhiasan, dan tembikar menunjukkan tradisi kerajinan yang kaya."],
+        "religion": ["Buktinya tidak langsung: segel bergambar hewan dan sosok dalam posisi mirip yoga, patung kecil, serta Pemandian Besar di Mohenjo-daro menunjukkan praktik ritual yang terkait air dan kesucian. Tafsir yang mengaitkannya dengan tradisi Hindu kemudian masih diperdebatkan."],
+        "economy": ["Pertanian gandum, jelai, dan kapas dipadukan dengan penggembalaan, kerajinan khusus seperti pembuatan manik dan logam, serta perdagangan jarak jauh. Segel dan bobot Indus ditemukan di Mesopotamia dan Teluk, dan Indus muncul dalam teks paku sebagai ‘Meluhha’."],
+        "military": ["Tembok benteng ada di beberapa kota, tetapi bukti perang, pasukan besar, atau citra penaklukan sangat sedikit. Pandangan umum melihatnya sebagai masyarakat yang banyak berinvestasi pada infrastruktur dan perdagangan, bukan pamer militer."],
+        "achievements": ["Para pembangun Indus menciptakan sanitasi kota yang canggih, bobot dan ukuran seragam, fasilitas dermaga di Lothal, serta ukiran manik dan segel yang halus. Mereka juga menghasilkan aksara yang belum terpecahkan pada segel, salah satu teka-teki besar arkeologi."],
+        "legacy": ["Setelah sekitar 1900 SM sistem kota membubar menjadi budaya-budaya regional. Peradaban ini nyaris terlupakan hingga Harappa digali pada 1920-an. Pengaruh langsungnya pada budaya Asia Selatan kemudian masih menjadi bahan penelitian."]
+      }
+    },
+    {
+      "id": "ancient-china",
+      "title": "Tiongkok Kuno",
+      "description": "Dari Shang dan Zhou hingga Qin dan Han: masa pembentukan tata negara, pemikiran, dan teknologi Tiongkok.",
+      "location": "Cekungan Sungai Kuning dan Yangtze, meluas ke seluruh Asia Timur",
+      "dateLabel": "sekitar 2070 SM–220 M (dari Xia tradisional hingga akhir Han)",
+      "sections": {
+        "overview": ["‘Tiongkok Kuno’ mencakup fase pembentukan peradaban Tiongkok, dari dinasti paling awal melalui Zhou, Negara-Negara Berperang, dan penyatuan di bawah Qin pada 221 SM, hingga Dinasti Han. Masa ini meletakkan dasar pemerintahan kekaisaran, tradisi filsafat Konfusianisme dan lainnya, serta aksara bersama."],
+        "location": ["Negara awal muncul di tepi Sungai Kuning di Dataran Tiongkok Utara, lalu meluas ke lembah Wei dan cekungan Yangtze. Dinasti Han akhirnya menguasai wilayah dari Korea hingga Asia Tengah dan Vietnam utara."],
+        "origins": ["Budaya Neolitikum seperti Yangshao dan Longshan mendahului dinasti pertama. Xia dikenal terutama dari tradisi kemudian dan identifikasi arkeologinya diperdebatkan. Dinasti Shang (sekitar 1600–1046 SM) dibuktikan kuat oleh prasasti tulang ramalan dan karya perunggu di Anyang."],
+        "development": ["Zhou menggulingkan Shang dan memerintah dengan tatanan ala feodal yang terpecah pada masa Musim Semi dan Gugur serta Negara-Negara Berperang. Pada 221 SM raja Qin menyatukan Tiongkok sebagai Kaisar Pertama. Qin yang berumur pendek digantikan Han (206 SM–220 M), yang memantapkan model kekaisaran dan administrasi berpengaruh Konfusianisme."],
+        "political": ["Raja Zhou membenarkan kekuasaan lewat Mandat Langit, gagasan yang dipakai ulang dinasti-dinasti berikutnya. Qin memperkenalkan administrasi provinsi terpusat dan menyeragamkan hukum, bobot, ukuran, dan aksara. Han memadukannya dengan pegawai negeri yang makin dipilih berdasarkan kecakapan dan pengetahuan."],
+        "society": ["Masyarakatnya agraris, dengan aristokrasi turun-temurun yang perlahan digantikan golongan tuan tanah dan pejabat. Keluarga dan penghormatan leluhur sangat penting, dan Seratus Aliran Pemikiran, termasuk Konfusianisme, Daoisme, dan Legalisme, membentuk etika dan tata negara."],
+        "religion": ["Agama awal Tiongkok berpusat pada pemujaan leluhur, ramalan, dan kurban kepada Langit dan roh. Gagasan Konfusian dan Dao berkembang berdampingan, dan Buddhisme tiba dari India pada masa Han."],
+        "economy": ["Pertanian jewawut dan, di selatan, padi mendominasi. Peralatan besi serta monopoli garam dan besi oleh negara memperkuat ekonomi Han. Sutra, pernis, dan keramik menghubungkan Tiongkok dengan pasar Asia Tengah dan Romawi melalui Jalur Sutra yang dibuka lewat misi utusan Han, Zhang Qian."],
+        "military": ["Senjata perunggu dan kereta perang mencirikan peperangan Shang dan Zhou awal. Pasukan Negara-Negara Berperang berupa infanteri besar dengan senjata besi dan busur silang. Qin dan Han membangun tembok pertahanan, pendahulu sistem Tembok Besar kemudian, dan berkampanye melawan Xiongnu."],
+        "achievements": ["Inovasi Tiongkok pada masa ini meliputi pengecoran perunggu berskala luar biasa, magnet batu mirip kompas, kertas pada masa Han, alat pendeteksi gempa, astronomi canggih, dan historiografi seperti Catatan Sejarawan Agung karya Sima Qian."],
+        "legacy": ["Dinasti Han runtuh pada 220 M dan Tiongkok terbagi menjadi Tiga Kerajaan. Namun cita-cita pemerintahan kekaisaran yang bersatu, aksara Tionghoa, dan tradisi birokrasi Konfusian bertahan dan membentuk sejarah Asia Timur selama dua milenium."]
+      }
+    },
+    {
+      "id": "ancient-greece",
+      "title": "Yunani Kuno",
+      "description": "Dunia polis, demokrasi Athena, filsafat, dan zaman Helenistik setelah Alexander.",
+      "location": "Daratan Yunani, kepulauan Aegea, Anatolia barat, dan koloni dari Laut Hitam hingga Sisilia",
+      "dateLabel": "sekitar 800–146 SM (dari masa Arkais hingga penaklukan Romawi)",
+      "sections": {
+        "overview": ["Yunani Kuno bukan satu negara, melainkan jaringan ratusan negara-kota merdeka, atau polis, yang dipersatukan bahasa, agama, dan perayaan bersama seperti Olimpiade. Seni, drama, filsafat, sains, dan eksperimen politiknya sangat memengaruhi peradaban Mediterania dan Eropa kemudian."],
+        "location": ["Pegunungan dan laut membagi daratan menjadi lembah dan dataran pantai kecil, yang mendorong negara-kota lokal dan pelayaran. Orang Yunani bermukim di sekitar Mediterania dan Laut Hitam, mendirikan koloni dari Marseille hingga Kirene dan Bizantium."],
+        "origins": ["Sejarah Yunani bertumpu pada budaya Minoa dan Mykene Zaman Perunggu, yang masyarakat istananya runtuh sekitar 1200 SM. Setelah ‘Zaman Kegelapan’ yang minim dokumentasi, pemulihan penduduk, alfabet yang diadaptasi dari aksara Fenisia, dan kebangkitan polis menandai periode Arkais sejak sekitar abad kedelapan SM."],
+        "development": ["Periode Arkais ditandai kolonisasi dan para tiran; periode Klasik (sekitar 480–323 SM) mengikuti kemenangan Yunani atas invasi Persia. Athena membangun kekaisaran dan demokrasi, lalu bertempur melawan Sparta dalam Perang Peloponnesos (431–404 SM). Makedonia di bawah Filipus II dan Alexander kemudian menguasai Yunani, memulai zaman Helenistik yang berakhir dengan penaklukan Romawi, dilambangkan hancurnya Korintus pada 146 SM."],
+        "political": ["Polis bereksperimen dengan monarki, oligarki, tirani, dan demokrasi. Demokrasi Athena memungkinkan warga laki-laki dewasa memilih di majelis serta duduk di dewan dan juri, tetapi mengecualikan perempuan, orang yang diperbudak, dan orang asing yang menetap. Sparta mengembangkan oligarki militeristik dengan dua raja."],
+        "society": ["Warga, orang asing yang menetap, dan orang yang diperbudak memiliki kedudukan hukum berbeda. Kehidupan publik berpusat pada agora, gimnasium, dan teater. Pendidikan, atletik, simposium, dan festival sipil membentuk budaya elite."],
+        "religion": ["Orang Yunani menyembah panteon yang dipimpin Zeus, dengan kultus lokal, orakel seperti Delfi, dan agama misteri seperti di Eleusis. Mitos menyediakan kisah bersama dan dikritisi para filsuf sejak Xenofanes."],
+        "economy": ["Pertanian zaitun, gandum, dan anggur dilengkapi perdagangan tembikar, anggur, dan minyak di seluruh Mediterania. Mata uang logam menyebar sejak abad ketujuh SM, dan perbudakan meluas, termasuk di tambang perak Laurion yang membiayai armada Athena."],
+        "military": ["Peperangan didominasi infanteri hoplit dalam formasi falang, dengan kekuatan laut yang krusial bagi Athena. Pasukan Yunani menahan Persia di Marathon, Salamis, dan Plataia. Taktik gabungan senjata Makedonia kemudian mengubah perang."],
+        "achievements": ["Orang Yunani menghasilkan epos Homeros, tragedi dan komedi, historiografi dalam Herodotos dan Thukididis, filsafat dari Sokrates, Plato, dan Aristoteles, geometri Euklides, serta ordo arsitektur yang masih dipakai, seperti pada Parthenon."],
+        "legacy": ["Setelah penaklukan Romawi, bahasa dan keilmuan Yunani tetap menjadi inti budaya Mediterania timur dan kemudian Bizantium. Pemikir Renaisans dan Pencerahan menghidupkan kembali gagasan Yunani, dan konsep seperti demokrasi dan filsafat masih berakar pada nama Yunani."]
+      }
+    },
+    {
+      "id": "roman-empire",
+      "title": "Kekaisaran Romawi",
+      "description": "Dari Augustus hingga jatuhnya Barat: negara seluas Mediterania dengan hukum, jalan, kota, dan beragam bangsa.",
+      "location": "Berpusat di Roma dan Mediterania, meluas dari Britania hingga Mesopotamia dan Afrika Utara",
+      "dateLabel": "27 SM–476 M (Kekaisaran Barat); Kekaisaran Timur berlanjut hingga 1453",
+      "sections": {
+        "overview": ["Kekaisaran Romawi adalah negara seluas Mediterania yang muncul dari Republik Romawi setelah Oktavianus, sebagai Augustus, menjadi kaisar pertama pada 27 SM. Pada puncaknya, di awal abad kedua M, kekaisaran ini memerintah diperkirakan seperlima atau lebih penduduk dunia di bawah satu pemerintahan."],
+        "location": ["Kekaisaran mengelilingi Mediterania, yang disebut orang Romawi mare nostrum, dan membentang ke utara hingga Britania serta perbatasan Rhein dan Donau, ke timur hingga Suriah dan Mesopotamia, dan ke selatan hingga Mesir dan Afrika Utara."],
+        "origins": ["Roma bermula sebagai negara-kota di Italia tengah, yang menurut tradisi didirikan pada 753 SM. Selama masa Republik, Roma menaklukkan Italia lalu dunia Mediterania, mengalahkan Kartago dalam Perang Punik. Perang saudara pada abad pertama SM berakhir dengan konsolidasi kekuasaan Augustus."],
+        "development": ["Masa Prinsipat dua abad pertama menyaksikan stabilitas relatif, ‘Pax Romana’, meskipun diwarnai perang perbatasan dan krisis. Abad ketiga membawa perang saudara dan krisis fiskal, yang dijawab Diokletianus dan Konstantinus dengan reformasi administrasi. Legalisasi Kristen oleh Konstantinus dan pendirian Konstantinopel menggeser pusat kekaisaran ke timur."],
+        "political": ["Kaisar memegang gabungan jabatan republik dan komando militer, dengan tentara dan Senat sama-sama membentuk suksesi. Administrasi provinsi yang terdiri dari gubernur, pejabat ekuestrian, dan dewan kota lokal memerintah di bawah hukum Romawi. Kewarganegaraan diperluas bertahap, dan pada 212 M hampir semua penduduk merdeka memperolehnya."],
+        "society": ["Masyarakatnya hierarkis: senator, ekuestrian, warga, budak yang dimerdekakan, dan orang yang diperbudak. Kehidupan kota meliputi forum, pemandian, amfiteater, dan saluran air. Bahasa Latin dipakai di barat dan Yunani di timur, dan budaya lokal tetap bertahan di bawah pemerintahan Romawi."],
+        "religion": ["Orang Romawi menjalankan agama negara politeistik dan menoleransi banyak kultus provinsi, termasuk pemujaan kaisar. Kristen menyebar meski mengalami penganiayaan sesekali dan menjadi agama yang dipihaki di bawah Konstantinus, serta agama negara pada akhir abad keempat."],
+        "economy": ["Jaringan dagang luas mengangkut gandum, minyak zaitun, anggur, dan barang mewah melalui jalur laut dan jalan. Mesir dan Afrika Utara memberi makan Roma; negara mencetak mata uang bersama. Perbudakan adalah lembaga tenaga kerja inti, dan perkebunan serta tambang berproduksi untuk pasar."],
+        "military": ["Legiun profesional, dibantu pasukan pembantu, menjaga perbatasan panjang dan membangun jalan, benteng, dan tembok seperti Tembok Hadrianus. Gaji tentara dan permukiman veteran adalah pengeluaran utama negara, dan kesetiaan pasukan memengaruhi politik."],
+        "achievements": ["Orang Romawi memajukan rekayasa dengan beton, saluran air, dan jalan, mengodifikasi hukum yang memengaruhi sistem hukum kemudian, dan menyebarkan tata kota. Sastra dari Vergilius hingga Tacitus dan arsitektur seperti Pantheon dan Colosseum tetap termasyhur."],
+        "legacy": ["Kekaisaran Barat berakhir pada 476 M dengan digulingkannya Romulus Augustulus, meskipun Kekaisaran Timur bertahan sebagai Bizantium. Hukum Romawi, bahasa Latin dan keturunan Romansanya, lembaga Kristen, serta gagasan kekaisaran membentuk Eropa dan dunia."]
+      }
+    },
+    {
+      "id": "persian-empire",
+      "title": "Kekaisaran Persia",
+      "description": "Negara Akhemeniyah yang menyatukan Asia Barat Daya dan Mesir dalam administrasi kekaisaran yang toleran.",
+      "location": "Dataran tinggi Iran sebagai inti, meluas dari Aegea dan Mesir hingga Indus",
+      "dateLabel": "sekitar 550–330 SM (Akhemeniyah); dinasti Persia berikutnya menyusul",
+      "sections": {
+        "overview": ["Kekaisaran Persia Akhemeniyah, didirikan Koresh Agung sekitar 550 SM, adalah kekaisaran terbesar yang pernah dikenal dunia saat itu. Kekaisaran ini menghubungkan bangsa dari Mesir hingga Asia Tengah dalam satu sistem administrasi. ‘Kekaisaran Persia’ juga dapat merujuk pada negara Iran kemudian seperti Parthia dan Sasaniyah; artikel ini berfokus pada masa Akhemeniyah."],
+        "location": ["Pusatnya adalah Fars di Iran barat daya, dengan ibu kota di Pasargadae, Persepolis, Susa, dan Ekbatana. Kekaisaran membentang dari Thrakia dan Mesir di barat hingga Lembah Indus dan Asia Tengah di timur."],
+        "origins": ["Bangsa Persia adalah penutur bahasa Iran yang bangkit di bawah Koresh II, yang menggulingkan bangsa Media, menaklukkan Lidia, dan merebut Babilonia pada 539 SM. Penerusnya, Kambisses II dan Darius I, menambahkan Mesir dan sebagian kawasan Indus."],
+        "development": ["Darius I (berkuasa 522–486 SM) menata ulang kekaisaran, membangun Persepolis, dan berkampanye di Yunani, yang berujung kekalahan di Marathon (490 SM). Invasi Xerxes pada 480 SM gagal di Salamis dan Plataia. Kekaisaran tetap kuat hingga Alexander dari Makedonia mengalahkan Darius III, mengakhiri kekuasaan Akhemeniyah pada 330 SM."],
+        "political": ["Raja diraja memerintah melalui satrap, gubernur provinsi yang menarik upeti dan menjaga ketertiban, dengan pengawasan pejabat kerajaan. Bahasa administrasi baku, Aram Imperial, menghubungkan provinsi, dan Jalan Kerajaan memungkinkan komunikasi cepat."],
+        "society": ["Kekaisaran bersifat multikultural, dan raja Persia sering menghormati agama dan adat setempat. Silinder Koresh sering dikutip sebagai ungkapan pendekatan ini, meskipun sejarawan mengingatkan agar tidak membacanya sebagai piagam hak asasi manusia modern. Upacara istana dan seni monumental menekankan tatanan kerajaan."],
+        "religion": ["Prasasti kerajaan menyebut Ahura Mazda, dan istana Akhemeniyah sering dikaitkan dengan tradisi Zoroaster, meskipun watak pasti agama kerajaan awal diperdebatkan. Bangsa taklukan mempertahankan kultus mereka, dan raja Persia mendukung kuil di Babilonia, Mesir, dan Yerusalem."],
+        "economy": ["Upeti perak, barang, dan tenaga kerja menghidupi istana, sementara darik emas dan koin perak memudahkan perdagangan. Jalan, kanal, dan sistem irigasi seperti qanat menopang pertanian dan perdagangan di berbagai wilayah."],
+        "military": ["Pasukan menggabungkan kavaleri dan pemanah Persia dan Media dengan wajib militer dari seluruh kekaisaran, dan ‘Abadi’ elite menjadi pasukan inti. Angkatan laut mengandalkan armada taklukan Fenisia dan Yunani."],
+        "achievements": ["Capaian Persia mencakup Jalan Kerajaan, birokrasi kekaisaran, arsitektur megah di Persepolis dan Susa, serta taman (paradeisos) yang memengaruhi tradisi kemudian. Kekaisaran juga mendorong pertukaran gaya seni dan teknologi di seluruh Eurasia."],
+        "legacy": ["Penaklukan Alexander membawa penguasa Yunani, tetapi praktik administrasi Persia bertahan di bawah Seleukid, dan negara Iran kemudian menghidupkan tradisi kekaisaran. Bahasa dan seni Persia terus memengaruhi peradaban era Islam."]
+      }
+    },
+    {
+      "id": "byzantine-empire",
+      "title": "Kekaisaran Bizantium",
+      "description": "Kekaisaran Romawi Timur berbahasa Yunani yang berpusat di Konstantinopel selama lebih dari seribu tahun.",
+      "location": "Konstantinopel dan Mediterania timur: Anatolia, Balkan, dan pada masa tertentu Italia serta Afrika Utara",
+      "dateLabel": "330–1453 M",
+      "sections": {
+        "overview": ["Kekaisaran Bizantium adalah sebutan modern bagi belahan timur Kekaisaran Romawi yang berlanjut setelah jatuhnya Barat. Rakyatnya menyebut diri orang Romawi. Berpusat di Konstantinopel, kekaisaran ini melestarikan hukum Romawi, keilmuan Yunani, dan Kristen Ortodoks sepanjang Abad Pertengahan."],
+        "location": ["Konstantinopel, di Selat Bosporus, menguasai jalur antara Eropa dan Asia serta Laut Hitam dan Mediterania. Wilayah kekaisaran berulang kali bergeser: pada puncaknya di bawah Yustinianus mencakup Italia, Afrika Utara, dan Spanyol selatan; kemudian menyusut ke Anatolia dan Balkan, dan akhirnya hampir hanya ibu kotanya."],
+        "origins": ["Konstantinus I meresmikan Konstantinopel pada 330 M sebagai ibu kota baru. Pembagian kekaisaran menjadi permanen setelah Theodosius I (wafat 395). Kekaisaran Timur selamat dari krisis abad kelima yang melanda Barat."],
+        "development": ["Yustinianus I (berkuasa 527–565) menaklukkan kembali sebagian besar Mediterania barat dan mengodifikasi hukum Romawi. Penaklukan Arab pada abad ketujuh merebut Mesir, Suriah, dan Afrika Utara. Kebangkitan budaya di bawah dinasti Makedonia menyusul, tetapi kekalahan di Manzikert (1071), penjarahan Konstantinopel oleh Perang Salib Keempat (1204), dan ekspansi Ottoman melemahkan negara hingga 1453."],
+        "political": ["Kaisar dipandang sebagai wakil Tuhan, memerintah melalui birokrasi pejabat dan, sejak abad ketujuh, sistem provinsi militer-administratif bernama thema. Suksesi sering diperebutkan, dan politik istana terkenal rumit."],
+        "society": ["Masyarakat Bizantium bersifat kota dan melek huruf menurut ukuran abad pertengahan, dengan aristokrasi kuat, petani, dan rohaniwan yang dinamis. Hipodrom, gereja, dan pasar Konstantinopel membentuk kehidupan publik, dan bahasa Yunani menjadi dominan."],
+        "religion": ["Kristen Ortodoks membentuk negara dan budaya. Perdebatan doktrin, seperti Ikonoklasme pada abad kedelapan dan kesembilan, juga bersifat politis. Perpecahan gereja Latin dan Yunani memuncak pada skisma 1054."],
+        "economy": ["Konstantinopel adalah pusat dagang sutra, rempah, gandum, dan barang mewah. Solidus emas menjadi mata uang internasional yang stabil selama berabad-abad. Negara mengatur serikat dan perdagangan dengan ketat serta mengembangkan industri sutra."],
+        "military": ["Pasukan memakai kavaleri berat (kataprakt), angkatan laut menggunakan ‘api Yunani’, dan Tembok Theodosius yang kokoh melindungi Konstantinopel selama seribu tahun. Diplomasi, suap, dan aliansi pernikahan melengkapi kekuatan senjata."],
+        "achievements": ["Bizantium menghasilkan Hagia Sophia, Corpus Juris Civilis, tradisi mosaik dan ikon yang kaya, serta melestarikan teks Yunani kuno. Para sarjana dan pengungsinya membantu menyalurkan keilmuan klasik ke Italia Renaisans."],
+        "legacy": ["Konstantinopel jatuh ke tangan Ottoman di bawah Mehmed II pada 29 Mei 1453. Pengaruh Bizantium bertahan dalam gereja Ortodoks, dalam budaya Slavia melalui misionaris seperti Sirilus dan Metodius, dalam hukum, dan dalam seni."]
+      }
+    },
+    {
+      "id": "mongol-empire",
+      "title": "Kekaisaran Mongol",
+      "description": "Kekaisaran darat berkesinambungan terbesar dalam sejarah, ditempa oleh Jenghis Khan dan para penerusnya.",
+      "location": "Dari stepa Mongolia melintasi Eurasia, dari Korea dan Tiongkok hingga Rusia, Persia, dan Anatolia",
+      "dateLabel": "1206–1368 (sebagai kekaisaran bersatu, setelah itu khanat penerus berlanjut)",
+      "sections": {
+        "overview": ["Kekaisaran Mongol tumbuh dari konfederasi suku stepa yang dipersatukan Temüjin, yang dinobatkan sebagai Jenghis Khan pada 1206. Dalam beberapa dekade ia menaklukkan sebagian besar Eurasia dan menjadi kekaisaran darat berkesinambungan terbesar dalam sejarah, menghubungkan Timur dan Barat dalam skala yang belum pernah ada."],
+        "location": ["Tanah asal Mongol terletak di stepa Mongolia masa kini. Penaklukan meluas ke timur hingga Tiongkok dan Korea, ke barat hingga Rusia, Eropa Timur, Persia, Irak, dan Anatolia, dengan Karakorum dan kemudian Khanbaliq (Beijing) sebagai ibu kota."],
+        "origins": ["Suku-suku stepa lama bersaing dan membentuk aliansi yang berubah-ubah. Temüjin bangkit melalui perang dan diplomasi, menyatukan suku Mongol dan Turki serta menata mereka dalam sistem militer dan administrasi disiplin yang berdasarkan kecakapan dan kesetiaan."],
+        "development": ["Jenghis Khan menaklukkan Dinasti Jin di Tiongkok utara dan Kekaisaran Khwarazmia di Asia Tengah. Penerusnya, termasuk Ögedei, Möngke, dan Kubilai, memperluas kekuasaan ke Rusia, Timur Tengah, dan seluruh Tiongkok. Setelah 1260 kekaisaran terpecah menjadi empat khanat: Yuan di Tiongkok, Ilkhanat di Persia, Khanat Chagatai, dan Gerombolan Emas."],
+        "political": ["Kekuasaan ada pada khan dan keluarga Jenghis, dengan keputusan dikukuhkan dalam majelis kurultai. Kitab hukum Yassa, menurut sumber kemudian, mengatur perilaku. Administrator dari bangsa taklukan, termasuk Persia, Tionghoa, dan Uighur, membantu pemerintahan."],
+        "society": ["Masyarakat Mongol nomaden dan berbasis klan, dengan perempuan memegang otoritas penting dalam rumah tangga dan kadang politik. Kekaisaran mendorong toleransi beragama, dan umat Buddha, Muslim, Kristen, dan Dao menikmati dukungan istana."],
+        "religion": ["Agama tradisional Mongol memuliakan dewa langit Tengri dan roh-roh. Seiring perluasan kekaisaran, para penguasa menganut atau mendukung berbagai agama, dan khanat barat (Ilkhanat, Gerombolan Emas, Chagatai) berangsur memeluk Islam, sementara Yuan menyukai Buddhisme Tibet."],
+        "economy": ["Kekaisaran menjaga jalur kafilah, stabilitas yang sering disebut Pax Mongolica, memudahkan pertukaran di sepanjang Jalur Sutra. Sistem pos estafet yam, uang kertas di Tiongkok, dan paspor bagi utusan mendukung komunikasi dan perdagangan."],
+        "military": ["Pasukan Mongol mengandalkan pemanah berkuda yang cepat, disiplin, pengumpulan intelijen, dan taktik luwes seperti pura-pura mundur. Mereka mengadopsi teknologi pengepungan, termasuk dari insinyur Tionghoa dan Persia, dan memakai teror serta negosiasi sebagai alat strategi."],
+        "achievements": ["Di luar penaklukan, bangsa Mongol menghubungkan peradaban yang jauh, mendorong pertukaran gagasan, teknologi, dan barang. Pelancong seperti Marco Polo dan Ibnu Battuta bergerak dalam dunia terhubung ini, dan pertukaran seni dan sains berkembang, terutama di observatorium Ilkhanid di Maragha."],
+        "legacy": ["Penaklukan membawa kehancuran dan korban jiwa besar di beberapa wilayah; sejarawan memperdebatkan angkanya. Yuan jatuh pada 1368, dan penguasa Turko-Mongol kemudian seperti Timur dan Mughal mengklaim warisan Mongol. Sebagian sejarawan juga mengaitkan keterhubungan era Mongol dengan penyebaran Wabah Hitam."]
+      }
+    },
+    {
+      "id": "maya-civilization",
+      "title": "Peradaban Maya",
+      "description": "Peradaban Mesoamerika dengan negara-kota, astronomi, matematika, dan sistem tulisan paling maju di Amerika pra-Kolumbus.",
+      "location": "Meksiko selatan, Guatemala, Belize, serta sebagian Honduras dan El Salvador",
+      "dateLabel": "sekitar 2000 SM–1697 M (periode Klasik sekitar 250–900 M)",
+      "sections": {
+        "overview": ["Bangsa Maya adalah kumpulan masyarakat berkerabat yang membangun jaringan luas negara-kota di Mesoamerika dan, berbeda dari mitos populer ‘peradaban yang hilang’, mereka tidak pernah lenyap. Jutaan penutur bahasa Maya hidup di kawasan itu hingga kini. Periode Klasik menyaksikan puncak pembangunan monumental dan prasasti."],
+        "location": ["Wilayah Maya mencakup Semenanjung Yucatán, dataran rendah Petén, dataran tinggi Guatemala, dan sekitarnya. Kota dataran rendah tropis seperti Tikal, Calakmul, dan Palenque berbeda dengan pusat dataran tinggi seperti Kaminaljuyú."],
+        "origins": ["Desa petani muncul sekitar 2000 SM, dan pusat upacara besar seperti Nakbe dan El Mirador berdiri pada periode Praklasik. Tulisan dan sistem kalender awal berkembang melalui pertukaran antarbudaya Mesoamerika, termasuk Olmek dan Zapotek."],
+        "development": ["Pada periode Klasik (sekitar 250–900 M), puluhan kerajaan saling bersaing, dengan persaingan panjang antara Tikal dan Calakmul. Banyak kota dataran rendah selatan menurun pada abad kesembilan dan kesepuluh, kemungkinan karena kekeringan, perang, fragmentasi politik, dan tekanan lingkungan. Pusat utara seperti Chichén Itzá dan kemudian Mayapán bangkit, dan komunitas Maya bertahan hingga penaklukan Spanyol, dengan kerajaan merdeka terakhir, Nojpetén, jatuh pada 1697."],
+        "political": ["Setiap negara-kota dipimpin raja suci (k’uhul ajaw) yang mengaku keturunan dewa dan leluhur. Penguasa menjalankan ritual, berperang, dan membentuk aliansi lewat pernikahan. Kekuasaan politik terdesentralisasi, tanpa satu kekaisaran Maya."],
+        "society": ["Masyarakat terdiri dari bangsawan, juru tulis, pengrajin, petani, dan buruh. Budaya elite menghasilkan keramik polikrom, stela berukir, dan mural. Bangsa Maya memainkan permainan bola ritual yang bermakna politik dan keagamaan."],
+        "religion": ["Agama Maya berpusat pada siklus waktu, leluhur, dan dewa seperti Dewa Jagung. Ritual meliputi penumpahan darah, persembahan, dan arsitektur upacara yang selaras dengan peristiwa astronomi. Popol Vuh, dicatat pada masa kolonial, melestarikan mitologi Maya K’iche’."],
+        "economy": ["Jagung, kacang, dan labu adalah makanan pokok, ditopang terasering, ladang timbul, dan pengelolaan air. Kakao, giok, obsidian, garam, bulu, dan tekstil beredar dalam jaringan dagang luas. Kakao juga berfungsi sebagai bentuk mata uang."],
+        "military": ["Perang antarnegara-kota melibatkan petarung elite, penawanan, dan penghinaan ritual, tetapi juga penaklukan dan penundukan politik. Prasasti mencatat pertempuran dan aliansi."],
+        "achievements": ["Bangsa Maya mengembangkan sistem tulisan lengkap yang memadukan logogram dan tanda suku kata, kalender canggih termasuk Hitungan Panjang, konsep nol dalam matematika, pengamatan astronomi akurat seperti siklus Venus, dan arsitektur monumental."],
+        "legacy": ["Pemerintahan kolonial Spanyol membawa kekerasan, penyakit, dan pembakaran buku, dan hanya empat kodeks Maya yang umumnya diakui selamat. Sejak aksaranya dipecahkan pada akhir abad ke-20, para sarjana dapat membaca sebagian besar catatan periode Klasik. Komunitas Maya terus melestarikan bahasa dan tradisinya."]
+      }
+    },
+    {
+      "id": "aztec-civilization",
+      "title": "Peradaban Aztek",
+      "description": "Bangsa Mexica dan sekutunya, yang membangun Tenochtitlan dan menguasai Meksiko tengah sebelum penaklukan Spanyol.",
+      "location": "Lembah Meksiko dan wilayah sekitar di Meksiko tengah, berpusat di Tenochtitlan",
+      "dateLabel": "sekitar 1325–1521 M (kekaisaran Aliansi Tiga Kota sejak 1428)",
+      "sections": {
+        "overview": ["‘Aztek’ lazim merujuk pada bangsa penutur Nahuatl di Meksiko tengah, terutama Mexica di Tenochtitlan dan mitra Aliansi Tiga Kota mereka, Texcoco dan Tlacopan. Kekaisaran mereka bangkit pada abad kelima belas dan ditumbangkan oleh pasukan Spanyol bersama sekutu pribumi pada 1521."],
+        "location": ["Tenochtitlan dibangun di pulau di Danau Texcoco, tempat Kota Meksiko berdiri kini. Inti kekaisaran adalah Lembah Meksiko, dengan provinsi pembayar upeti hingga Pesisir Teluk dan Pasifik."],
+        "origins": ["Menurut tradisi mereka sendiri, Mexica bermigrasi dari tanah asal legendaris, Aztlan, dan menetap di pulau-pulau danau sekitar 1325. Awalnya tunduk pada kota Azcapotzalco, mereka bergabung dengan Texcoco dan Tlacopan untuk mengalahkannya pada 1428, mendirikan Aliansi Tiga Kota."],
+        "development": ["Di bawah penguasa seperti Itzcoatl, Motecuhzoma I, dan Ahuitzotl, aliansi meluas melalui penaklukan dan upeti. Motecuhzoma II (Montezuma) berkuasa ketika Hernán Cortés tiba pada 1519. Penyakit, senjata Spanyol, dan persekutuan dengan kelompok pribumi yang kesal pada upeti Aztek menyebabkan jatuhnya Tenochtitlan pada Agustus 1521."],
+        "political": ["Kekuasaan dijalankan melalui sistem hegemonik: negara-kota taklukan umumnya mempertahankan penguasa lokal tetapi membayar upeti dan menyediakan pasukan. Tlatoani, atau ‘juru bicara’, memimpin Tenochtitlan, dan dewan bangsawan membantu memilihnya."],
+        "society": ["Masyarakat terbagi atas bangsawan (pipiltin), rakyat biasa (macehualtin), dan pekerja tidak bebas. Pendidikan luas, dengan sekolah calmecac untuk elite dan telpochcalli untuk rakyat biasa. Puisi, musik, dan kerajinan bulu sangat dihargai."],
+        "religion": ["Agama Aztek politeistik, dengan dewa seperti Huitzilopochtli, Tlaloc, dan Quetzalcoatl, serta kosmos yang ditata oleh siklus penciptaan dan kehancuran. Kurban manusia menjadi pusat ritual negara dan terbukti kuat, meskipun tafsir mengenai skala dan maknanya diperdebatkan."],
+        "economy": ["Pertanian intensif memakai chinampa, petak buatan di danau yang menghasilkan panen berulang. Pasar seperti Tlatelolco mengagumkan pengamat Spanyol, dan pedagang jarak jauh, pochteca, juga berperan sebagai pemberi informasi. Upeti memasok kain, pangan, dan barang mewah."],
+        "military": ["Perang adalah kegiatan politik sekaligus keagamaan, dan pemuda memperoleh status dengan menawan musuh. Pasukan memakai senjata bermata obsidian (macuahuitl), atlatl, dan baju zirah berlapis, dengan logistik besar ditopang upeti."],
+        "achievements": ["Tenochtitlan memiliki jalan lintas danau, saluran air, Kuil Agung, dan tata kota yang mengesankan para pengunjung. Sarjana Aztek menyimpan kodeks, kalender, dan puisi, dan rekayasa pertaniannya masih dikagumi."],
+        "legacy": ["Setelah penaklukan, komunitas Nahua bertahan di bawah pemerintahan kolonial; bahasa Nahuatl masih dituturkan lebih dari satu juta orang. Reruntuhan Tenochtitlan berada di bawah Kota Meksiko, dengan Templo Mayor digali pada akhir abad ke-20."]
+      }
+    },
+    {
+      "id": "inca-empire",
+      "title": "Kekaisaran Inca",
+      "description": "Tawantinsuyu, kekaisaran terbesar di Amerika pra-Kolumbus, dipersatukan jalan dan pencatatan tanpa tulisan.",
+      "location": "Pegunungan Andes dari Ekuador hingga Chili modern, dengan ibu kota di Cusco",
+      "dateLabel": "sekitar 1438–1533 M",
+      "sections": {
+        "overview": ["Kekaisaran Inca, disebut Tawantinsuyu atau ‘empat bagian bersama’, adalah negara terbesar di Amerika pra-Kolumbus. Dalam waktu kurang dari satu abad ia menyatukan hingga sepuluh juta orang di sepanjang Andes, memerintah lanskap berketinggian ekstrem dan beragam tanpa aksara tertulis dan tanpa roda untuk angkutan."],
+        "location": ["Kekaisaran membentang di sepanjang punggung Andes dari Kolombia selatan melalui Ekuador, Peru, Bolivia, dan Chili utara hingga Argentina barat laut. Cusco, di dataran tinggi selatan Peru, menjadi ibu kota suci dan politiknya."],
+        "origins": ["Tradisi Inca menggambarkan dinasti pendiri di lembah Cusco, tetapi pertumbuhan pesat kekaisaran dimulai dengan Pachacuti, yang naik takhta sekitar 1438 setelah mengalahkan bangsa Chanka. Penerusnya, Topa Inca dan Huayna Capac, memperluas perbatasan."],
+        "development": ["Penaklukan dipadukan dengan aliansi dan pemindahan penduduk. Wafatnya Huayna Capac sekitar 1527, mungkin karena wabah yang mendahului kedatangan Spanyol, memicu perang saudara antara putranya Huáscar dan Atahualpa. Francisco Pizarro menawan Atahualpa di Cajamarca pada 1532, dan Cusco jatuh pada 1533. Perlawanan berlanjut dari Vilcabamba hingga 1572."],
+        "political": ["Sapa Inca dianggap keturunan dewa matahari Inti. Kekaisaran dibagi menjadi empat bagian dan provinsi di bawah gubernur. Pajak tenaga kerja mit’a mewajibkan komunitas bekerja untuk proyek negara, dan negara membagikan kembali barang melalui gudang penyimpanan."],
+        "society": ["Masyarakat diorganisasi dalam komunitas berbasis kerabat bernama ayllu, yang mengerjakan tanah secara kolektif. Bangsa taklukan kadang dipindahkan (mitmaq) untuk mengamankan wilayah. Bahasa Quechua dipromosikan sebagai bahasa administrasi."],
+        "religion": ["Agama memuliakan Inti, Viracocha, Pachamama, dan tempat suci (huaca). Leluhur yang dimumikan dihormati dan dimintai petunjuk, dan perayaan serta persembahan, termasuk, secara jarang, kurban anak (capacocha), menghubungkan negara dengan lanskap suci."],
+        "economy": ["Pertanian teras menghasilkan jagung dan kentang di berbagai ketinggian, makanan beku-kering disimpan bertahun-tahun, dan llama serta alpaka menyediakan wol dan angkutan. Alih-alih pasar atau uang, negara mengoordinasi tenaga kerja dan membagikan barang."],
+        "military": ["Pasukan wajib militer memakai umban, gada, tombak, dan senjata perunggu atau batu, mengandalkan jalan dan pos peristirahatan untuk perbekalan. Benteng seperti Sacsayhuamán memamerkan kekuatan kekaisaran."],
+        "achievements": ["Bangsa Inca membangun lebih dari 30.000 kilometer jalan dengan jembatan tali, pos estafet pelari (chasqui), dan arsitektur batu yang dipasang sangat presisi di Machu Picchu dan Cusco. Khipu mereka, tali berbuhul, mencatat informasi numerik dan mungkin juga naratif."],
+        "legacy": ["Pemerintahan Spanyol membongkar negara itu, tetapi komunitas Andes mempertahankan bahasa, tekstil, dan praktik pertanian. Bahasa Quechua masih luas dituturkan, dan sistem jalan Qhapaq Ñan adalah Situs Warisan Dunia UNESCO."]
+      }
+    },
+    {
+      "id": "srivijaya",
+      "title": "Sriwijaya",
+      "description": "Kekaisaran maritim Buddha berbasis di Sumatra yang menguasai selat penghubung Samudra Hindia dan Laut Cina Selatan.",
+      "location": "Sumatra bagian tenggara (Palembang) dengan pengaruh atas Selat Malaka dan Selat Sunda serta sebagian Semenanjung Malaya",
+      "dateLabel": "sekitar abad ke-7 hingga ke-13 M",
+      "sections": {
+        "overview": ["Sriwijaya adalah thalassokrasi, negara yang kekuatannya bertumpu pada perdagangan laut, berpusat di Sumatra. Selama beberapa abad ia mendominasi jalur maritim antara India dan Tiongkok, dan menjadi pusat penting pembelajaran Buddha di Asia Tenggara."],
+        "location": ["Intinya berada di sekitar Sungai Musi di Palembang, Sumatra bagian selatan. Penguasaan Selat Malaka dan Selat Sunda memungkinkannya memungut pajak dan melindungi kapal yang lewat, dengan pelabuhan satelit di sepanjang pantai Sumatra dan Malaya."],
+        "origins": ["Bukti jelas pertama negara ini berasal dari prasasti Melayu Kuno akhir abad ketujuh, seperti Prasasti Kedukan Bukit bertarikh 683 M, dan dari catatan peziarah Tiongkok. Biksu Yijing berkunjung sekitar 671 dan 689, menggambarkan komunitas Buddha yang berkembang."],
+        "development": ["Sriwijaya memperluas pengaruh atas pelabuhan di Sumatra, Semenanjung Malaya, dan Jawa barat pada abad kedelapan hingga kesebelas. Persaingan dengan Dinasti Chola, termasuk serangan Chola pada 1025, melemahkan cengkeramannya. Perdagangan bergeser dan pusat regional seperti Jambi bangkit, dan pada abad ketiga belas dan keempat belas kekuatan Sriwijaya memudar ketika Majapahit dan kesultanan Melayu muncul."],
+        "political": ["Sriwijaya kemungkinan berupa jaringan pelabuhan bawahan yang setia kepada penguasa pusat, maharaja, bukan wilayah yang diperintah ketat. Sumpah setia, tercatat dalam prasasti, mengikat penguasa lokal kepada pusat, dan orang laut menyumbang kekuatan angkatan laut."],
+        "society": ["Masyarakat pelabuhan multietnis mencakup pedagang dan biksu Melayu, India, Tionghoa, dan Arab. Melayu Kuno menjadi bahasa administrasi dan agama, dan kemudian menjadi fondasi bahasa Melayu dan Indonesia sebagai lingua franca."],
+        "religion": ["Buddha Mahayana dan Wajrayana berkembang, dan Sriwijaya menarik peziarah dan sarjana dari seluruh Asia, di antaranya Atisha, yang belajar di sana pada abad kesebelas. Tradisi Hindu dan lokal juga hadir."],
+        "economy": ["Kemakmuran berasal dari perdagangan rempah, kamper, resin, emas, keramik, dan sutra, serta bea pelabuhan. Catatan Tiongkok mencatat misi upeti ke istana Tang dan Song, yang juga memberi hak dagang."],
+        "military": ["Kekuatan laut penting untuk mengawasi selat dan menekan perompakan, meskipun rinciannya sedikit. Aliansi dan upeti dari komunitas pesisir menyediakan kapal dan awak."],
+        "achievements": ["Sriwijaya mendorong keilmuan Buddha, diplomasi internasional, dan penyebaran prasasti Melayu Kuno. Situs candi Muara Takus dan Muaro Jambi serta artefak di sekitar Palembang menggambarkan jangkauan budayanya."],
+        "legacy": ["Kekaisaran ini nyaris terlupakan hingga sarjana Prancis George Cœdès menerbitkan identifikasinya atas Sriwijaya pada 1918. Ia tetap menjadi rujukan penting dalam ingatan sejarah Indonesia tentang persatuan maritim, dan penelitian tentang lokasi pasti ibu kotanya masih berlanjut."]
+      }
+    },
+    {
+      "id": "majapahit",
+      "title": "Majapahit",
+      "description": "Kerajaan Hindu-Buddha Jawa Timur yang mendominasi sebagian besar Asia Tenggara maritim pada abad keempat belas.",
+      "location": "Jawa Timur, dengan ibu kota di Trowulan dan jaringan upeti di seantero Nusantara serta dunia Melayu",
+      "dateLabel": "1293–sekitar 1527 M",
+      "sections": {
+        "overview": ["Majapahit adalah kerajaan terindianisasi yang berpusat di Jawa Timur dan, pada abad keempat belas, mengklaim wewenang atas sebagian besar Nusantara. Kerajaan ini meninggalkan warisan sastra dan seni yang kaya dan menjadi rujukan utama dalam ingatan sejarah Indonesia."],
+        "location": ["Ibu kota berdiri di Trowulan di dataran Sungai Brantas, Jawa Timur, dengan sungai sebagai jalur ke laut. Lingkup pengaruh kerajaan menjangkau Sumatra, Bali, Kalimantan, Sulawesi, dan pulau-pulau timur, meskipun luas kendali sebenarnya diperdebatkan."],
+        "origins": ["Setelah runtuhnya Kerajaan Singasari, Raden Wijaya, dengan dukungan pasukan Mongol-Yuan yang dikirim untuk menghukum raja Singasari, mendirikan Majapahit pada 1293 lalu berbalik melawan sekutunya. Ia memakai gelar Kertarajasa."],
+        "development": ["Kerajaan mencapai puncak di bawah Ratu Tribhuwana Tunggadewi dan terutama Hayam Wuruk (berkuasa 1350–1389), dengan mahapatih Gajah Mada konon bersumpah menyatukan Nusantara (Sumpah Palapa). Setelah 1389, sengketa suksesi, terutama Perang Paregreg, dan bangkitnya kesultanan pesisir Islam melemahkan kerajaan, yang berakhir sekitar awal abad keenam belas."],
+        "political": ["Kerajaan ditata dengan raja di pusat dan kerabat serta pejabat memerintah provinsi. Daerah luar bersifat upeti, terhubung oleh aliansi dan kewajiban, bukan administrasi langsung, dan kesetiaan dijaga melalui ritual dan pernikahan."],
+        "society": ["Nagarakretagama, ditulis pada 1365 oleh Prapanca, menggambarkan kehidupan istana dan ziarah. Masyarakat memadukan unsur Hindu-Siwa dan Buddha dengan adat Jawa. Desa menopang kuil dan istana melalui pajak dan tenaga kerja."],
+        "religion": ["Siwa dan Buddha hidup berdampingan, terungkap dalam semboyan Bhinneka Tunggal Ika dalam Kakawin Sutasoma karya Mpu Tantular, yang kemudian menjadi semboyan nasional Indonesia, meskipun dalam konteks aslinya menggambarkan keselarasan kedua agama itu."],
+        "economy": ["Pertanian padi sawah di dataran subur Jawa menopang ekonomi, bersama perdagangan rempah, beras, dan tekstil melalui pelabuhan seperti Tuban dan Gresik. Koin Tiongkok beredar luas."],
+        "military": ["Majapahit memakai angkatan laut untuk memproyeksikan kekuatan di Nusantara dan ekspedisi militer untuk menegakkan klaim upeti, termasuk kampanye di Bali pada 1343. Rincian organisasi pasukan kurang pasti."],
+        "achievements": ["Seni dan arsitektur Majapahit tampak pada candi bata seperti Candi Bajang Ratu, terakota, dan sastra termasuk Pararaton dan Nagarakretagama. Teks hukum dan administrasinya juga tersimpan."],
+        "legacy": ["Islam berangsur dominan di pesisir Jawa, dan elite Majapahit pindah, sebagian ke Bali, tempat unsur budayanya bertahan. Pada abad ke-20, nasionalis Indonesia merujuk Majapahit sebagai lambang persatuan kepulauan."]
+      }
+    },
+    {
+      "id": "ottoman-empire",
+      "title": "Kekaisaran Ottoman",
+      "description": "Kekaisaran Islam multietnis yang memerintah Eropa Tenggara, Anatolia, Timur Tengah, dan Afrika Utara selama lebih dari enam abad.",
+      "location": "Anatolia dan Balkan sebagai inti, meluas ke Timur Tengah, Afrika Utara, dan sebagian Eropa Tengah",
+      "dateLabel": "sekitar 1299–1922 M",
+      "sections": {
+        "overview": ["Kekaisaran Ottoman bermula sebagai kerajaan perbatasan kecil di Anatolia barat laut dan tumbuh menjadi salah satu kekaisaran modern awal terbesar di dunia. Para sultannya memerintah penduduk Muslim, Kristen, dan Yahudi yang beragam dari ibu kota mereka di Konstantinopel (Istanbul) setelah 1453."],
+        "location": ["Pada puncaknya di abad keenam belas dan ketujuh belas, kekaisaran menguasai Balkan, Hungaria, Anatolia, Suriah, Irak, Mesir, Hijaz, dan sebagian besar Afrika Utara, berbatasan dengan Mediterania, Laut Hitam, dan Laut Merah."],
+        "origins": ["Dinasti ini dinamai dari Osman I, pemimpin Turki yang beylik-nya muncul sekitar 1299 di wilayah perbatasan Kekaisaran Bizantium yang merosot. Penerusnya meluas ke Balkan, menyeberang ke Eropa pada abad keempat belas."],
+        "development": ["Penaklukan Konstantinopel pada 1453 di bawah Mehmed II menandai munculnya kekaisaran sebagai kekuatan besar. Selim I menaklukkan Suriah dan Mesir pada 1516–17, dan Suleiman yang Agung (berkuasa 1520–1566) membawa kekaisaran ke puncaknya, mengepung Wina pada 1529. Sejak akhir abad ketujuh belas kekaisaran kehilangan wilayah dan menjalani reformasi pada abad kesembilan belas (Tanzimat). Ia memasuki Perang Dunia I di pihak Blok Sentral dan dibubarkan setelah perang, dengan kesultanan dihapus pada 1922 dan Republik Turki diproklamasikan pada 1923."],
+        "political": ["Sultan memimpin negara dinasti dengan kewaziran dan birokrasi profesional. Sistem devshirme merekrut sebagian anak laki-laki Kristen ke korps Yeniceri dan administrasi. Sistem millet memungkinkan komunitas agama mengelola urusan mereka sendiri di bawah pengawasan kekaisaran."],
+        "society": ["Kekaisaran bersifat multietnis dan multiagama, dengan orang Turki, Arab, Yunani, Armenia, Slavia, Yahudi, dan banyak lainnya. Kedai kopi, bazar, dan kota kekaisaran seperti Istanbul, Kairo, dan Damaskus menjadi pusat budaya."],
+        "religion": ["Islam Sunni adalah agama negara, dengan sultan mengklaim gelar khalifah pada abad-abad kemudian. Non-Muslim membayar pajak khusus tetapi umumnya memiliki otonomi hukum dalam urusan keluarga dan agama. Tarekat sufi berpengaruh."],
+        "economy": ["Kekaisaran menguasai jalur dagang utama antara Eropa, Asia, dan Afrika, serta memungut pajak, bea, dan pendapatan pertanian. Sistem timar memberi prajurit berkuda hak atas pendapatan. Pada abad-abad kemudian persaingan Eropa dan jalur laut baru membentuk ulang perdagangan."],
+        "military": ["Kekuatan Ottoman awal terletak pada kavaleri dan infanteri Yeniceri yang terlatih baik, dengan adopsi dini senjata mesiu dan artileri. Angkatan laut yang kuat memperebutkan Mediterania, termasuk di Pertempuran Lepanto (1571)."],
+        "achievements": ["Arsitek utama kekaisaran Mimar Sinan merancang masjid seperti Süleymaniye, dan capaian Ottoman mencakup puisi istana, lukisan miniatur, keramik Iznik, kaligrafi, musik, dan kuliner khas."],
+        "legacy": ["Pembubaran kekaisaran melahirkan negara-negara baru di Balkan dan Timur Tengah, dan warisannya, termasuk perbatasan dan hubungan antarkomunitas, masih menjadi bahan perdebatan sejarah yang sengit. Arsitektur dan tradisi budayanya masih terlihat luas."]
+      }
+    }
+  ]
+}

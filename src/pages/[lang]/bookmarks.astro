@@ -1,0 +1,17 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { LANGS, useT } from '../../lib/i18n';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const { lang } = Astro.params as { lang: 'en' | 'id' };
+const t = useT(lang);
+---
+<MainLayout lang={lang} title={t('page.bookmarks.title')} description={t('page.bookmarks.desc')} path="bookmarks/" section="bookmarks" noindex>
+  <section class="section"><div class="wrap max-w-3xl">
+    <Breadcrumbs lang={lang} crumbs={[{ name: t('nav.home'), href: `/${lang}/` }, { name: t('page.bookmarks.title') }]} />
+    <h1 class="serif h-display mt-8">{t('page.bookmarks.title')}</h1>
+    <p class="lede mt-5">{t('page.bookmarks.desc')}</p>
+    <p class="mt-10 text-mute border border-line p-6" data-bookmarks-empty>{t('bm.empty')}</p>
+    <ul class="grid gap-3 mt-10" data-bookmarks-list data-remove={t('btn.remove')}></ul>
+  </div></section>
+</MainLayout>

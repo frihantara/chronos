@@ -1,0 +1,11 @@
+---
+const { label, title, sub, href, cta, center = false } = Astro.props as { label?: string; title: string; sub?: string; href?: string; cta?: string; center?: boolean };
+---
+<div class={`flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-10 ${center ? 'text-center sm:flex-col sm:items-center' : ''}`}>
+  <div class="fade-up">
+    {label && <p class="label mb-3">{label}</p>}
+    <h2 class="serif h-1">{title}</h2>
+    {sub && <p class="lede mt-4">{sub}</p>}
+  </div>
+  {href && cta && <a href={href} class="btn shrink-0 self-start sm:self-auto">{cta}</a>}
+</div>

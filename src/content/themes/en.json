@@ -1,0 +1,69 @@
+{
+ "lang": "en",
+ "items": [
+  {
+   "id": "wars",
+   "title": "Wars & Conflicts",
+   "description": "How states, empires and peoples have fought, and what wars changed.",
+   "intro": [
+    "Warfare has shaped borders, technologies, economies and identities. This collection follows conflicts from ancient campaigns to the world wars and the Cold War, emphasizing causes, consequences and human cost rather than glorifying battle."
+   ]
+  },
+  {
+   "id": "science",
+   "title": "Science & Inventions",
+   "description": "Discoveries and ideas that changed how humans understand and shape the world.",
+   "intro": [
+    "From Mesopotamian astronomy to Newton’s mechanics and the study of radioactivity, this theme follows the people and institutions that built systematic knowledge, and the inventions that grew from it."
+   ]
+  },
+  {
+   "id": "religion",
+   "title": "Religion & Philosophy",
+   "description": "Belief systems and schools of thought that shaped ethics, law and daily life.",
+   "intro": [
+    "This collection explores how people have sought meaning, from temple cults and philosophical schools to the world religions, and how ideas moved across borders and eras."
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "Politics & Empires",
+   "description": "States, rulers and revolutions: how power has been organized, justified and contested.",
+   "intro": [
+    "Empires and republics, dynasties and revolutions: this theme traces the institutions and ideas through which societies have governed themselves and others."
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "Culture & Society",
+   "description": "Everyday life, identity, memory and the shape of communities.",
+   "intro": [
+    "History is not only about rulers and battles. This collection looks at societies, communities, family life, memory and the cultural expressions that gave civilizations their character."
+   ]
+  },
+  {
+   "id": "trade",
+   "title": "Trade & Exploration",
+   "description": "Merchants, routes, voyages and the exchange of goods and ideas.",
+   "intro": [
+    "From caravans on the Silk Roads to the monsoon trade of the Indian Ocean and oceanic voyages, this theme follows how exchange connected distant societies."
+   ]
+  },
+  {
+   "id": "art",
+   "title": "Art & Architecture",
+   "description": "Monuments, images and the built environment as historical evidence.",
+   "intro": [
+    "Temples, cathedrals, paintings and palaces show what societies valued. This collection reads art and architecture as both beauty and evidence."
+   ]
+  },
+  {
+   "id": "technology",
+   "title": "Technology",
+   "description": "Tools, machines and systems that transformed work and daily life.",
+   "intro": [
+    "Technology links ancient irrigation to steam engines, rockets and the radioactive isotopes of the modern laboratory. This theme follows how tools changed what societies could do, and at what cost."
+   ]
+  }
+ ]
+}

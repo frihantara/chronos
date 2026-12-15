@@ -1,0 +1,293 @@
+{
+ "lang": "id",
+ "items": [
+  {
+   "id": "prehistoric",
+   "title": "Era Prasejarah",
+   "description": "Rentang panjang sebelum catatan tertulis, ketika manusia menyebar ke seluruh dunia, menguasai api dan perkakas, dan mulai bertani.",
+   "range": "Dari sekitar 3 juta tahun lalu hingga tulisan pertama (sekitar 3500 SM di Mesopotamia; lebih belakangan di tempat lain)",
+   "intro": [
+    "Prasejarah ditentukan oleh ketiadaan tulisan, bukan oleh satu tanggal. Ia mencakup Zaman Batu, dari perkakas batu paling awal melalui Paleolitikum dan Mesolitikum hingga Neolitikum, diikuti di banyak wilayah oleh Zaman Tembaga dan Perunggu. Karena tulisan muncul pada waktu yang sangat berbeda, prasejarah berakhir sekitar 3500 SM di Mesopotamia tetapi baru pada abad kesembilan belas M di sebagian Pasifik dan Amerika."
+   ],
+   "background": [
+    "Pengetahuan kita berasal dari arkeologi, genetika, geologi, dan kajian budaya yang masih bertahan, bukan dari dokumen. Buktinya tidak lengkap dan tafsir berubah seiring penemuan baru, seperti analisis DNA kuno."
+   ],
+   "developments": [
+    "Pembuatan perkakas batu oleh hominin awal di Afrika, dengan perkakas tertua yang diketahui berusia lebih dari tiga juta tahun",
+    "Penguasaan api dan penyebaran Homo erectus keluar dari Afrika",
+    "Kemunculan Homo sapiens di Afrika sekitar 300.000 tahun lalu dan migrasinya melintasi Eurasia, Australia, dan kemudian Amerika",
+    "Seni gua dan perilaku simbolik pada Paleolitikum Akhir, seperti di Lascaux dan Chauvet",
+    "Peralihan Neolitikum ke pertanian dan peternakan sejak sekitar 10.000 SM, di antaranya di Bulan Sabit Subur, Tiongkok, Mesoamerika, dan Andes",
+    "Pengolahan logam dan kota pertama, yang membuka jalan bagi kota besar dan negara"
+   ],
+   "milestones": [
+    {
+     "y": "sekitar 3,3 juta tahun lalu",
+     "t": "Perkakas batu tertua yang diketahui (Lomekwi, Kenya)"
+    },
+    {
+     "y": "sekitar 300.000 tahun lalu",
+     "t": "Fosil tertua yang dikaitkan dengan Homo sapiens (Jebel Irhoud, Maroko)"
+    },
+    {
+     "y": "sekitar 40.000 tahun lalu",
+     "t": "Seni figuratif muncul di Eropa dan Asia Tenggara"
+    },
+    {
+     "y": "sekitar 9500 SM",
+     "t": "Komunitas petani awal di Bulan Sabit Subur; Göbekli Tepe dibangun di Anatolia"
+    },
+    {
+     "y": "sekitar 3500 SM",
+     "t": "Kota dan tulisan paku muncul di Mesopotamia"
+    }
+   ]
+  },
+  {
+   "id": "ancient",
+   "title": "Sejarah Kuno",
+   "description": "Zaman kota pertama, tulisan, kekaisaran, dan peradaban klasik.",
+   "range": "Sekitar 3500 SM–500 M",
+   "intro": [
+    "Sejarah kuno dimulai dengan penemuan tulisan dan kota pertama, dan berakhir, menurut konvensi umum, dengan transformasi dunia Romawi sekitar 500 M. Dalam rentang itu, negara tumbuh dari kerajaan kota menjadi kekaisaran luas, dan agama serta filsafat terbentuk yang masih membentuk kehidupan miliaran orang."
+   ],
+   "background": [
+    "Surplus pertanian memungkinkan spesialisasi, perpajakan, pasukan, dan kependetaan. Lembah sungai seperti Nil, Tigris–Efrat, Indus, dan Sungai Kuning menumbuhkan negara awal, sementara masyarakat Mediterania dan Mesoamerika berkembang secara terpisah."
+   ],
+   "developments": [
+    "Tulisan paku dan hieroglif, diikuti alfabet",
+    "Kekaisaran termasuk Akkad, Asiria, Persia, Maurya, Qin–Han Tiongkok, dan Roma",
+    "Filsafat, matematika, dan eksperimen politik Yunani, serta penyebaran budaya Yunani pada masa Helenistik",
+    "Bangkitnya tradisi agama besar, termasuk Yudaisme, Buddhisme, Konfusianisme, Zoroastrianisme, dan Kristen",
+    "Perdagangan jarak jauh dan awal Jalur Sutra",
+    "Perkembangan mandiri di Amerika, seperti Olmek dan Maya awal"
+   ],
+   "milestones": [
+    {
+     "y": "sekitar 3100 SM",
+     "t": "Penyatuan tradisional Mesir"
+    },
+    {
+     "y": "sekitar 2600 SM",
+     "t": "Kota-kota Indus mencapai kematangan"
+    },
+    {
+     "y": "sekitar 1200 SM",
+     "t": "Keruntuhan Zaman Perunggu Akhir di Mediterania timur"
+    },
+    {
+     "y": "539 SM",
+     "t": "Koresh Agung merebut Babilonia"
+    },
+    {
+     "y": "221 SM",
+     "t": "Qin menyatukan Tiongkok"
+    },
+    {
+     "y": "27 SM",
+     "t": "Augustus menjadi kaisar Romawi pertama"
+    },
+    {
+     "y": "476 M",
+     "t": "Akhir tradisional Kekaisaran Romawi Barat"
+    }
+   ]
+  },
+  {
+   "id": "medieval",
+   "title": "Abad Pertengahan",
+   "description": "Seribu tahun transformasi: kerajaan baru, agama dunia besar, perdagangan jarak jauh, dan pandemi.",
+   "range": "Sekitar 500–1500 M",
+   "intro": [
+    "‘Abad Pertengahan’ adalah label Eropa untuk berabad-abad antara zaman kuno dan Renaisans. Di tempat lain masa yang sama menyaksikan Dinasti Tang dan Song di Tiongkok, kekhalifahan Islam, kerajaan Afrika Barat, Sriwijaya dan Majapahit di Nusantara, dan Kekaisaran Mongol, sehingga sejarah global paling baik dilihat sebagai banyak kisah regional yang dihubungkan perdagangan dan gagasan."
+   ],
+   "background": [
+    "Dunia Romawi terpecah menjadi kerajaan penerus di barat, sementara Kekaisaran Romawi Timur berlanjut. Kebangkitan Islam sejak abad ketujuh menciptakan zona budaya dan perdagangan luas dari Iberia hingga Asia Tengah."
+   ],
+   "developments": [
+    "Penyebaran Kristen dan Islam, serta Buddhisme di Asia Timur dan Tenggara",
+    "Struktur feodal dan manor di sebagian Eropa dan Jepang",
+    "Gerakan penerjemahan dan karya ilmiah di dunia Islam dan Tiongkok",
+    "Pertumbuhan kota, universitas, dan perdagangan jarak jauh termasuk Samudra Hindia dan perdagangan trans-Sahara",
+    "Penaklukan Mongol dan keterhubungan Pax Mongolica",
+    "Wabah Hitam pada abad keempat belas"
+   ],
+   "milestones": [
+    {
+     "y": "610–632",
+     "t": "Muhammad berdakwah; komunitas Islam awal di Arabia"
+    },
+    {
+     "y": "800",
+     "t": "Charlemagne dinobatkan sebagai kaisar"
+    },
+    {
+     "y": "1066",
+     "t": "Penaklukan Norman atas Inggris"
+    },
+    {
+     "y": "1206",
+     "t": "Jenghis Khan diproklamasikan sebagai penguasa Mongol"
+    },
+    {
+     "y": "1293",
+     "t": "Majapahit didirikan di Jawa"
+    },
+    {
+     "y": "1347–1351",
+     "t": "Wabah Hitam melanda Eurasia dan Afrika Utara"
+    },
+    {
+     "y": "1453",
+     "t": "Konstantinopel jatuh ke tangan Ottoman"
+    }
+   ]
+  },
+  {
+   "id": "early-modern",
+   "title": "Era Modern Awal",
+   "description": "Zaman kontak global, percetakan, revolusi ilmiah, kekaisaran, dan revolusi modern pertama.",
+   "range": "Sekitar 1500–1800 M",
+   "intro": [
+    "Era modern awal menyaksikan samudra menjadi jalan raya. Pelayaran Eropa dan perdagangan maritim Asia menghubungkan benua dengan cara baru, membawa perak, tanaman, penyakit, orang yang diperbudak, dan gagasan ke seluruh dunia, sering dengan akibat menghancurkan bagi bangsa pribumi."
+   ],
+   "background": [
+    "Negara mesiu seperti Kekaisaran Ottoman, Safawi, dan Mughal, Tiongkok Ming dan Qing, serta Jepang Tokugawa mengonsolidasikan kekuasaan. Di Eropa, percetakan, Reformasi, dan pembentukan negara menyiapkan landasan bagi perubahan ilmiah dan politik."
+   ],
+   "developments": [
+    "Humanisme Renaisans dan Revolusi Ilmiah",
+    "Reformasi dan perang agama di Eropa",
+    "Pelayaran penjelajahan dan Pertukaran Kolumbus",
+    "Perdagangan budak Atlantik dan kekaisaran kolonial",
+    "Absolutisme dan kritik Pencerahan atas otoritas",
+    "Revolusi di Amerika (1776) dan Prancis (1789)"
+   ],
+   "milestones": [
+    {
+     "y": "1455",
+     "t": "Alkitab cetak Gutenberg"
+    },
+    {
+     "y": "1492",
+     "t": "Columbus mencapai Karibia"
+    },
+    {
+     "y": "1517",
+     "t": "Sembilan Puluh Lima Tesis Luther"
+    },
+    {
+     "y": "1543",
+     "t": "Kopernikus menerbitkan On the Revolutions"
+    },
+    {
+     "y": "1687",
+     "t": "Principia karya Newton"
+    },
+    {
+     "y": "1776",
+     "t": "Deklarasi Kemerdekaan di Amerika Utara"
+    },
+    {
+     "y": "1789",
+     "t": "Revolusi Prancis dimulai"
+    }
+   ]
+  },
+  {
+   "id": "modern",
+   "title": "Sejarah Modern",
+   "description": "Zaman industri, negara bangsa, imperialisme, dan perang total.",
+   "range": "Sekitar 1800–1945 M",
+   "intro": [
+    "Abad kesembilan belas dan awal abad kedua puluh dibentuk oleh industrialisasi, urbanisasi, dan bangkitnya nasionalisme. Kekuatan Eropa dan Amerika Serikat memperluas kekaisaran, sementara perlawanan, reformasi, dan revolusi mengubah masyarakat dari Amerika hingga Asia."
+   ],
+   "background": [
+    "Uap, kereta api, telegraf, dan kemudian listrik mengubah ekonomi dan komunikasi. Ideologi liberal, sosialis, dan nasionalis bersaing mendefinisikan kewargaan, kerja, dan negara."
+   ],
+   "developments": [
+    "Kapitalisme industri dan tumbuhnya gerakan kelas pekerja",
+    "Penyatuan Italia dan Jerman, serta penghapusan perbudakan di banyak negara",
+    "Imperialisme baru di Afrika dan Asia, serta perlawanan antikolonial",
+    "Revolusi di Amerika Latin, Meksiko, Rusia, dan Tiongkok",
+    "Kemajuan ilmiah dalam evolusi, elektromagnetisme, dan fisika atom",
+    "Perang Dunia I, krisis antarperang, dan Perang Dunia II"
+   ],
+   "milestones": [
+    {
+     "y": "1804",
+     "t": "Haiti menyatakan kemerdekaan"
+    },
+    {
+     "y": "1815",
+     "t": "Kongres Wina setelah kekalahan Napoleon"
+    },
+    {
+     "y": "1848",
+     "t": "Gelombang revolusi di seluruh Eropa"
+    },
+    {
+     "y": "1868",
+     "t": "Restorasi Meiji di Jepang"
+    },
+    {
+     "y": "1914–1918",
+     "t": "Perang Dunia I"
+    },
+    {
+     "y": "1917",
+     "t": "Revolusi Rusia"
+    },
+    {
+     "y": "1939–1945",
+     "t": "Perang Dunia II"
+    }
+   ]
+  },
+  {
+   "id": "contemporary",
+   "title": "Sejarah Kontemporer",
+   "description": "Dunia pascaperang: dekolonisasi, Perang Dingin, globalisasi, dan zaman digital.",
+   "range": "1945 hingga kini",
+   "intro": [
+    "Sejarah kontemporer mencakup dunia sejak berakhirnya Perang Dunia II. Ia masih terus ditulis, dan sudut pandang sejarawan atasnya terus berubah seiring terbukanya arsip dan berkembangnya akibat."
+   ],
+   "background": [
+    "Perang meninggalkan Eropa dan Asia Timur porak-poranda dan menciptakan tatanan bipolar yang dipimpin Amerika Serikat dan Uni Soviet. Perserikatan Bangsa-Bangsa, lembaga ekonomi internasional baru, dan senjata nuklir menata politik dunia."
+   ],
+   "developments": [
+    "Dekolonisasi di Asia dan Afrika, termasuk kemerdekaan Indonesia pada 1945–1949",
+    "Perang Dingin, perang perwakilan, dan perlombaan senjata nuklir",
+    "Perlombaan Antariksa, revolusi komputasi, dan internet",
+    "Pertumbuhan ekonomi, globalisasi, dan ketimpangan yang meningkat di banyak wilayah",
+    "Berakhirnya pemerintahan komunis di Eropa Timur dan bubarnya Uni Soviet",
+    "Tantangan lingkungan, terutama perubahan iklim, dan krisis kesehatan masyarakat global"
+   ],
+   "milestones": [
+    {
+     "y": "1945",
+     "t": "PBB didirikan; proklamasi kemerdekaan Indonesia"
+    },
+    {
+     "y": "1947",
+     "t": "Pemisahan India Britania; awal Perang Dingin"
+    },
+    {
+     "y": "1969",
+     "t": "Apollo 11 mendarat di Bulan"
+    },
+    {
+     "y": "1989",
+     "t": "Runtuhnya Tembok Berlin"
+    },
+    {
+     "y": "1991",
+     "t": "Bubarnya Uni Soviet"
+    },
+    {
+     "y": "1990-an–2000-an",
+     "t": "Adopsi massal internet mengubah komunikasi dan ekonomi"
+    }
+   ]
+  }
+ ]
+}

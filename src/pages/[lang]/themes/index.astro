@@ -1,0 +1,25 @@
+---
+import MainLayout from '../../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Card from '../../../components/Card.astro';
+import { getThemes, getEntries } from '../../../lib/data';
+import { LANGS, useT } from '../../../lib/i18n';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const { lang } = Astro.params as { lang: 'en' | 'id' };
+const t = useT(lang);
+const themes = await getThemes(lang);
+const entries = await getEntries(lang);
+---
+<MainLayout lang={lang} title={t('page.themes.title')} description={t('page.themes.desc')} path="themes/" section="themes">
+  <section class="border-b border-line bg-gradient-to-b from-ink-2 to-ink"><div class="wrap pt-8 pb-12">
+    <Breadcrumbs lang={lang} crumbs={[{ name: t('nav.home'), href: `/${lang}/` }, { name: t('page.themes.title') }]} />
+    <h1 class="serif h-display mt-8">{t('page.themes.title')}</h1>
+    <p class="lede mt-5">{t('page.themes.desc')}</p>
+  </div></section>
+  <section class="section"><div class="wrap"><div class="grid-cards c4">
+    {themes.map((th) => {
+      const n = entries.filter((e) => e.themes.includes(th.id)).length;
+      return <Card lang={lang} id={`t-${th.id}`} url={th.url} title={th.title} alt={th.altTitle} description={th.description} motif={th.motif} kind={t('cat.themes')} meta={`${n}`} />;
+    })}
+  </div></div></section>
+</MainLayout>

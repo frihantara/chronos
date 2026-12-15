@@ -1,0 +1,16 @@
+---
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+import { getEntries, TYPES } from '../../../lib/data';
+import { LANGS } from '../../../lib/i18n';
+export async function getStaticPaths() {
+  const out = [];
+  for (const lang of LANGS) for (const e of await getEntries(lang)) {
+    const other = (await getEntries(lang === 'en' ? 'id' : 'en', e.type)).find((x) => x.id === e.id)!;
+    const alt = { en: `/en/${e.type}/${lang === 'en' ? e.slugL : other.slugL}/`, id: `/id/${e.type}/${lang === 'id' ? e.slugL : other.slugL}/` };
+    out.push({ params: { lang, type: e.type, slug: e.slugL }, props: { entry: e, alt } });
+  }
+  return out;
+}
+const { entry, alt } = Astro.props;
+---
+<ArticleLayout entry={entry} alt={alt} />

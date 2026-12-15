@@ -1,0 +1,841 @@
+{
+ "cities": [
+  {
+   "en": "Athens",
+   "id": "Athena",
+   "c": [
+    37.98,
+    23.73
+   ],
+   "ref": "ancient-greece"
+  },
+  {
+   "en": "Rome",
+   "id": "Roma",
+   "c": [
+    41.89,
+    12.49
+   ],
+   "ref": "roman-empire"
+  },
+  {
+   "en": "Constantinople",
+   "id": "Konstantinopel",
+   "c": [
+    41.01,
+    28.98
+   ],
+   "ref": "byzantine-empire"
+  },
+  {
+   "en": "Alexandria",
+   "id": "Aleksandria",
+   "c": [
+    31.2,
+    29.92
+   ],
+   "ref": "ancient-egypt"
+  },
+  {
+   "en": "Babylon",
+   "id": "Babilonia",
+   "c": [
+    32.54,
+    44.42
+   ],
+   "ref": "mesopotamia"
+  },
+  {
+   "en": "Persepolis",
+   "id": "Persepolis",
+   "c": [
+    29.93,
+    52.89
+   ],
+   "ref": "persian-empire"
+  },
+  {
+   "en": "Chang’an (Xi’an)",
+   "id": "Chang’an (Xi’an)",
+   "c": [
+    34.27,
+    108.95
+   ],
+   "ref": "ancient-china"
+  },
+  {
+   "en": "Baghdad",
+   "id": "Baghdad",
+   "c": [
+    33.31,
+    44.36
+   ],
+   "ref": null
+  },
+  {
+   "en": "Timbuktu",
+   "id": "Timbuktu",
+   "c": [
+    16.77,
+    -3.0
+   ],
+   "ref": null
+  },
+  {
+   "en": "Tenochtitlan",
+   "id": "Tenochtitlan",
+   "c": [
+    19.43,
+    -99.13
+   ],
+   "ref": "aztec-civilization"
+  },
+  {
+   "en": "Cusco",
+   "id": "Cusco",
+   "c": [
+    -13.52,
+    -71.97
+   ],
+   "ref": "inca-empire"
+  },
+  {
+   "en": "Palembang",
+   "id": "Palembang",
+   "c": [
+    -2.99,
+    104.76
+   ],
+   "ref": "srivijaya"
+  },
+  {
+   "en": "Trowulan",
+   "id": "Trowulan",
+   "c": [
+    -7.56,
+    112.39
+   ],
+   "ref": "majapahit"
+  },
+  {
+   "en": "Samarkand",
+   "id": "Samarkand",
+   "c": [
+    39.65,
+    66.96
+   ],
+   "ref": null
+  },
+  {
+   "en": "Carthage",
+   "id": "Kartago",
+   "c": [
+    36.85,
+    10.33
+   ],
+   "ref": null
+  },
+  {
+   "en": "Mohenjo-daro",
+   "id": "Mohenjo-daro",
+   "c": [
+    27.33,
+    68.14
+   ],
+   "ref": "indus-valley"
+  },
+  {
+   "en": "Tikal",
+   "id": "Tikal",
+   "c": [
+    17.22,
+    -89.62
+   ],
+   "ref": "maya-civilization"
+  },
+  {
+   "en": "Karakorum",
+   "id": "Karakorum",
+   "c": [
+    47.2,
+    102.84
+   ],
+   "ref": "mongol-empire"
+  }
+ ],
+ "battles": [
+  {
+   "en": "Marathon",
+   "id": "Marathon",
+   "year": -490,
+   "c": [
+    38.12,
+    23.97
+   ],
+   "ref": null
+  },
+  {
+   "en": "Gaugamela",
+   "id": "Gaugamela",
+   "year": -331,
+   "c": [
+    36.36,
+    43.25
+   ],
+   "ref": null
+  },
+  {
+   "en": "Cannae",
+   "id": "Cannae",
+   "year": -216,
+   "c": [
+    41.3,
+    16.13
+   ],
+   "ref": null
+  },
+  {
+   "en": "Talas",
+   "id": "Talas",
+   "year": 751,
+   "c": [
+    42.52,
+    72.23
+   ],
+   "ref": null
+  },
+  {
+   "en": "Hastings",
+   "id": "Hastings",
+   "year": 1066,
+   "c": [
+    50.91,
+    0.49
+   ],
+   "ref": "norman-conquest"
+  },
+  {
+   "en": "Ain Jalut",
+   "id": "Ain Jalut",
+   "year": 1260,
+   "c": [
+    32.55,
+    35.35
+   ],
+   "ref": null
+  },
+  {
+   "en": "Constantinople",
+   "id": "Konstantinopel",
+   "year": 1453,
+   "c": [
+    41.01,
+    28.94
+   ],
+   "ref": "fall-of-constantinople"
+  },
+  {
+   "en": "Yorktown",
+   "id": "Yorktown",
+   "year": 1781,
+   "c": [
+    37.24,
+    -76.51
+   ],
+   "ref": "american-revolution"
+  },
+  {
+   "en": "Waterloo",
+   "id": "Waterloo",
+   "year": 1815,
+   "c": [
+    50.68,
+    4.41
+   ],
+   "ref": "napoleon-bonaparte"
+  },
+  {
+   "en": "Verdun",
+   "id": "Verdun",
+   "year": 1916,
+   "c": [
+    49.16,
+    5.38
+   ],
+   "ref": "world-war-i"
+  },
+  {
+   "en": "Stalingrad",
+   "id": "Stalingrad",
+   "year": 1943,
+   "c": [
+    48.71,
+    44.51
+   ],
+   "ref": "world-war-ii"
+  }
+ ],
+ "routes": [
+  {
+   "en": "Silk Road (overland, schematic)",
+   "id": "Jalur Sutra (darat, skematis)",
+   "pts": [
+    [
+     34.27,
+     108.95
+    ],
+    [
+     40.14,
+     94.66
+    ],
+    [
+     39.47,
+     75.99
+    ],
+    [
+     39.65,
+     66.96
+    ],
+    [
+     37.66,
+     62.19
+    ],
+    [
+     33.31,
+     44.36
+    ],
+    [
+     36.2,
+     36.16
+    ],
+    [
+     41.01,
+     28.98
+    ]
+   ]
+  },
+  {
+   "en": "Maritime Silk Road (schematic)",
+   "id": "Jalur Sutra Maritim (skematis)",
+   "pts": [
+    [
+     23.13,
+     113.26
+    ],
+    [
+     10,
+     109
+    ],
+    [
+     2.2,
+     102.25
+    ],
+    [
+     -2.99,
+     104.76
+    ],
+    [
+     6.93,
+     79.85
+    ],
+    [
+     11.25,
+     75.78
+    ],
+    [
+     12.78,
+     45.03
+    ],
+    [
+     29.97,
+     32.55
+    ],
+    [
+     31.2,
+     29.92
+    ]
+   ]
+  },
+  {
+   "en": "Persian Royal Road (schematic)",
+   "id": "Jalan Kerajaan Persia (skematis)",
+   "pts": [
+    [
+     38.49,
+     28.04
+    ],
+    [
+     39.65,
+     31.98
+    ],
+    [
+     36.36,
+     43.15
+    ],
+    [
+     32.19,
+     48.26
+    ]
+   ]
+  },
+  {
+   "en": "Trans-Saharan routes (schematic)",
+   "id": "Jalur Trans-Sahara (skematis)",
+   "pts": [
+    [
+     31.28,
+     -4.28
+    ],
+    [
+     23.6,
+     -4.7
+    ],
+    [
+     16.77,
+     -3.0
+    ],
+    [
+     16.27,
+     -0.04
+    ]
+   ]
+  },
+  {
+   "en": "Incense Route (schematic)",
+   "id": "Jalur Dupa (skematis)",
+   "pts": [
+    [
+     15.43,
+     45.33
+    ],
+    [
+     21.4,
+     39.8
+    ],
+    [
+     30.33,
+     35.44
+    ],
+    [
+     31.5,
+     34.47
+    ]
+   ]
+  }
+ ],
+ "empires": [
+  {
+   "en": "Roman Empire, c. 117 CE",
+   "id": "Kekaisaran Romawi, sekitar 117 M",
+   "ref": "roman-empire",
+   "pts": [
+    [
+     55,
+     -3
+    ],
+    [
+     53,
+     5
+    ],
+    [
+     51,
+     7
+    ],
+    [
+     48,
+     17
+    ],
+    [
+     46,
+     25
+    ],
+    [
+     45,
+     34
+    ],
+    [
+     42,
+     41.5
+    ],
+    [
+     40,
+     44
+    ],
+    [
+     34,
+     44
+    ],
+    [
+     32,
+     40
+    ],
+    [
+     30,
+     34
+    ],
+    [
+     31,
+     32
+    ],
+    [
+     31,
+     20
+    ],
+    [
+     33,
+     11
+    ],
+    [
+     35.7,
+     -6
+    ],
+    [
+     43,
+     -9.5
+    ]
+   ]
+  },
+  {
+   "en": "Achaemenid Persia, c. 500 BCE",
+   "id": "Persia Akhemeniyah, sekitar 500 SM",
+   "ref": "persian-empire",
+   "pts": [
+    [
+     41,
+     26
+    ],
+    [
+     37,
+     27
+    ],
+    [
+     31,
+     33
+    ],
+    [
+     22,
+     32
+    ],
+    [
+     26,
+     50
+    ],
+    [
+     25,
+     62
+    ],
+    [
+     31,
+     68
+    ],
+    [
+     40,
+     72
+    ],
+    [
+     46,
+     60
+    ],
+    [
+     42,
+     50
+    ],
+    [
+     41,
+     44
+    ],
+    [
+     41,
+     35
+    ]
+   ]
+  },
+  {
+   "en": "Alexander’s empire, 323 BCE",
+   "id": "Kekaisaran Alexander, 323 SM",
+   "ref": "alexander-the-great",
+   "pts": [
+    [
+     41,
+     20
+    ],
+    [
+     42,
+     28
+    ],
+    [
+     41,
+     45
+    ],
+    [
+     43,
+     55
+    ],
+    [
+     40,
+     68
+    ],
+    [
+     39,
+     72
+    ],
+    [
+     30,
+     71
+    ],
+    [
+     26,
+     62
+    ],
+    [
+     25,
+     57
+    ],
+    [
+     29,
+     48
+    ],
+    [
+     30,
+     35
+    ],
+    [
+     31,
+     25
+    ],
+    [
+     31,
+     20
+    ],
+    [
+     35,
+     22
+    ],
+    [
+     38,
+     21
+    ]
+   ]
+  },
+  {
+   "en": "Mongol Empire, c. 1280",
+   "id": "Kekaisaran Mongol, sekitar 1280",
+   "ref": "mongol-empire",
+   "pts": [
+    [
+     50,
+     38
+    ],
+    [
+     55,
+     60
+    ],
+    [
+     60,
+     100
+    ],
+    [
+     53,
+     135
+    ],
+    [
+     43,
+     131
+    ],
+    [
+     30,
+     122
+    ],
+    [
+     22,
+     108
+    ],
+    [
+     28,
+     95
+    ],
+    [
+     33,
+     78
+    ],
+    [
+     30,
+     62
+    ],
+    [
+     27,
+     55
+    ],
+    [
+     37,
+     43
+    ],
+    [
+     40,
+     38
+    ],
+    [
+     45,
+     30
+    ]
+   ]
+  },
+  {
+   "en": "Ottoman Empire, c. 1683",
+   "id": "Kekaisaran Ottoman, sekitar 1683",
+   "ref": "ottoman-empire",
+   "pts": [
+    [
+     47,
+     19
+    ],
+    [
+     46,
+     30
+    ],
+    [
+     45,
+     34
+    ],
+    [
+     42,
+     44
+    ],
+    [
+     38,
+     46
+    ],
+    [
+     30.5,
+     47.8
+    ],
+    [
+     26,
+     50
+    ],
+    [
+     14,
+     43
+    ],
+    [
+     21,
+     39
+    ],
+    [
+     29,
+     34
+    ],
+    [
+     31,
+     25
+    ],
+    [
+     32.9,
+     13.2
+    ],
+    [
+     36.8,
+     10.2
+    ],
+    [
+     36.7,
+     3.0
+    ],
+    [
+     36.5,
+     22
+    ],
+    [
+     42,
+     19
+    ],
+    [
+     44,
+     16
+    ]
+   ]
+  },
+  {
+   "en": "Inca Empire, c. 1527",
+   "id": "Kekaisaran Inca, sekitar 1527",
+   "ref": "inca-empire",
+   "pts": [
+    [
+     2,
+     -78
+    ],
+    [
+     -5,
+     -81
+    ],
+    [
+     -15,
+     -75
+    ],
+    [
+     -24,
+     -70
+    ],
+    [
+     -33,
+     -70
+    ],
+    [
+     -30,
+     -66
+    ],
+    [
+     -24,
+     -66
+    ],
+    [
+     -18,
+     -68
+    ],
+    [
+     -10,
+     -72
+    ],
+    [
+     -2,
+     -76
+    ]
+   ]
+  },
+  {
+   "en": "Aztec Triple Alliance, c. 1519",
+   "id": "Aliansi Tiga Kota Aztek, sekitar 1519",
+   "ref": "aztec-civilization",
+   "pts": [
+    [
+     21.5,
+     -98.5
+    ],
+    [
+     18.5,
+     -92.5
+    ],
+    [
+     15,
+     -92
+    ],
+    [
+     16.5,
+     -98
+    ],
+    [
+     17.5,
+     -101.5
+    ],
+    [
+     20,
+     -103
+    ],
+    [
+     21.5,
+     -100
+    ]
+   ]
+  }
+ ]
+}

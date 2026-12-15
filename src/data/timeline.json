@@ -1,0 +1,80 @@
+[
+ {
+  "id": "prehistoric",
+  "slug": {
+   "en": "prehistoric-era",
+   "id": "prasejarah"
+  },
+  "start": -3000000,
+  "end": -3500,
+  "approx": true,
+  "motif": "stone",
+  "extra": {
+   "civilizations": [
+    "mesopotamia",
+    "ancient-egypt",
+    "indus-valley"
+   ]
+  }
+ },
+ {
+  "id": "ancient",
+  "slug": {
+   "en": "ancient-history",
+   "id": "sejarah-kuno"
+  },
+  "start": -3500,
+  "end": 500,
+  "approx": true,
+  "motif": "column",
+  "extra": {}
+ },
+ {
+  "id": "medieval",
+  "slug": {
+   "en": "middle-ages",
+   "id": "abad-pertengahan"
+  },
+  "start": 500,
+  "end": 1500,
+  "approx": true,
+  "motif": "dome",
+  "extra": {}
+ },
+ {
+  "id": "early-modern",
+  "slug": {
+   "en": "early-modern-period",
+   "id": "era-modern-awal"
+  },
+  "start": 1500,
+  "end": 1800,
+  "approx": true,
+  "motif": "vitruvian",
+  "extra": {}
+ },
+ {
+  "id": "modern",
+  "slug": {
+   "en": "modern-history",
+   "id": "sejarah-modern"
+  },
+  "start": 1800,
+  "end": 1945,
+  "approx": true,
+  "motif": "gear",
+  "extra": {}
+ },
+ {
+  "id": "contemporary",
+  "slug": {
+   "en": "contemporary-history",
+   "id": "sejarah-kontemporer"
+  },
+  "start": 1945,
+  "end": null,
+  "approx": false,
+  "motif": "globe",
+  "extra": {}
+ }
+]

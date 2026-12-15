@@ -1,0 +1,293 @@
+{
+ "lang": "en",
+ "items": [
+  {
+   "id": "prehistoric",
+   "title": "Prehistoric Era",
+   "description": "The long span before written records, when humans spread across the world, mastered fire and tools, and began to farm.",
+   "range": "From c. 3 million years ago to the first writing (c. 3500 BCE in Mesopotamia; later elsewhere)",
+   "intro": [
+    "Prehistory is defined by the absence of writing, not by a single date. It covers the Stone Age, from the earliest stone tools through the Paleolithic and Mesolithic to the Neolithic, followed in many regions by the Copper and Bronze Ages. Because writing appeared at very different times, prehistory ended around 3500 BCE in Mesopotamia but in the nineteenth century CE in parts of the Pacific and the Americas."
+   ],
+   "background": [
+    "Our knowledge comes from archaeology, genetics, geology and the study of surviving cultures rather than from documents. Evidence is incomplete and interpretations change as new discoveries, such as ancient DNA analysis, are made."
+   ],
+   "developments": [
+    "Stone-tool making by early hominins in Africa, with the oldest known tools dated to over three million years ago",
+    "Control of fire and the spread of Homo erectus beyond Africa",
+    "The emergence of Homo sapiens in Africa by about 300,000 years ago and its migrations across Eurasia, Australia and, later, the Americas",
+    "Cave art and symbolic behavior in the Upper Paleolithic, as at Lascaux and Chauvet",
+    "The Neolithic transition to farming and herding from about 10,000 BCE, in places including the Fertile Crescent, China, Mesoamerica and the Andes",
+    "Metalworking and the first towns, setting the stage for cities and states"
+   ],
+   "milestones": [
+    {
+     "y": "c. 3.3 million years ago",
+     "t": "Oldest known stone tools (Lomekwi, Kenya)"
+    },
+    {
+     "y": "c. 300,000 years ago",
+     "t": "Earliest fossils attributed to Homo sapiens (Jebel Irhoud, Morocco)"
+    },
+    {
+     "y": "c. 40,000 years ago",
+     "t": "Figurative art appears in Europe and Southeast Asia"
+    },
+    {
+     "y": "c. 9500 BCE",
+     "t": "Early farming communities in the Fertile Crescent; Göbekli Tepe built in Anatolia"
+    },
+    {
+     "y": "c. 3500 BCE",
+     "t": "Cities and cuneiform writing appear in Mesopotamia"
+    }
+   ]
+  },
+  {
+   "id": "ancient",
+   "title": "Ancient History",
+   "description": "The age of the first cities, writing, empires and classical civilizations.",
+   "range": "Approximately 3500 BCE–500 CE",
+   "intro": [
+    "Ancient history begins with the invention of writing and the first cities and ends, by common convention, with the transformation of the Roman world around 500 CE. In that span, states grew from city-kingdoms to vast empires, and religions and philosophies took shape that still shape billions of lives."
+   ],
+   "background": [
+    "Farming surpluses allowed specialization, taxation, armies and priesthoods. River valleys such as the Nile, Tigris–Euphrates, Indus and Yellow River nurtured early states, while Mediterranean and Mesoamerican societies developed separately."
+   ],
+   "developments": [
+    "Cuneiform and hieroglyphic writing, followed by alphabets",
+    "Empires including Akkad, Assyria, Persia, Maurya, Qin–Han China and Rome",
+    "Greek philosophy, mathematics and political experiments, and the Hellenistic spread of Greek culture",
+    "The rise of major religious traditions, including Judaism, Buddhism, Confucianism, Zoroastrianism and Christianity",
+    "Long-distance trade and the beginnings of the Silk Roads",
+    "Independent developments in the Americas, such as the Olmec and early Maya"
+   ],
+   "milestones": [
+    {
+     "y": "c. 3100 BCE",
+     "t": "Traditional unification of Egypt"
+    },
+    {
+     "y": "c. 2600 BCE",
+     "t": "Indus cities reach maturity"
+    },
+    {
+     "y": "c. 1200 BCE",
+     "t": "Late Bronze Age collapse in the eastern Mediterranean"
+    },
+    {
+     "y": "539 BCE",
+     "t": "Cyrus the Great takes Babylon"
+    },
+    {
+     "y": "221 BCE",
+     "t": "Qin unifies China"
+    },
+    {
+     "y": "27 BCE",
+     "t": "Augustus becomes the first Roman emperor"
+    },
+    {
+     "y": "476 CE",
+     "t": "Traditional end of the Western Roman Empire"
+    }
+   ]
+  },
+  {
+   "id": "medieval",
+   "title": "Middle Ages",
+   "description": "A thousand years of transformation: new kingdoms, great world religions, long-distance trade and pandemic.",
+   "range": "Approximately 500–1500 CE",
+   "intro": [
+    "‘Middle Ages’ is a European label for the centuries between antiquity and the Renaissance. Elsewhere the same era saw the Tang and Song dynasties in China, the Islamic caliphates, the kingdoms of West Africa, Srivijaya and Majapahit in the Indonesian archipelago, and the Mongol Empire, so global history is best seen as many regional stories connected by trade and ideas."
+   ],
+   "background": [
+    "The Roman world fragmented into successor kingdoms in the west, while the Eastern Roman Empire continued. The rise of Islam from the seventh century created a vast cultural and commercial zone from Iberia to Central Asia."
+   ],
+   "developments": [
+    "Spread of Christianity and Islam, and of Buddhism across East and Southeast Asia",
+    "Feudal and manorial structures in parts of Europe and Japan",
+    "Translation movements and scientific work in the Islamic world and China",
+    "Growth of cities, universities and long-distance commerce including the Indian Ocean and trans-Saharan trade",
+    "Mongol conquests and the connectivity of the Pax Mongolica",
+    "The Black Death in the fourteenth century"
+   ],
+   "milestones": [
+    {
+     "y": "610–632",
+     "t": "Muhammad preaches; early Islamic community in Arabia"
+    },
+    {
+     "y": "800",
+     "t": "Charlemagne crowned emperor"
+    },
+    {
+     "y": "1066",
+     "t": "Norman conquest of England"
+    },
+    {
+     "y": "1206",
+     "t": "Genghis Khan proclaimed ruler of the Mongols"
+    },
+    {
+     "y": "1293",
+     "t": "Majapahit founded in Java"
+    },
+    {
+     "y": "1347–1351",
+     "t": "Black Death sweeps Eurasia and North Africa"
+    },
+    {
+     "y": "1453",
+     "t": "Constantinople falls to the Ottomans"
+    }
+   ]
+  },
+  {
+   "id": "early-modern",
+   "title": "Early Modern Period",
+   "description": "An age of global contact, printing, scientific revolution, empires and the first modern revolutions.",
+   "range": "Approximately 1500–1800 CE",
+   "intro": [
+    "The early modern period saw oceans become highways. European voyages and Asian maritime trade connected the continents in new ways, bringing silver, crops, diseases, enslaved people and ideas across the globe, often with devastating consequences for Indigenous peoples."
+   ],
+   "background": [
+    "Gunpowder states such as the Ottoman, Safavid and Mughal empires, Ming and Qing China, and Tokugawa Japan consolidated power. In Europe, printing, the Reformation and state building prepared the ground for scientific and political change."
+   ],
+   "developments": [
+    "Renaissance humanism and the Scientific Revolution",
+    "The Reformation and wars of religion in Europe",
+    "Voyages of exploration and the Columbian Exchange",
+    "The Atlantic slave trade and colonial empires",
+    "Absolutism and Enlightenment critiques of authority",
+    "Revolutions in America (1776) and France (1789)"
+   ],
+   "milestones": [
+    {
+     "y": "1455",
+     "t": "Gutenberg’s printed Bible"
+    },
+    {
+     "y": "1492",
+     "t": "Columbus reaches the Caribbean"
+    },
+    {
+     "y": "1517",
+     "t": "Luther’s Ninety-five Theses"
+    },
+    {
+     "y": "1543",
+     "t": "Copernicus publishes On the Revolutions"
+    },
+    {
+     "y": "1687",
+     "t": "Newton’s Principia"
+    },
+    {
+     "y": "1776",
+     "t": "Declaration of Independence in North America"
+    },
+    {
+     "y": "1789",
+     "t": "French Revolution begins"
+    }
+   ]
+  },
+  {
+   "id": "modern",
+   "title": "Modern History",
+   "description": "The age of industry, nation-states, imperialism and total war.",
+   "range": "Approximately 1800–1945 CE",
+   "intro": [
+    "The nineteenth and early twentieth centuries were shaped by industrialization, urbanization and the rise of nationalism. European powers and the United States expanded empires, while resistance, reform and revolution transformed societies from the Americas to Asia."
+   ],
+   "background": [
+    "Steam, railways, telegraphs and later electricity transformed economies and communication. Liberal, socialist and nationalist ideologies competed to define citizenship, labor and the state."
+   ],
+   "developments": [
+    "Industrial capitalism and the growth of working-class movements",
+    "Unification of Italy and Germany, and the abolition of slavery in many states",
+    "New imperialism in Africa and Asia, and anti-colonial resistance",
+    "Revolutions in Latin America, Mexico, Russia and China",
+    "Scientific advances in evolution, electromagnetism and atomic physics",
+    "World War I, the interwar crisis and World War II"
+   ],
+   "milestones": [
+    {
+     "y": "1804",
+     "t": "Haiti declares independence"
+    },
+    {
+     "y": "1815",
+     "t": "Congress of Vienna after Napoleon’s defeat"
+    },
+    {
+     "y": "1848",
+     "t": "Wave of revolutions across Europe"
+    },
+    {
+     "y": "1868",
+     "t": "Meiji Restoration in Japan"
+    },
+    {
+     "y": "1914–1918",
+     "t": "World War I"
+    },
+    {
+     "y": "1917",
+     "t": "Russian revolutions"
+    },
+    {
+     "y": "1939–1945",
+     "t": "World War II"
+    }
+   ]
+  },
+  {
+   "id": "contemporary",
+   "title": "Contemporary History",
+   "description": "The postwar world: decolonization, the Cold War, globalization and the digital age.",
+   "range": "1945 to the present",
+   "intro": [
+    "Contemporary history covers the world since the end of World War II. It is still being written, and historians’ perspective on it keeps changing as archives open and consequences unfold."
+   ],
+   "background": [
+    "The war left Europe and East Asia devastated and created a bipolar order led by the United States and the Soviet Union. The United Nations, new international economic institutions and nuclear weapons structured world politics."
+   ],
+   "developments": [
+    "Decolonization in Asia and Africa, including Indonesia’s independence in 1945–1949",
+    "The Cold War, proxy wars and the nuclear arms race",
+    "The Space Race, the computing revolution and the internet",
+    "Economic growth, globalization and rising inequality in many regions",
+    "The end of communist rule in Eastern Europe and the dissolution of the Soviet Union",
+    "Environmental challenges, notably climate change, and global public-health crises"
+   ],
+   "milestones": [
+    {
+     "y": "1945",
+     "t": "United Nations founded; Indonesian proclamation of independence"
+    },
+    {
+     "y": "1947",
+     "t": "Partition of British India; start of the Cold War"
+    },
+    {
+     "y": "1969",
+     "t": "Apollo 11 lands on the Moon"
+    },
+    {
+     "y": "1989",
+     "t": "Fall of the Berlin Wall"
+    },
+    {
+     "y": "1991",
+     "t": "Dissolution of the Soviet Union"
+    },
+    {
+     "y": "1990s–2000s",
+     "t": "Mass adoption of the internet reshapes communication and the economy"
+    }
+   ]
+  }
+ ]
+}

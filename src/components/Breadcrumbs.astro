@@ -1,0 +1,19 @@
+---
+import { SITE, useT, type Lang } from '../lib/i18n';
+const { lang, crumbs } = Astro.props as { lang: Lang; crumbs: { name: string; href?: string }[] };
+const t = useT(lang);
+---
+<nav aria-label={t('nav.breadcrumb')} class="meta">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    {crumbs.map((c, i) => (
+      <li class="flex items-center gap-2">
+        {c.href ? <a href={c.href} class="hover:text-gold">{c.name}</a> : <span class="text-paper" aria-current="page">{c.name}</span>}
+        {i < crumbs.length - 1 && <span aria-hidden="true" class="text-gold-dim">/</span>}
+      </li>
+    ))}
+  </ol>
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify({
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, ...(c.href ? { item: SITE + c.href } : {}) })),
+})} />

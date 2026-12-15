@@ -1,0 +1,1306 @@
+[
+ {
+  "id": "mesopotamia",
+  "type": "civilizations",
+  "slug": {
+   "en": "mesopotamia",
+   "id": "mesopotamia"
+  },
+  "period": "ancient",
+  "themes": [
+   "politics",
+   "culture",
+   "technology"
+  ],
+  "date": {
+   "start": -3500,
+   "end": -539,
+   "approx": true
+  },
+  "coords": [
+   32.5,
+   45.0
+  ],
+  "motif": "ziggurat",
+  "related": {
+   "civilizations": [
+    "ancient-egypt",
+    "persian-empire",
+    "indus-valley"
+   ],
+   "events": [],
+   "figures": [
+    "alexander-the-great"
+   ]
+  }
+ },
+ {
+  "id": "ancient-egypt",
+  "type": "civilizations",
+  "slug": {
+   "en": "ancient-egypt",
+   "id": "mesir-kuno"
+  },
+  "period": "ancient",
+  "themes": [
+   "culture",
+   "religion",
+   "art"
+  ],
+  "date": {
+   "start": -3100,
+   "end": -30,
+   "approx": true
+  },
+  "coords": [
+   26.0,
+   32.0
+  ],
+  "motif": "pyramid",
+  "related": {
+   "civilizations": [
+    "mesopotamia",
+    "ancient-greece",
+    "roman-empire"
+   ],
+   "events": [],
+   "figures": [
+    "cleopatra",
+    "alexander-the-great"
+   ]
+  }
+ },
+ {
+  "id": "indus-valley",
+  "type": "civilizations",
+  "slug": {
+   "en": "indus-valley",
+   "id": "lembah-indus"
+  },
+  "period": "ancient",
+  "themes": [
+   "trade",
+   "technology",
+   "culture"
+  ],
+  "date": {
+   "start": -3300,
+   "end": -1300,
+   "approx": true
+  },
+  "coords": [
+   27.3,
+   68.1
+  ],
+  "motif": "grid",
+  "related": {
+   "civilizations": [
+    "mesopotamia",
+    "ancient-egypt"
+   ],
+   "events": [],
+   "figures": []
+  }
+ },
+ {
+  "id": "ancient-china",
+  "type": "civilizations",
+  "slug": {
+   "en": "ancient-china",
+   "id": "tiongkok-kuno"
+  },
+  "period": "ancient",
+  "themes": [
+   "politics",
+   "technology",
+   "religion"
+  ],
+  "date": {
+   "start": -2070,
+   "end": 220,
+   "approx": true
+  },
+  "coords": [
+   34.5,
+   109.0
+  ],
+  "motif": "bronze",
+  "related": {
+   "civilizations": [
+    "mongol-empire",
+    "roman-empire"
+   ],
+   "events": [],
+   "figures": []
+  }
+ },
+ {
+  "id": "ancient-greece",
+  "type": "civilizations",
+  "slug": {
+   "en": "ancient-greece",
+   "id": "yunani-kuno"
+  },
+  "period": "ancient",
+  "themes": [
+   "religion",
+   "science",
+   "art",
+   "politics"
+  ],
+  "date": {
+   "start": -800,
+   "end": -146,
+   "approx": true
+  },
+  "coords": [
+   37.97,
+   23.72
+  ],
+  "motif": "column",
+  "related": {
+   "civilizations": [
+    "roman-empire",
+    "persian-empire",
+    "ancient-egypt"
+   ],
+   "events": [],
+   "figures": [
+    "alexander-the-great"
+   ]
+  }
+ },
+ {
+  "id": "roman-empire",
+  "type": "civilizations",
+  "slug": {
+   "en": "roman-empire",
+   "id": "kekaisaran-romawi"
+  },
+  "period": "ancient",
+  "themes": [
+   "politics",
+   "wars",
+   "art"
+  ],
+  "date": {
+   "start": -27,
+   "end": 476,
+   "approx": false
+  },
+  "coords": [
+   41.9,
+   12.5
+  ],
+  "motif": "arch",
+  "related": {
+   "civilizations": [
+    "ancient-greece",
+    "byzantine-empire",
+    "persian-empire"
+   ],
+   "events": [
+    "fall-of-western-roman-empire"
+   ],
+   "figures": [
+    "julius-caesar",
+    "cleopatra"
+   ]
+  }
+ },
+ {
+  "id": "persian-empire",
+  "type": "civilizations",
+  "slug": {
+   "en": "persian-empire",
+   "id": "kekaisaran-persia"
+  },
+  "period": "ancient",
+  "themes": [
+   "politics",
+   "trade",
+   "religion"
+  ],
+  "date": {
+   "start": -550,
+   "end": -330,
+   "approx": false
+  },
+  "coords": [
+   29.93,
+   52.89
+  ],
+  "motif": "gate",
+  "related": {
+   "civilizations": [
+    "ancient-greece",
+    "mesopotamia",
+    "byzantine-empire"
+   ],
+   "events": [],
+   "figures": [
+    "alexander-the-great"
+   ]
+  }
+ },
+ {
+  "id": "byzantine-empire",
+  "type": "civilizations",
+  "slug": {
+   "en": "byzantine-empire",
+   "id": "kekaisaran-bizantium"
+  },
+  "period": "medieval",
+  "themes": [
+   "religion",
+   "art",
+   "politics"
+  ],
+  "date": {
+   "start": 330,
+   "end": 1453,
+   "approx": false
+  },
+  "coords": [
+   41.01,
+   28.98
+  ],
+  "motif": "dome",
+  "related": {
+   "civilizations": [
+    "roman-empire",
+    "ottoman-empire",
+    "persian-empire"
+   ],
+   "events": [
+    "fall-of-constantinople"
+   ],
+   "figures": [
+    "ibn-sina"
+   ]
+  }
+ },
+ {
+  "id": "mongol-empire",
+  "type": "civilizations",
+  "slug": {
+   "en": "mongol-empire",
+   "id": "kekaisaran-mongol"
+  },
+  "period": "medieval",
+  "themes": [
+   "wars",
+   "trade",
+   "politics"
+  ],
+  "date": {
+   "start": 1206,
+   "end": 1368,
+   "approx": false
+  },
+  "coords": [
+   47.9,
+   106.9
+  ],
+  "motif": "yurt",
+  "related": {
+   "civilizations": [
+    "ancient-china",
+    "persian-empire",
+    "ottoman-empire"
+   ],
+   "events": [
+    "black-death"
+   ],
+   "figures": [
+    "genghis-khan"
+   ]
+  }
+ },
+ {
+  "id": "maya-civilization",
+  "type": "civilizations",
+  "slug": {
+   "en": "maya-civilization",
+   "id": "peradaban-maya"
+  },
+  "period": "ancient",
+  "themes": [
+   "science",
+   "art",
+   "culture"
+  ],
+  "date": {
+   "start": -2000,
+   "end": 1697,
+   "approx": true
+  },
+  "coords": [
+   17.2,
+   -89.6
+  ],
+  "motif": "steppyramid",
+  "related": {
+   "civilizations": [
+    "aztec-civilization"
+   ],
+   "events": [],
+   "figures": []
+  }
+ },
+ {
+  "id": "aztec-civilization",
+  "type": "civilizations",
+  "slug": {
+   "en": "aztec-civilization",
+   "id": "peradaban-aztek"
+  },
+  "period": "early-modern",
+  "themes": [
+   "politics",
+   "religion",
+   "trade"
+  ],
+  "date": {
+   "start": 1428,
+   "end": 1521,
+   "approx": false
+  },
+  "coords": [
+   19.43,
+   -99.13
+  ],
+  "motif": "sun",
+  "related": {
+   "civilizations": [
+    "maya-civilization",
+    "inca-empire"
+   ],
+   "events": [],
+   "figures": []
+  }
+ },
+ {
+  "id": "inca-empire",
+  "type": "civilizations",
+  "slug": {
+   "en": "inca-empire",
+   "id": "kekaisaran-inca"
+  },
+  "period": "early-modern",
+  "themes": [
+   "politics",
+   "technology",
+   "trade"
+  ],
+  "date": {
+   "start": 1438,
+   "end": 1533,
+   "approx": false
+  },
+  "coords": [
+   -13.52,
+   -71.97
+  ],
+  "motif": "terraces",
+  "related": {
+   "civilizations": [
+    "aztec-civilization",
+    "maya-civilization"
+   ],
+   "events": [],
+   "figures": []
+  }
+ },
+ {
+  "id": "srivijaya",
+  "type": "civilizations",
+  "slug": {
+   "en": "srivijaya",
+   "id": "sriwijaya"
+  },
+  "period": "medieval",
+  "themes": [
+   "trade",
+   "religion",
+   "politics"
+  ],
+  "date": {
+   "start": 650,
+   "end": 1300,
+   "approx": true
+  },
+  "coords": [
+   -2.99,
+   104.76
+  ],
+  "motif": "ship",
+  "related": {
+   "civilizations": [
+    "majapahit",
+    "ancient-china"
+   ],
+   "events": [],
+   "figures": []
+  }
+ },
+ {
+  "id": "majapahit",
+  "type": "civilizations",
+  "slug": {
+   "en": "majapahit",
+   "id": "majapahit"
+  },
+  "period": "medieval",
+  "themes": [
+   "politics",
+   "trade",
+   "art"
+  ],
+  "date": {
+   "start": 1293,
+   "end": 1527,
+   "approx": true
+  },
+  "coords": [
+   -7.56,
+   112.38
+  ],
+  "motif": "splitgate",
+  "related": {
+   "civilizations": [
+    "srivijaya",
+    "ottoman-empire"
+   ],
+   "events": [],
+   "figures": []
+  }
+ },
+ {
+  "id": "ottoman-empire",
+  "type": "civilizations",
+  "slug": {
+   "en": "ottoman-empire",
+   "id": "kekaisaran-ottoman"
+  },
+  "period": "early-modern",
+  "themes": [
+   "politics",
+   "wars",
+   "art"
+  ],
+  "date": {
+   "start": 1299,
+   "end": 1922,
+   "approx": false
+  },
+  "coords": [
+   41.01,
+   28.98
+  ],
+  "motif": "minaret",
+  "related": {
+   "civilizations": [
+    "byzantine-empire",
+    "mongol-empire",
+    "persian-empire"
+   ],
+   "events": [
+    "fall-of-constantinople"
+   ],
+   "figures": []
+  }
+ },
+ {
+  "id": "fall-of-western-roman-empire",
+  "type": "events",
+  "slug": {
+   "en": "fall-of-western-roman-empire",
+   "id": "kejatuhan-kekaisaran-romawi-barat"
+  },
+  "period": "ancient",
+  "themes": [
+   "wars",
+   "politics"
+  ],
+  "date": {
+   "start": 476,
+   "end": 476,
+   "approx": false
+  },
+  "coords": [
+   41.9,
+   12.5
+  ],
+  "motif": "brokencolumn",
+  "related": {
+   "civilizations": [
+    "roman-empire",
+    "byzantine-empire"
+   ],
+   "events": [
+    "fall-of-constantinople",
+    "black-death"
+   ],
+   "figures": [
+    "julius-caesar"
+   ]
+  }
+ },
+ {
+  "id": "norman-conquest",
+  "type": "events",
+  "slug": {
+   "en": "norman-conquest",
+   "id": "penaklukan-norman"
+  },
+  "period": "medieval",
+  "themes": [
+   "wars",
+   "politics"
+  ],
+  "date": {
+   "start": 1066,
+   "end": 1066,
+   "approx": false
+  },
+  "coords": [
+   50.91,
+   0.49
+  ],
+  "motif": "sword",
+  "related": {
+   "civilizations": [
+    "roman-empire"
+   ],
+   "events": [
+    "black-death"
+   ],
+   "figures": []
+  }
+ },
+ {
+  "id": "black-death",
+  "type": "events",
+  "slug": {
+   "en": "black-death",
+   "id": "wabah-hitam"
+  },
+  "period": "medieval",
+  "themes": [
+   "science",
+   "trade",
+   "culture"
+  ],
+  "date": {
+   "start": 1347,
+   "end": 1351,
+   "approx": false
+  },
+  "coords": [
+   38.19,
+   15.55
+  ],
+  "motif": "plague",
+  "related": {
+   "civilizations": [
+    "mongol-empire",
+    "byzantine-empire"
+   ],
+   "events": [
+    "renaissance",
+    "norman-conquest"
+   ],
+   "figures": []
+  }
+ },
+ {
+  "id": "renaissance",
+  "type": "events",
+  "slug": {
+   "en": "renaissance",
+   "id": "renaisans"
+  },
+  "period": "early-modern",
+  "themes": [
+   "art",
+   "science",
+   "culture"
+  ],
+  "date": {
+   "start": 1350,
+   "end": 1600,
+   "approx": true
+  },
+  "coords": [
+   43.77,
+   11.25
+  ],
+  "motif": "vitruvian",
+  "related": {
+   "civilizations": [
+    "ancient-greece",
+    "roman-empire",
+    "byzantine-empire",
+    "ottoman-empire"
+   ],
+   "events": [
+    "black-death",
+    "fall-of-constantinople"
+   ],
+   "figures": [
+    "leonardo-da-vinci",
+    "isaac-newton"
+   ]
+  }
+ },
+ {
+  "id": "american-revolution",
+  "type": "events",
+  "slug": {
+   "en": "american-revolution",
+   "id": "revolusi-amerika"
+  },
+  "period": "early-modern",
+  "themes": [
+   "wars",
+   "politics"
+  ],
+  "date": {
+   "start": 1765,
+   "end": 1783,
+   "approx": false
+  },
+  "coords": [
+   39.95,
+   -75.16
+  ],
+  "motif": "star",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "french-revolution",
+    "industrial-revolution"
+   ],
+   "figures": [
+    "napoleon-bonaparte"
+   ]
+  }
+ },
+ {
+  "id": "french-revolution",
+  "type": "events",
+  "slug": {
+   "en": "french-revolution",
+   "id": "revolusi-prancis"
+  },
+  "period": "early-modern",
+  "themes": [
+   "politics",
+   "wars",
+   "culture"
+  ],
+  "date": {
+   "start": 1789,
+   "end": 1799,
+   "approx": false
+  },
+  "coords": [
+   48.86,
+   2.35
+  ],
+  "motif": "cap",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "american-revolution",
+    "industrial-revolution"
+   ],
+   "figures": [
+    "napoleon-bonaparte"
+   ]
+  }
+ },
+ {
+  "id": "industrial-revolution",
+  "type": "events",
+  "slug": {
+   "en": "industrial-revolution",
+   "id": "revolusi-industri"
+  },
+  "period": "modern",
+  "themes": [
+   "technology",
+   "science",
+   "trade"
+  ],
+  "date": {
+   "start": 1760,
+   "end": 1840,
+   "approx": true
+  },
+  "coords": [
+   53.48,
+   -2.24
+  ],
+  "motif": "gear",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "french-revolution",
+    "world-war-i"
+   ],
+   "figures": [
+    "isaac-newton"
+   ]
+  }
+ },
+ {
+  "id": "world-war-i",
+  "type": "events",
+  "slug": {
+   "en": "world-war-i",
+   "id": "perang-dunia-i"
+  },
+  "period": "modern",
+  "themes": [
+   "wars",
+   "politics",
+   "technology"
+  ],
+  "date": {
+   "start": 1914,
+   "end": 1918,
+   "approx": false
+  },
+  "coords": [
+   50.85,
+   2.88
+  ],
+  "motif": "trench",
+  "related": {
+   "civilizations": [
+    "ottoman-empire"
+   ],
+   "events": [
+    "world-war-ii",
+    "industrial-revolution",
+    "cold-war"
+   ],
+   "figures": [
+    "marie-curie"
+   ]
+  }
+ },
+ {
+  "id": "world-war-ii",
+  "type": "events",
+  "slug": {
+   "en": "world-war-ii",
+   "id": "perang-dunia-ii"
+  },
+  "period": "modern",
+  "themes": [
+   "wars",
+   "politics",
+   "technology"
+  ],
+  "date": {
+   "start": 1939,
+   "end": 1945,
+   "approx": false
+  },
+  "coords": [
+   50.0,
+   15.0
+  ],
+  "motif": "globe",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "world-war-i",
+    "cold-war",
+    "indonesian-proclamation"
+   ],
+   "figures": [
+    "marie-curie"
+   ]
+  }
+ },
+ {
+  "id": "cold-war",
+  "type": "events",
+  "slug": {
+   "en": "cold-war",
+   "id": "perang-dingin"
+  },
+  "period": "contemporary",
+  "themes": [
+   "politics",
+   "technology",
+   "wars"
+  ],
+  "date": {
+   "start": 1947,
+   "end": 1991,
+   "approx": false
+  },
+  "coords": [
+   52.52,
+   13.4
+  ],
+  "motif": "split",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "world-war-ii",
+    "moon-landing",
+    "fall-of-berlin-wall"
+   ],
+   "figures": []
+  }
+ },
+ {
+  "id": "moon-landing",
+  "type": "events",
+  "slug": {
+   "en": "moon-landing",
+   "id": "pendaratan-di-bulan"
+  },
+  "period": "contemporary",
+  "themes": [
+   "science",
+   "technology"
+  ],
+  "date": {
+   "start": 1969,
+   "end": 1969,
+   "approx": false
+  },
+  "coords": [
+   28.57,
+   -80.65
+  ],
+  "motif": "rocket",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "cold-war",
+    "world-war-ii"
+   ],
+   "figures": [
+    "isaac-newton"
+   ]
+  }
+ },
+ {
+  "id": "fall-of-berlin-wall",
+  "type": "events",
+  "slug": {
+   "en": "fall-of-berlin-wall",
+   "id": "runtuhnya-tembok-berlin"
+  },
+  "period": "contemporary",
+  "themes": [
+   "politics"
+  ],
+  "date": {
+   "start": 1989,
+   "end": 1989,
+   "approx": false
+  },
+  "coords": [
+   52.516,
+   13.378
+  ],
+  "motif": "wall",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "cold-war",
+    "world-war-ii"
+   ],
+   "figures": []
+  }
+ },
+ {
+  "id": "indonesian-proclamation",
+  "type": "events",
+  "slug": {
+   "en": "indonesian-proclamation",
+   "id": "proklamasi-kemerdekaan-indonesia"
+  },
+  "period": "contemporary",
+  "themes": [
+   "politics",
+   "culture"
+  ],
+  "date": {
+   "start": 1945,
+   "end": 1945,
+   "approx": false
+  },
+  "coords": [
+   -6.2,
+   106.85
+  ],
+  "motif": "flag",
+  "related": {
+   "civilizations": [
+    "majapahit",
+    "srivijaya"
+   ],
+   "events": [
+    "world-war-ii",
+    "cold-war"
+   ],
+   "figures": []
+  }
+ },
+ {
+  "id": "fall-of-constantinople",
+  "type": "events",
+  "slug": {
+   "en": "fall-of-constantinople",
+   "id": "kejatuhan-konstantinopel"
+  },
+  "period": "early-modern",
+  "themes": [
+   "wars",
+   "politics",
+   "religion"
+  ],
+  "date": {
+   "start": 1453,
+   "end": 1453,
+   "approx": false
+  },
+  "coords": [
+   41.01,
+   28.94
+  ],
+  "motif": "dome",
+  "related": {
+   "civilizations": [
+    "byzantine-empire",
+    "ottoman-empire",
+    "roman-empire"
+   ],
+   "events": [
+    "renaissance",
+    "fall-of-western-roman-empire"
+   ],
+   "figures": []
+  }
+ },
+ {
+  "id": "alexander-the-great",
+  "type": "figures",
+  "slug": {
+   "en": "alexander-the-great",
+   "id": "alexander-agung"
+  },
+  "period": "ancient",
+  "themes": [
+   "wars",
+   "politics"
+  ],
+  "date": {
+   "start": -356,
+   "end": -323,
+   "approx": false
+  },
+  "coords": [
+   40.76,
+   22.52
+  ],
+  "motif": "laurel",
+  "related": {
+   "civilizations": [
+    "ancient-greece",
+    "persian-empire",
+    "ancient-egypt"
+   ],
+   "events": [],
+   "figures": []
+  },
+  "figureCategory": "military"
+ },
+ {
+  "id": "julius-caesar",
+  "type": "figures",
+  "slug": {
+   "en": "julius-caesar",
+   "id": "julius-caesar"
+  },
+  "period": "ancient",
+  "themes": [
+   "politics",
+   "wars"
+  ],
+  "date": {
+   "start": -100,
+   "end": -44,
+   "approx": false
+  },
+  "coords": [
+   41.9,
+   12.5
+  ],
+  "motif": "laurel",
+  "related": {
+   "civilizations": [
+    "roman-empire",
+    "ancient-egypt"
+   ],
+   "events": [
+    "fall-of-western-roman-empire"
+   ],
+   "figures": [
+    "cleopatra"
+   ]
+  },
+  "figureCategory": "leaders"
+ },
+ {
+  "id": "cleopatra",
+  "type": "figures",
+  "slug": {
+   "en": "cleopatra",
+   "id": "kleopatra"
+  },
+  "period": "ancient",
+  "themes": [
+   "politics",
+   "culture"
+  ],
+  "date": {
+   "start": -69,
+   "end": -30,
+   "approx": false
+  },
+  "coords": [
+   31.2,
+   29.92
+  ],
+  "motif": "crown",
+  "related": {
+   "civilizations": [
+    "ancient-egypt",
+    "roman-empire",
+    "ancient-greece"
+   ],
+   "events": [],
+   "figures": [
+    "julius-caesar",
+    "alexander-the-great"
+   ]
+  },
+  "figureCategory": "leaders"
+ },
+ {
+  "id": "genghis-khan",
+  "type": "figures",
+  "slug": {
+   "en": "genghis-khan",
+   "id": "jenghis-khan"
+  },
+  "period": "medieval",
+  "themes": [
+   "wars",
+   "politics",
+   "trade"
+  ],
+  "date": {
+   "start": 1162,
+   "end": 1227,
+   "approx": true
+  },
+  "coords": [
+   48.9,
+   110.9
+  ],
+  "motif": "yurt",
+  "related": {
+   "civilizations": [
+    "mongol-empire",
+    "ancient-china",
+    "persian-empire"
+   ],
+   "events": [
+    "black-death"
+   ],
+   "figures": []
+  },
+  "figureCategory": "military"
+ },
+ {
+  "id": "ibn-sina",
+  "type": "figures",
+  "slug": {
+   "en": "ibn-sina",
+   "id": "ibnu-sina"
+  },
+  "period": "medieval",
+  "themes": [
+   "science",
+   "religion"
+  ],
+  "date": {
+   "start": 980,
+   "end": 1037,
+   "approx": false
+  },
+  "coords": [
+   39.77,
+   64.42
+  ],
+  "motif": "book",
+  "related": {
+   "civilizations": [
+    "persian-empire",
+    "byzantine-empire"
+   ],
+   "events": [
+    "renaissance"
+   ],
+   "figures": [
+    "isaac-newton"
+   ]
+  },
+  "figureCategory": "scientists"
+ },
+ {
+  "id": "leonardo-da-vinci",
+  "type": "figures",
+  "slug": {
+   "en": "leonardo-da-vinci",
+   "id": "leonardo-da-vinci"
+  },
+  "period": "early-modern",
+  "themes": [
+   "art",
+   "science",
+   "technology"
+  ],
+  "date": {
+   "start": 1452,
+   "end": 1519,
+   "approx": false
+  },
+  "coords": [
+   43.78,
+   10.93
+  ],
+  "motif": "vitruvian",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "renaissance"
+   ],
+   "figures": [
+    "isaac-newton"
+   ]
+  },
+  "figureCategory": "artists"
+ },
+ {
+  "id": "napoleon-bonaparte",
+  "type": "figures",
+  "slug": {
+   "en": "napoleon-bonaparte",
+   "id": "napoleon-bonaparte"
+  },
+  "period": "modern",
+  "themes": [
+   "wars",
+   "politics"
+  ],
+  "date": {
+   "start": 1769,
+   "end": 1821,
+   "approx": false
+  },
+  "coords": [
+   41.92,
+   8.74
+  ],
+  "motif": "eagle",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "french-revolution"
+   ],
+   "figures": []
+  },
+  "figureCategory": "military"
+ },
+ {
+  "id": "isaac-newton",
+  "type": "figures",
+  "slug": {
+   "en": "isaac-newton",
+   "id": "isaac-newton"
+  },
+  "period": "early-modern",
+  "themes": [
+   "science",
+   "technology"
+  ],
+  "date": {
+   "start": 1643,
+   "end": 1727,
+   "approx": false
+  },
+  "coords": [
+   52.81,
+   -0.63
+  ],
+  "motif": "atom",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "renaissance",
+    "industrial-revolution"
+   ],
+   "figures": [
+    "leonardo-da-vinci",
+    "marie-curie"
+   ]
+  },
+  "figureCategory": "scientists"
+ },
+ {
+  "id": "marie-curie",
+  "type": "figures",
+  "slug": {
+   "en": "marie-curie",
+   "id": "marie-curie"
+  },
+  "period": "modern",
+  "themes": [
+   "science",
+   "technology"
+  ],
+  "date": {
+   "start": 1867,
+   "end": 1934,
+   "approx": false
+  },
+  "coords": [
+   52.23,
+   21.01
+  ],
+  "motif": "atom",
+  "related": {
+   "civilizations": [],
+   "events": [
+    "world-war-i"
+   ],
+   "figures": [
+    "isaac-newton"
+   ]
+  },
+  "figureCategory": "scientists"
+ }
+]
